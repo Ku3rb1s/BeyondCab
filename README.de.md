@@ -7,7 +7,7 @@
 **Raus aus der Kabine.**<br>
 Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken, Pannen beheben und Pause machen – zu Fuß und aus der Ich-Sicht in **Euro Truck Simulator 2** und **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.4.7-ff9500)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.4.8-ff9500)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 und ATS](https://img.shields.io/badge/Spiele-ETS2%20%7C%20ATS-34c759)
 ![Kostenlos](https://img.shields.io/badge/kostenlos-ohne%20Konto-ff9f0a)
@@ -263,6 +263,19 @@ Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
 <summary><b>Deinstallieren</b></summary>
 
 Windows-Einstellungen → **Apps** → BeyondCab → Deinstallieren, oder das Setup erneut starten und **Entfernen** wählen. Das Spiel muss geschlossen sein. Entfernt wird das Plugin in beiden Spielen, auf Wunsch kommen Einstellungen und Papiere in den Papierkorb.
+
+</details>
+
+<details>
+<summary><b>Eigenständig entwickelt – nichts übernommen</b></summary>
+
+BeyondCab ist ein eigenes Projekt und kein Ableger oder Nachbau eines anderen Plugins, auch nicht von TM Real Walk. Es enthält **keinen Code, keine Modelle, keine Geräusche, keine Bilder und keine Texte** aus TM Real Walk oder einem anderen Walk-Plugin.
+
+- **Code:** von Grund auf neu geschrieben, seit dem 21.10.2026, rund 690 Änderungen im eigenen Quellcode-Repository. Fremder Code nur aus den offenen Projekten unter „Lizenzen und Danke“
+- **Modelle** (Unterlegkeil, Campingstuhl, Taschenlampe, Klemmbrett, Feuerlöscher, Verbandkasten, Arbeitsleuchte, Werkzeugkoffer): per eigenem Skript erzeugt. Fahrzeuge wie der Abschleppwagen sind Modelle aus deinem eigenen Spiel – mitgeliefert wird davon nichts
+- **Geräusche:** Kenney (CC0) und Pixabay, jede Datei mit Quelle belegt; dazu Geräusche, die direkt aus deinem Spiel gelesen werden
+
+Dass sich manches ähnelt, liegt am Thema: Wer im selben Spiel aussteigt, kuppelt, tankt und Papiere abgibt, braucht ähnliche Abläufe – und Ideen wie „durch eine Wand steigen mit F8“ gibt es in mehreren Walk-Plugins. Umgesetzt ist in BeyondCab alles selbst. BeyondCab ist kostenlos.
 
 </details>
 
