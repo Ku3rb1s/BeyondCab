@@ -1,5 +1,41 @@
 # Änderungen · Changelog
 
+## 1.4.8
+
+### Neu
+
+- **Chinesisch komplett** (Issue #4, LLBBC): auch die 78 neueren Texte aus 1.4.7 (Ländernamen, Wochentage, ADR-Weisungen, „Controller“ …) sind jetzt übersetzt
+- **Zeichen an den Verlader** (Issue #11, JerryVay): mit eigenem Auflieger beim Absender startet die Beladung jetzt zu Fuß – liegen beide Unterlegkeile, drückt BeyondCab einmal „Aktivieren“ des Spiels (vorher musste man dafür zurück in den Truck und Enter drücken). Steht der Truck nicht im Ladefeld, kommt ein Hinweis
+- **Zeichen zum Entladen:** am Ziel mit eigenem Auflieger entlädt das Spiel jetzt direkt nach der Frachtbrief-Übergabe zu Fuß – BeyondCab drückt dann einmal „Aktivieren“, sofern das Spiel gerade „Zum Entladen Enter“ anzeigt. Vorher hieß es: zurück in den Truck, Enter
+- Log: jeder Wechsel von Motor und Zündung steht drin (Fehlersuche „Motor startet nicht“); einzelne langsame Bilder (über 100 ms) mit dem, was gerade passierte; letzte deutsche Reste übersetzt (Gurt, Schnellwahl, Schlaf-Dialog …); „kommt nicht an den Punkt heran“ nur noch, wenn man wirklich darauf zugeht (vorher schon beim Stehen an der Fahrertür)
+
+### Behoben
+
+- **„Aufs Bett legen“ beim Blick aus dem Fenster** (Issue #11): wer vom Fahrersitz über die eigene Schulter aus dem Fenster zum Auflieger schaute, bekam die Liege angeboten. Jetzt nur beim Blick nach hinten zur Kabinenmitte bzw. über die Beifahrerseite
+
+- **Beifahrersitz während der Fahrt:** Mit dieser Einstellung blieb in 1.4.7 die neue Fahrsperre auch bei rollendem Truck aktiv – Gas und Lenkrad blieben auf dem letzten Stand, die Bremse kam nicht an. Die Sperre gilt jetzt nur im Stand; sobald der Truck rollt, geht alles wieder ans Spiel
+- Beifahrersitz/Liege: wer im Spiel keine Tastatur-Fahrtasten hat (nur Lenkrad), behält dort jetzt alle Tasten – vorher wurden ersatzweise W/A/S/D und die Pfeile gesperrt, auch wenn sie anders belegt waren
+- Lupe im Truck: sprang beim ersten Ansetzen an den Rand; ein Sitzwechsel und die Lupe hoben sich gegenseitig das Anhalten der Maus auf
+- Sicherungen: Zeitstempel in Weltzeit (nach der Zeitumstellung stand „neueste“ sonst falsch), fremde Dateien im Ordner zählen nicht mehr mit, eine von Hand bearbeitete ini lässt sich wiederherstellen
+
+---
+
+### New
+
+- **Chinese complete** (issue #4, LLBBC): the 78 newer texts from 1.4.7 (country names, weekdays, ADR instructions, "Controller" …) are translated now too
+- **Signal the loader** (issue #11, JerryVay): with your own trailer at the sender, loading now starts on foot – once both wheel chocks are placed, BeyondCab presses the game's "Activate" once (before, you had to get back in the truck and press Enter). If the truck isn't in the loading area, you get a hint
+- **Signal for unloading:** at the destination with your own trailer, the game now unloads right after you hand over the consignment note on foot – BeyondCab presses "Activate" once, as long as the game is showing its "press Enter to unload" prompt. Before, you had to get back in the truck and press Enter
+- Log: every change of engine and ignition is logged (to find "engine doesn't start" problems); single slow frames (over 100 ms) with what was happening; last German leftovers translated (seatbelt, quick menu, sleep dialog …); "can't get close to the point" only when you actually walk towards it (before, even while standing at the driver door)
+
+### Fixed
+
+- **"Lie down on the bed" when looking out of the window** (issue #11): looking back over your own shoulder out of the driver's window towards the trailer offered the bunk. Now only when looking back towards the middle of the cab or over the passenger side
+
+- **Passenger seat while driving:** with this setting, the new drive lock in 1.4.7 stayed active while the truck rolled – throttle and wheel stayed at their last position and the brake didn't get through. The lock now only applies while standing; as soon as the truck rolls, everything goes to the game again
+- Passenger seat/bunk: if you have no keyboard driving keys in the game (wheel only), you now keep all keys there – before, W/A/S/D and the arrows were blocked as a fallback even if they were bound to something else
+- Magnifier in the truck: jumped to the edge when first used; a seat change and the magnifier cancelled each other's mouse hold
+- Backups: timestamps in UTC (after the clock change "latest" was wrong otherwise), foreign files in the folder no longer count, a hand-edited ini can be restored
+
 ## 1.4.7
 
 ### Neu
