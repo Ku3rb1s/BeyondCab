@@ -269,7 +269,7 @@ Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
 
 **Funktioniert es mit TruckersMP?** Nein, nur im Einzelspieler.
 
-**Verträgt es sich mit CabPlay?** Ja, beide Plugins laufen zusammen.
+**Verträgt es sich mit [CabPlay](https://github.com/Ku3rb1s/CabPlay)?** Ja, beide Plugins laufen zusammen – CabPlay ist vom selben Entwickler.
 
 </details>
 
@@ -289,7 +289,7 @@ BeyondCab ist ein eigenes Projekt und kein Ableger oder Nachbau eines anderen Pl
 - **Modelle** (Unterlegkeil, Campingstuhl, Taschenlampe, Klemmbrett, Feuerlöscher, Verbandkasten, Arbeitsleuchte, Werkzeugkoffer): per eigenem Skript erzeugt. Fahrzeuge wie der Abschleppwagen sind Modelle aus deinem eigenen Spiel – mitgeliefert wird davon nichts
 - **Geräusche:** Kenney (CC0) und Pixabay, jede Datei mit Quelle belegt; dazu Geräusche, die direkt aus deinem Spiel gelesen werden
 
-Dass sich manches ähnelt, liegt am Thema: Wer im selben Spiel aussteigt, kuppelt, tankt und Papiere abgibt, braucht ähnliche Abläufe – und Ideen wie „durch eine Wand steigen, wenn man feststeckt“ gibt es in mehreren Walk-Plugins. Umgesetzt ist in BeyondCab alles selbst. BeyondCab ist kostenlos.
+Manche Abläufe ähneln sich – das liegt am Spiel: Aussteigen, Kuppeln, Tanken und Papiere laufen in ETS2 und ATS nun mal ähnlich ab. Die Umsetzung in BeyondCab ist trotzdem komplett eigene Arbeit. BeyondCab ist kostenlos.
 
 </details>
 
@@ -306,5 +306,7 @@ Dass sich manches ähnelt, liegt am Thema: Wer im selben Spiel aussteigt, kuppel
 </details>
 
 ---
+
+**Vom selben Entwickler:** [CabPlay](https://github.com/Ku3rb1s/CabPlay) – dein Truck bekommt CarPlay: Navigation mit Spurhinweisen, Spotify, Radio, Auftrag und Disponent auf dem Navi-Display im Cockpit. Ebenfalls kostenlos.
 
 <sub>Fan-Projekt, nicht verbunden mit SCS Software. Die Marken gehören ihren Inhabern. Früher „ETS2 Walk“. Alle Änderungen: [CHANGELOG](CHANGELOG.md)</sub>
