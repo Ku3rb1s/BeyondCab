@@ -14,7 +14,7 @@ Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken
 
 ### [⬇&nbsp; BeyondCab herunterladen](../../releases/latest)
 
-[English](README.md) · Deutsch
+[English](README.md) · Deutsch · [Was ist neu?](CHANGELOG.md)
 
 <img src="bilder/einstellungen-de.png" alt="BeyondCab im Spiel: Einstellungsmenü" width="900">
 
@@ -40,13 +40,19 @@ Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken
 
 🔦 **Und noch mehr** – Funkschlüssel mit Fenstern und Truck-Finder, Taschenlampe, Warnleuchten, Unterlegkeile und Arbeitsleuchte aus dem Staukasten, Bänke zum Pause machen, Schlafen in der Kabine, Anschnallen, jeder Klang einzeln einstellbar, Controller-Unterstützung.
 
-## In 3 Schritten startklar
+## In 4 Schritten startklar
 
 1. **[Herunterladen](../../releases/latest)** und `BeyondCab-Setup-….exe` starten – das Setup findet ETS2 und ATS selbst und installiert in beide.
-2. **Spiel starten** und einmal bestätigen, dass es SDK-Plugins laden darf.
-3. **Anhalten, Feststellbremse ziehen, E drücken** – du stehst neben dem Truck. Das Menü öffnest du mit Strg + F7.
+2. **Entwicklerkamera einschalten** (einmalig, Spiel geschlossen): in `Dokumente\Euro Truck Simulator 2\config.cfg` bzw. `Dokumente\American Truck Simulator\config.cfg` diese zwei Zeilen auf `"1"` setzen:
+   ```
+   uset g_developer "1"
+   uset g_console "1"
+   ```
+   Aussteigen nutzt die Entwicklerkamera des Spiels. Fehlt das, sagt BeyondCab es nach dem Start.
+3. **Spiel starten** und einmal bestätigen, dass es SDK-Plugins laden darf.
+4. **Anhalten, Feststellbremse ziehen, E drücken** – du stehst neben dem Truck. Das Menü öffnest du mit Strg + F7.
 
-Am Spiel selbst wird nichts verändert: keine Mods in den Spieldateien, keine Änderung an der `config.cfg`.
+BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und auch das Setup fasst die `config.cfg` nicht an – die zwei Zeilen oben setzt du selbst.
 
 ## Bilder
 
@@ -67,7 +73,7 @@ Am Spiel selbst wird nichts verändert: keine Mods in den Spieldateien, keine Ä
 
 - Windows 10 oder 11 (64 Bit)
 - Euro Truck Simulator 2 und/oder American Truck Simulator **1.62** über Steam, Einzelspieler – 1.61 wird weiter unterstützt
-- **Entwicklerkamera an**: Aussteigen nutzt die Entwicklerkamera des Spiels. Bei geschlossenem Spiel in `Dokumente\<Spiel>\config.cfg` diese zwei Zeilen auf `"1"` setzen: `uset g_developer "1"` und `uset g_console "1"`. Sind sie aus, sagt BeyondCab es nach dem Start
+- **Entwicklerkamera an** (siehe Schritt 2 oben)
 - Auf Laptops braucht F7 eventuell die **Fn**-Taste (Strg + Fn + F7) – die Menütaste lässt sich im Menü oder in der `beyondcab.ini` (`menu_key_ctrl`) ändern
 - Nach einem Spiel-Update kann es sein, dass einzelne Funktionen ausfallen, bis eine neue Version erscheint. Das Plugin prüft beim Start, ob die Stellen im Spiel noch passen, und schaltet sonst nur den betroffenen Teil ab. Nach einem Spiel-Update sagt es einmal, wie es aussieht; der Prüfbericht (`BeyondCab\pruefbericht.txt`, Menü › Spielversion › Öffnen) listet jede geprüfte Stelle – hilfreich für Fehlermeldungen
 
@@ -91,8 +97,9 @@ Am Spiel selbst wird nichts verändert: keine Mods in den Spieldateien, keine Ä
 <details>
 <summary><b>Im Truck</b></summary>
 
-- Auf den Beifahrersitz wechseln oder dich in einer Schlafkabine aufs Bett legen. Ob dein Truck ein Bett hat, erkennt das Plugin selbst
+- Auf den Beifahrersitz wechseln (zum anderen Sitz schauen) oder dich in einer Schlafkabine aufs Bett legen (im Stand mit Feststellbremse über die Schulter nach hinten zur Kabinenmitte schauen). Ob dein Truck ein Bett hat, erkennt das Plugin selbst
 - Auf dem Bett: Taste halten zum Schlafen (über den Schlaf-Dialog des Spiels)
+- Auf Beifahrersitz und Bett fährt der Truck nicht los: Gas, Bremse, Lenken und Controller gehen dort nicht ans Spiel, die Maus zum Umsehen schon
 - Am Beifahrersitz und auf dem Bett klingt es wie in der Kabine, nicht wie draußen
 - Lenkzeit (optional): In ETS2 steckst du zu Schichtbeginn die Fahrerkarte in den Fahrtenschreiber, in ATS meldest du dich am ELD an. Oben rechts siehst du Lenk- und Ruhezeit, am Gerät druckst du den Tagesausdruck bzw. das ELD-Protokoll – mit Wochenwert. In der Papiermappe liegt die Wochenübersicht: je Tag ein 24-Stunden-Streifen mit Lenken, Arbeit, Pause und Ruhe, dazu die Summen und was zu lang oder zu kurz war. Alles bleibt je Profil gespeichert
 
@@ -117,6 +124,7 @@ Am Spiel selbst wird nichts verändert: keine Mods in den Spieldateien, keine Ä
 - Du unterschreibst selbst mit der Maus und drückst deinen Stempel drauf. Die Firma kommt aus deinem Spielprofil (oder du trägst eine eigene ein), dazu dein Name als Fahrer
 - Am Ziel gibst du sie beim Mitarbeiter ab, nach dem Entladen bekommst du sie quittiert zurück. „Parken überspringen“ zählt wie die Übergabe
 - Verplombte Auflieger, eigener Auflieger mit Verladeschein, Palettentausch (ETS2), Wiegeschein bei Tank, Silo und Schüttgut
+- Eigener Auflieger zu Fuß: Liegen beim Absender beide Unterlegkeile, bekommt der Verlader das Zeichen und das Spiel lädt. Am Ziel wird nach der Frachtbrief-Übergabe entladen – ohne zurück in den Truck und Enter
 - Gefahrgut: in ETS2 nach ADR mit Schriftlichen Weisungen, in ATS nach 49 CFR mit HAZMAT-Kennzeichnung und ERG-Leitfaden
 - Polizei- bzw. DOT-Kontrollen: Hält dich die Polizei an, prüft sie Papiere, Fahrerkarte bzw. ELD und bei Gefahrgut die Ausrüstung. Was fehlt, kostet ein Bußgeld
 - Am Ziel vermerkt der Empfänger Verspätungen und Schäden auf dem Frachtbrief – vom kleinen Vermerk bis zur Schadensmeldung
@@ -124,7 +132,7 @@ Am Spiel selbst wird nichts verändert: keine Mods in den Spieldateien, keine Ä
 - An Mautstellen, auf Fähren und im Kanaltunnel-Zug bekommst du Mautbeleg bzw. Ticket mit dem Preis, den das Spiel berechnet hat
 - Rechnungen: Pannendienst und Abschleppen über den Hilfe-Dienst des Spiels (F7) schicken eine Rechnung mit Einsatzort, Positionen und der Mehrwertsteuer des Landes
 - Fährhafen-Check (ETS2, abschaltbar): Vor der Fähre nach Großbritannien und von Griechenland und Albanien nach Italien prüfst du den Auflieger auf blinde Passagiere. BeyondCab erinnert dich, wenn die Route über den Hafen führt oder du dort stehst. Wer es auslässt, riskiert bei der Ankunft eine Strafe
-- Alles steckt in der Papiermappe (P), sortiert in Fächer – auch im stehenden Fahrzeug. Die letzten Papiere liegen im Menü unter Papiere und lassen sich als PDF speichern
+- Alles steckt in der Papiermappe (P), sortiert in Fächer – auch im stehenden Fahrzeug. Auf Frachtbrief, Bescheid, Rechnung, Führerschein, Wiegeschein und Ausdrucken vergrößert die rechte Maustaste wie eine Lupe. Die letzten Papiere liegen im Menü unter Papiere und lassen sich als PDF speichern
 
 </details>
 
@@ -195,7 +203,9 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 - Jeder Klang hat seine eigene Lautstärke (Schritte, Tür, Tankdeckel, Funkschlüssel, Staukasten, Pannendienst …), 0 % schaltet ihn aus
 - Controller mit Xbox- oder PlayStation-Symbolen, alle Knöpfe frei belegbar
 - Einführung beim ersten Start und „Erste Schritte“: Beim ersten Aussteigen, Kuppeln, Tanken oder bei den Papieren zeigt eine Karte rechts die passenden Tasten – je einmal, genau dann, wenn du sie brauchst
-- Automatische Updates, Einstellungen exportieren und importieren, Deutsch, Englisch und Russisch (Dank an boss-22-boss), Chinesisch (vereinfacht und traditionell) im Aufbau
+- Das Menü lässt sich an einer freien Stelle anfassen und verschieben (z. B. bei mehreren Monitoren), Doppelklick holt es zurück in die Mitte
+- Automatische Updates; Einstellungen exportieren und importieren, dazu automatische Sicherungen (die letzten 10) zum Wiederherstellen
+- Sprachen: Deutsch, Englisch, Russisch (Dank an boss-22-boss), Chinesisch vereinfacht und traditionell (Dank an LLBBC)
 
 </details>
 
@@ -214,11 +224,11 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 | P | Y | Papiermappe; darin öffnen 1–4 (Controller: Steuerkreuz) ein Blatt |
 | Tab (halten) | Steuerkreuz hoch | Schnellwahl (dort auch den Pannendienst rufen) |
 | J | – | anschnallen |
-| rechte Maustaste | LT | Zoom, auf Papieren die Lupe |
+| rechte Maustaste | LT | Zoom; auf Papieren die Lupe (Maus verschiebt sie) |
 | Strg + F7 | – | Menü (mit Suchfeld) |
 | Strg + Alt + Z | Back (halten) | zurück zum Truck |
 
-Alle Tasten und Knöpfe lassen sich im Menü unter **Tastatur** bzw. **Controller** umlegen.
+Alle Tasten und Knöpfe lassen sich im Menü unter **Tastatur** bzw. **Controller** umlegen. Festgesteckt? Im Menü unter **Welt** bringt „Befreien“ dich durch die Wand vor dir, „Teleport“ zurück zum Truck.
 
 </details>
 
@@ -253,6 +263,10 @@ Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
 
 **Mein Truck ist beschädigt – muss ich in die Werkstatt?** Kleine Schäden flickst du mit dem Pannenkit selbst, größere repariert der Pannendienst vor Ort. Beides ist nur provisorisch: Ein Teil des Schadens bleibt immer für die Werkstatt. Beides lässt sich im Menü unter **Pannenkit** abschalten.
 
+**Nach dem Abschließen springt der Motor mit E nicht an.** Beim Abschließen mit dem Funkschlüssel schaltet BeyondCab die Zündung aus, wie bei einem echten Truck – Aufschließen schaltet sie nicht wieder ein. Trennt dein Spiel Zündung und Starter, erst die Zündung einschalten (Spiel-Taste für Motorelektrik/Zündung unter Optionen › Steuerung), dann E.
+
+**Ist BeyondCab von TM Real Walk kopiert?** Nein. Code, Modelle, Geräusche und Texte sind eigene – Details unten unter „Eigenständig entwickelt – nichts übernommen“.
+
 **Funktioniert es mit TruckersMP?** Nein, nur im Einzelspieler.
 
 **Verträgt es sich mit CabPlay?** Ja, beide Plugins laufen zusammen.
@@ -275,7 +289,7 @@ BeyondCab ist ein eigenes Projekt und kein Ableger oder Nachbau eines anderen Pl
 - **Modelle** (Unterlegkeil, Campingstuhl, Taschenlampe, Klemmbrett, Feuerlöscher, Verbandkasten, Arbeitsleuchte, Werkzeugkoffer): per eigenem Skript erzeugt. Fahrzeuge wie der Abschleppwagen sind Modelle aus deinem eigenen Spiel – mitgeliefert wird davon nichts
 - **Geräusche:** Kenney (CC0) und Pixabay, jede Datei mit Quelle belegt; dazu Geräusche, die direkt aus deinem Spiel gelesen werden
 
-Dass sich manches ähnelt, liegt am Thema: Wer im selben Spiel aussteigt, kuppelt, tankt und Papiere abgibt, braucht ähnliche Abläufe – und Ideen wie „durch eine Wand steigen mit F8“ gibt es in mehreren Walk-Plugins. Umgesetzt ist in BeyondCab alles selbst. BeyondCab ist kostenlos.
+Dass sich manches ähnelt, liegt am Thema: Wer im selben Spiel aussteigt, kuppelt, tankt und Papiere abgibt, braucht ähnliche Abläufe – und Ideen wie „durch eine Wand steigen, wenn man feststeckt“ gibt es in mehreren Walk-Plugins. Umgesetzt ist in BeyondCab alles selbst. BeyondCab ist kostenlos.
 
 </details>
 
