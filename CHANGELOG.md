@@ -1,5 +1,31 @@
 # Änderungen · Changelog
 
+## 1.4.9
+
+### Neu
+
+- **Zielpunkt verschieben** (Wunsch eines Spielers mit zwei Monitoren – einer vorn, einer links daneben): Läuft das Spiel über zwei Monitore, liegt die Bildmitte auf dem Rand dazwischen. Unter Anzeige › „Zielpunkt waagrecht“ lassen sich Fadenkreuz, Aktions-Hinweis und Richtungspfeile verschieben – +25 % ist die Mitte der rechten Bildhälfte, –25 % die der linken. Die Blickrichtung für alle Aktionen (Aussteigen, Kuppel-Punkte, Tankdeckel, Plombe, Ausrüstung …) und der Lichtkegel der Taschenlampe folgen dem verschobenen Fadenkreuz
+- **Währung des Spiels** (Issue #11, JerryVay): Belege, Rechnungen, Bußgelder, Zapfsäule, Maut und Meldungen zeigen Beträge jetzt in der Währung, die im Spiel eingestellt ist – auch aus Wirtschafts-Mods (z. B. Kenia-Schilling „KSh“). BeyondCab liest Kurs und Zeichen direkt aus dem Spiel (def/economy_data.sii samt Mods); bei Euro bzw. Dollar bleibt alles wie bisher
+- **Tanken für einen Betrag** (Issue #11, JerryVay): am Kartenterminal nach PIN und Kilometerstand einen Betrag eintippen – das Tanken hört dort auf. Enter ohne Betrag tankt wie bisher voll. Abschaltbar unter Tanken › „Betrag vorwählen“
+
+### Behoben
+
+- **Spiel fror im Road-Trip-DLC ein** (Issue #12, Nica69514): wenige Sekunden nach dem Annehmen eines Auftrags blieb ATS hängen. Ursache: BeyondCab blendete die Sendung auf dem Beifahrersitz bis zum Abholen aus, indem es das „geladen“-Merkmal des Modells löschte – das Spiel lud das Modell daraufhin in jedem Bild neu. Das Ausblenden ist entfernt (die Sendung liegt wie ohne Plugin gleich auf dem Sitz), die Speichersuche dafür ebenfalls
+- **Tanken an Tankstellen aus Karten-Mods** (Issue #11, JerryVay): an Tankstellen, die BeyondCab nicht kennt (z. B. AllWorld- oder Afrika-Karten), blieb die Checkliste bei „Tanken“ stehen und es kam kein Beleg. Jetzt zählt auch, dass das Spiel „an der Zapfsäule“ meldet – der Beleg nimmt dann den Preis der Säule und lässt den Ort weg
+
+---
+
+### New
+
+- **Move the aim point** (requested by a player with two monitors – one in front, one to the left): if the game spans two monitors, the centre of the picture is on the bezel between them. Under Display › "Aim point, horizontal" you can move the crosshair, the action hint and the direction arrows – +25 % is the middle of the right half, –25 % the middle of the left half. The view direction for all actions (getting out, coupling points, fuel cap, seal, equipment …) and the flashlight beam follow the moved crosshair
+- **The game’s currency** (issue #11, JerryVay): receipts, invoices, fines, the pump display, tolls and messages now show amounts in the currency set in the game – including economy mods (e.g. Kenyan shilling “KSh”). BeyondCab reads rate and signs straight from the game (def/economy_data.sii including mods); with euro or dollar nothing changes
+- **Refuel for an amount** (issue #11, JerryVay): at the card terminal, after PIN and odometer, type an amount – refuelling stops there. Enter without an amount fills up as before. Can be switched off under Refuelling › “Preset an amount”
+
+### Fixed
+
+- **Game froze with the Road Trip DLC** (issue #12, Nica69514): ATS hung a few seconds after accepting a job. Cause: BeyondCab hid the parcel on the passenger seat until pick-up by clearing the model’s “loaded” flag – the game then reloaded the model every frame. The hiding is gone (the parcel is on the seat right away, as without the plugin), and so is the memory search for it
+- **Refuelling at fuel stations from map mods** (issue #11, JerryVay): at fuel stations BeyondCab doesn’t know (e.g. AllWorld or Africa maps), the checklist stayed at “Refuel” and no receipt came. Now it also counts when the game reports “at the pump” – the receipt then uses the pump’s price and leaves out the town
+
 ## 1.4.8
 
 ### Neu
