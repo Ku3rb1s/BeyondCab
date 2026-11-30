@@ -30,7 +30,7 @@ English · [Deutsch](README.de.md) · [What's new?](CHANGELOG.md)
 
 🪪 **Driving licence and fines** – Your licence (ETS2) or CDL (ATS) with classes, ADR and code 95 or endorsements and medical card – with your game profile picture. Police, speed cameras and the shipper check it, notices of fine or traffic citations arrive in your paper folder. And buckle up: without a seatbelt the chime warns you.
 
-⛽ **Pay at the pump** – Open the fuel cap, card into the terminal, PIN, watch amount and litres (gallons and dollars in ATS) count up, and get a receipt.
+⛽ **Pay at the pump** – Open the fuel cap, card into the terminal, PIN, preset an amount if you like, watch amount and litres (gallons in ATS) count up, and get a receipt – in the currency you've set in the game, economy mods included.
 
 📦 **Road Trip (ATS)** – On courier jobs you pick up the parcel from the sender, put it on the passenger seat and hand it over to the recipient at the destination – with a delivery note.
 
@@ -101,6 +101,9 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 - On the bed: hold the key to sleep (using the game's sleep dialog)
 - On the passenger seat and the bed the truck doesn't drive off: throttle, brake, steering and controller don't reach the game there, the mouse for looking around does
 - On the passenger seat and on the bed it sounds like the cab, not like outside
+- Alarm clock (optional): after sleeping – with the game's key in the truck, on the bed or at a bench – an alarm rings. Two tones, own volume
+- Warm up the engine (optional): revving it cold (oil below 50 °C) slowly wears the engine. While you sleep it cools down, so after a night’s rest you start cold
+- Departure check after a break and when loading a save (optional), not only after coupling
 - Driving time (optional): in ETS2 you insert your driver card into the tachograph at the start of your shift, in ATS you log in to the ELD. Driving and rest time show at the top right, and the device prints the daily printout or ELD record – with the weekly total. The paper folder holds the weekly summary: a 24-hour strip per day with driving, work, breaks and rest, the totals and anything too long or too short. Everything is saved per profile
 
 </details>
@@ -177,7 +180,10 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 <summary><b>Refuelling</b></summary>
 
 - Like the real thing: open the fuel cap, go to the pump, insert your fuel card, type your PIN (set in the menu), optionally the odometer, then refuel at the cap. With large tanks on both sides
-- The pump display counts amount and volume, and you get a receipt with the local price, plates and odometer
+- Preset an amount at the terminal (optional): refuelling stops right before it; Enter without an amount fills up
+- The pump display counts amount and volume, and you get a receipt with the local price, plates and odometer. Take it out of the paper folder with P and read it with the magnifier
+- Amounts on receipts, invoices, fines and the pump are in the currency you've set in the game – also from economy mods (e.g. Kenyan shilling)
+- Works at fuel stations of map mods too (the game reports "at the pump")
 
 </details>
 
@@ -204,6 +210,7 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 - Controller with Xbox or PlayStation symbols, all buttons can be remapped
 - An introduction on first start and "First steps": the first time you get out, couple, refuel or handle papers, a card on the right shows the keys you need – each once, right when you need it
 - Grab the menu at an empty spot to move it (e.g. with several monitors), double-click to centre it again
+- Several monitors: move the aim point (crosshair, hints and what you look at) to the middle of your front screen – Display › Aim point
 - Automatic updates; export and import of settings, plus automatic backups (the last 10) you can restore
 - Languages: German, English, Russian (thanks to boss-22-boss), Chinese Simplified and Traditional (thanks to LLBBC)
 
