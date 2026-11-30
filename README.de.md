@@ -30,7 +30,7 @@ Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken
 
 🪪 **Führerschein und Bußgeld** – Dein Führerschein (ETS2) bzw. deine CDL (ATS) mit Klassen, ADR und Code 95 bzw. Endorsements und Medical Card – mit deinem Profilbild aus dem Spiel. Polizei, Blitzer und Verlader prüfen ihn, Bußgeldbescheide bzw. Strafzettel kommen in die Papiermappe. Und anschnallen: Ohne Gurt warnt der Gong.
 
-⛽ **Tanken mit Karte** – Tankdeckel auf, Karte ins Terminal, PIN, an der Säule zählen Betrag und Liter (in ATS Gallonen und Dollar) mit, danach gibt es einen Beleg.
+⛽ **Tanken mit Karte** – Tankdeckel auf, Karte ins Terminal, PIN, auf Wunsch einen Betrag vorwählen, an der Säule zählen Betrag und Liter (in ATS Gallonen) mit, danach gibt es einen Beleg – in der Währung, die im Spiel eingestellt ist, auch aus Wirtschafts-Mods.
 
 📦 **Road Trip (ATS)** – Bei Kurieraufträgen holst du die Sendung beim Absender ab, legst sie auf den Beifahrersitz und übergibst sie am Ziel dem Empfänger – mit Lieferschein.
 
@@ -101,6 +101,9 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 - Auf dem Bett: Taste halten zum Schlafen (über den Schlaf-Dialog des Spiels)
 - Auf Beifahrersitz und Bett fährt der Truck nicht los: Gas, Bremse, Lenken und Controller gehen dort nicht ans Spiel, die Maus zum Umsehen schon
 - Am Beifahrersitz und auf dem Bett klingt es wie in der Kabine, nicht wie draußen
+- Wecker (optional): Nach dem Schlafen – mit der Taste des Spiels im Truck, auf dem Bett oder an der Bank – klingelt ein Wecker. Zwei Töne, eigene Lautstärke
+- Motor warmfahren (optional): Kalt (Öl unter 50 °C) hoch drehen kostet langsam Motor. Beim Schlafen kühlt er ab, danach startest du kalt
+- Abfahrtskontrolle auch nach einer Pause und beim Laden eines Spielstands (optional), nicht nur nach dem Ankuppeln
 - Lenkzeit (optional): In ETS2 steckst du zu Schichtbeginn die Fahrerkarte in den Fahrtenschreiber, in ATS meldest du dich am ELD an. Oben rechts siehst du Lenk- und Ruhezeit, am Gerät druckst du den Tagesausdruck bzw. das ELD-Protokoll – mit Wochenwert. In der Papiermappe liegt die Wochenübersicht: je Tag ein 24-Stunden-Streifen mit Lenken, Arbeit, Pause und Ruhe, dazu die Summen und was zu lang oder zu kurz war. Alles bleibt je Profil gespeichert
 
 </details>
@@ -177,7 +180,10 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 <summary><b>Tanken</b></summary>
 
 - Ablauf wie in echt: Tankdeckel öffnen, zur Säule, Tankkarte rein, PIN eintippen (im Menü einstellbar), auf Wunsch Kilometerstand, dann am Deckel tanken. Bei großem Tank geht es auf beiden Seiten
-- Die Anzeige der Säule zählt Betrag und Menge mit, danach gibt es einen Beleg mit dem Preis des Landes bzw. Bundesstaats, Kennzeichen und Kilometerstand
+- Betrag vorwählen am Terminal (optional): Das Tanken hört kurz davor auf; Enter ohne Betrag tankt voll
+- Die Anzeige der Säule zählt Betrag und Menge mit, danach gibt es einen Beleg mit dem Preis des Landes bzw. Bundesstaats, Kennzeichen und Kilometerstand. Mit P aus der Mappe nehmen und mit der Lupe lesen
+- Beträge auf Belegen, Rechnungen, Bescheiden und an der Säule stehen in der Währung, die im Spiel eingestellt ist – auch aus Wirtschafts-Mods (z. B. Kenia-Schilling)
+- Klappt auch an Tankstellen von Karten-Mods (das Spiel meldet „an der Säule“)
 
 </details>
 
@@ -204,6 +210,7 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 - Controller mit Xbox- oder PlayStation-Symbolen, alle Knöpfe frei belegbar
 - Einführung beim ersten Start und „Erste Schritte“: Beim ersten Aussteigen, Kuppeln, Tanken oder bei den Papieren zeigt eine Karte rechts die passenden Tasten – je einmal, genau dann, wenn du sie brauchst
 - Das Menü lässt sich an einer freien Stelle anfassen und verschieben (z. B. bei mehreren Monitoren), Doppelklick holt es zurück in die Mitte
+- Mehrere Monitore: Zielpunkt (Fadenkreuz, Hinweise und worauf du schaust) in die Mitte des vorderen Bildschirms schieben – Anzeige › Zielpunkt
 - Automatische Updates; Einstellungen exportieren und importieren, dazu automatische Sicherungen (die letzten 10) zum Wiederherstellen
 - Sprachen: Deutsch, Englisch, Russisch (Dank an boss-22-boss), Chinesisch vereinfacht und traditionell (Dank an LLBBC)
 
