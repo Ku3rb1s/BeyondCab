@@ -1,5 +1,39 @@
 # Änderungen · Changelog
 
+## 1.4.10
+
+### Neu
+
+- **Motor warmfahren** (Issue #11, JerryVay, optional unter Truck): kalt (Öl unter 50 °C) mit hoher Drehzahl oder Vollgas zu fahren, kostet langsam Motor – sichtbar unter den Schäden des Spiels; beim Kaltstart (Öl unter 40 °C) und beim Quälen kommt ein Hinweis. Das Spiel rechnet die Öl- und Wassertemperatur selbst (im Stand ist der Motor nach 2–3 Minuten warm), kühlt den Motor beim Schlafen aber nicht ab – BeyondCab holt das mit derselben Formel nach, die Temperaturanzeige im Cockpit zeigt es
+- **Wecker** (Issue #11, JerryVay): nach dem Schlafen – egal ob mit der Taste des Spiels im Truck, auf der Liege oder an der Bank – klingelt ein Wecker – zwei Töne zur Auswahl (Digital – eine echte Aufnahme – und Sanft), Lautstärke unter Geräusche. Optional, einschalten unter Truck › „Wecker“
+- **Abfahrtskontrolle nach Pause und Spielstart** (Issue #11, JerryVay): nicht nur nach dem Ankuppeln, sondern auch nach dem Schlafen und beim Laden eines Spielstands einmal um den Truck (Reifen, Licht …). Optional – einschalten unter Anhänger › Kontrollen › „Auch nach Pause und Spielstart“. Wer gleich losfährt, lässt sie wie bisher verfallen; an der Zapfsäule hat die Tank-Liste Vorrang
+- **Tankbeleg in der Hand** (Issue #11, JerryVay): mit P aus der Mappe liegt der Beleg jetzt mitten im Bild wie die anderen Papiere, mit Lupe (rechte Maustaste) – nicht mehr am Rand neben der Scheibe
+- **Einstellungen aufgeräumt:** Truck nach Situation (Ein- und Aussteigen, In der Kabine, Lenk- und Ruhezeit mit dem Wecker), Motor warmfahren bei „Motor und Pannen“, Anzeige getrennt in Bild und Hinweise, bei Welt die Hilfe-Knöpfe eigen; Kuppel-Unteroptionen nur, wenn zu Fuß gekuppelt wird
+- Log: 3 s nach dem Einschalten der Taschenlampe steht drin, ob das Spiel das Licht bekommt (Issue #13, LLBBC)
+
+### Behoben
+
+- Tankbelege in der Mappe zeigten Beträge über 1.000 falsch („1,120,00 €“)
+- Ein erreichter Tankbetrag konnte nach dem Ausschalten der Tankkarte oder dem Laden eines Spielstands das Tanken sperren
+- Säulenpreis bei Währungen mit kleinem Kurs (z. B. SEK, PLN, CAD) und ATS-Belege in CAD/MXN/EUR (standen immer in USD)
+
+---
+
+### New
+
+- **Warm up the engine** (issue #11, JerryVay, optional under Truck): driving it cold (oil below 50 °C) at high revs or full throttle slowly wears the engine – visible in the game’s damage; a hint comes on a cold start (oil below 40 °C) and when you push it. The game simulates oil and coolant temperature itself (idling, the engine is warm after 2–3 minutes) but doesn’t cool the engine while you sleep – BeyondCab catches up with the same formula, the temperature gauge in the cab shows it
+- **Alarm clock** (issue #11, JerryVay): after sleeping – with the game’s key in the truck, on the bunk or at a bench – an alarm clock rings – two tones to choose from (digital – a real recording – and gentle), volume under Sounds. Optional, switch it on under Truck › “Alarm clock”
+- **Departure check after a break and on game start** (issue #11, JerryVay): not only after coupling, but also after sleeping and when loading a save – once around the truck (tyres, lights …). Optional – switch it on under Trailer › Checks › “Also after a break and on game start”. Driving off right away skips it as before; at the pump the refuelling list comes first
+- **Fuel receipt in your hand** (issue #11, JerryVay): taken from the folder with P, the receipt now sits in the middle of the screen like the other papers, with the magnifier (right mouse button) – no longer at the edge next to the windscreen
+- **Settings tidied up:** Truck by situation (getting in and out, in the cab, driving and rest time with the alarm clock), engine warm-up under “Engine and breakdowns”, Display split into picture and hints, World with its own help buttons; coupling sub-options only when coupling on foot
+- Log: 3 s after switching on the flashlight it shows whether the game receives the light (issue #13, LLBBC)
+
+### Fixed
+
+- Fuel receipts in the folder showed amounts above 1,000 wrongly (“1,120,00 €”)
+- A reached refuelling amount could block refuelling after switching off the fuel card or loading a save
+- Pump price with low-rate currencies (e.g. SEK, PLN, CAD) and ATS receipts in CAD/MXN/EUR (always showed USD)
+
 ## 1.4.9
 
 ### Neu
