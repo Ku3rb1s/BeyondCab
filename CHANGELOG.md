@@ -1,5 +1,39 @@
 # Änderungen · Changelog
 
+## 1.4.11
+
+### Neu
+
+- **Zündung beim Abschließen optional** (Issue #11): Ab Werk stellt der Funkschlüssel beim Abschließen nur noch den Motor ab, die Zündung bleibt an. Wer im Spiel eine eigene Taste für die Zündung hat, kann sie unter Funkschlüssel › „Auch die Zündung aus“ wieder mit abschalten lassen
+- **Lade-/Entlade-Aufforderung ausblendbar** (Issue #11, JerryVay): mit „Spiel-Hinweise ausblenden“ verschwindet bei Frachtbrief und Kuppeln zu Fuß auch „Enter zum Beladen/Entladen“ des Spiels. Das Zeichen gibt dann BeyondCab
+- „Abfahrtskontrolle nach der Pause“ steht jetzt auch unter Truck › Lenk- und Ruhezeit (Issue #11, JerryVay: nicht gefunden)
+- Die Lautstärke des Weckers steht unter Geräusche › Lautstärke am Truck jetzt immer, auch wenn der Wecker aus ist
+
+### Behoben
+
+- **Taschenlampe in der Hand leuchtete nicht** (Issue #13, LLBBC, Nica69514, Okyo-Anon): seit Mitte November reichte ihr Licht nur wenige Zentimeter weit – vom Kopf („In der Hand“ aus) ging es. Jetzt leuchtet sie wieder voll, ohne dass die Lampe selbst grell angestrahlt wird
+- **E startete den Motor nicht mehr** (Issue #11, liu-yue-droid, JerryVay): Beim Abschließen schaltete BeyondCab auch die Zündung aus, und E (Anlasser) startete danach nicht, bis man die Zündung selbst wieder einschaltete
+- Am Ziel kam kein Mitarbeiter für den Frachtbrief, wenn das Spiel nur „Enter zum Entladen“ meldete (eigener Auflieger, oft auf Karten-Mods ohne Navi-Ziel)
+- Unterlegkeile blieben unsichtbar am alten Platz, wenn der Auflieger umgesetzt wurde (Einparken überspringen) – jetzt liegen sie wieder im Staukasten
+- Der Wecker klingelte erst ein paar Sekunden nach dem Aufwachen – nach dem Schlaf-Dialog des Spiels klingelt er jetzt sofort
+
+---
+
+### New
+
+- **Ignition on locking is optional** (issue #11): by default the remote key now only stops the engine when locking, the ignition stays on. If you have a key of its own for the ignition in the game, switch it off too under Remote key › “Ignition off too”
+- **Loading/unloading prompt can be hidden** (issue #11, JerryVay): with “Hide game hints”, the game’s “Enter to load/unload” disappears too when using the CMR and coupling on foot. BeyondCab gives the signal instead
+- “Departure check after the break” is now also under Truck › Driving and rest time (issue #11, JerryVay: couldn’t find it)
+- The alarm clock volume is now always under Sounds › Volume at the truck, even with the alarm clock off
+
+### Fixed
+
+- **Flashlight in your hand gave no light** (issue #13, LLBBC, Nica69514, Okyo-Anon): since mid-November its light only reached a few centimetres – from the head (“In hand” off) it worked. Now it lights up fully again, without the lamp itself being lit up glaringly
+- **E no longer started the engine** (issue #11, liu-yue-droid, JerryVay): locking switched the ignition off too, and E (starter) wouldn’t start the engine afterwards until you switched the ignition back on yourself
+- No worker came for the CMR at the destination when the game only reported “Enter to unload” (own trailer, often on map mods without a navigation target)
+- Wheel chocks stayed invisible at the old spot when the trailer was moved (skipping parking) – now they’re back in the box
+- The alarm clock rang a few seconds after waking up – after the game’s sleep dialog it now rings right away
+
 ## 1.4.10
 
 ### Neu
