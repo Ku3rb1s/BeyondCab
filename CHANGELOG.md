@@ -1,5 +1,69 @@
 # Änderungen · Changelog
 
+## 1.4.12
+
+### Behoben
+
+- **E startet und stoppt den Motor wieder auf einer Taste** (Issue #11, liu-yue-droid): BeyondCab meldete beim Spiel auch „Motor/Elektrik“ an. Das Spiel hielt die Elektrik dadurch für belegt und machte „Motor“ (E) zum reinen Anlasser – ohne eigene Elektrik-Taste tat E gar nichts mehr. Wer „Motor/Elektrik“ selbst belegt hat, bei dem stellt der Funkschlüssel den Motor beim Abschließen jetzt über die Zündung ab (der Anlasser allein stoppt ihn nicht)
+- Tagsüber (ohne Follow-me-home) schaltete das Abschließen die Zündung trotzdem aus – jetzt nur mit „Auch die Zündung aus“
+- Entladen am Ziel mit eigenem Auflieger (1.4.11): das Zeichen galt gleich wieder als „weit weg“ und der Mitarbeiter kam nicht
+- Der Wecker klingelt jetzt wirklich gleich nach dem Schlaf-Dialog (das Spiel pausiert währenddessen – das sah BeyondCab nicht)
+- Schlafen, nachdem die Lenkzeit schon überzogen war, zählte oft nicht (kein Wecker, keine Abfahrtskontrolle)
+- Unterlegkeile gehen nur noch zurück in den Staukasten, wenn derselbe angekuppelte Auflieger umgesetzt wird – nicht beim Wechsel auf einen anderen
+- Truck › Zurücksetzen setzt auch „Abfahrtskontrolle nach der Pause“ zurück
+- Frachtbrief nach dem Laden eines Spielstands oder Profilwechsel: wurde teils mit der Uhrzeit des vorigen Stands geprüft und fehlte dann („älter als die Abholung“); auch ein neuerer Stand nach einem älteren bringt die Papiere jetzt zurück
+- Verlader-Zeichen auf Karten-Mods (Stadt unbekannt) nur noch, wenn das Spiel die Lade-Aufforderung zeigt – vorher drückte BeyondCab an Tankstellen und Rastplätzen „Aktivieren“
+- „Frachtbrief übergeben“ nur noch beim sichtbaren Mitarbeiter
+- Stabilität beim Beenden des Spiels: BeyondCab wartet auf laufende Zeichen- und Klang-Aufrufe, bevor es sich entlädt
+- Fahrtenschreiber: eine nicht rechtzeitig beendete geteilte Ruhe wurde bei jeder Kontrolle erneut bestraft – jetzt einmal
+- Fahrtenschreiber: 10-h-Tage in Restzeit und Wochenblatt gleich gezählt
+- Tankbeleg: der am Terminal getippte Kilometerstand galt auch noch beim nächsten Tankhalt
+- Abschlepp-Rechnung: eine kurz vorher von BeyondCab gebuchte Rechnung (z. B. Pannendienst) verhinderte sie oder stand mit drauf
+- PDF-Export überschreibt keine älteren PDFs mehr (gleicher Name → „ (2)“)
+- Abkoppeln angefangen und losgefahren: Stützen und Leitungen kommen wieder hoch bzw. dran; ein halber Kuppel-Ablauf endet jetzt auch beim Laden eines neueren Spielstands
+- „Alles zurücksetzen“ behält Werte, die nur je Rechner gelten (Menü-Lage, Zielpunkt, Present-Umweg); Menü- und Aktionstaste können nicht mehr auf „keine“ fallen
+- Beifahrersitz/Liege und dann eine Außenkamera: der Truck ließ sich nicht mehr fahren – die Fahrsperre gilt jetzt nur in der Kabinenansicht
+- Controller im Schlaf-Dialog und im Esc-Menü (Liege, Beifahrersitz, Bank) wieder bedienbar
+- Menü beim Fahren öffnen: Lenkrad und Pedale blieben eingefroren
+- „Bergauf langsamer“ wirkte nie – die Steigung wird jetzt über einige Schritte gemessen
+- Spielstand laden während der Rast an der Bank bzw. im Bus: Tasten blieben bis zu 3 min gesperrt bzw. man lief am alten Ort weiter
+- Schnellwahl-Rad: nach einem Fensterwechsel wurde eine Auswahl ausgeführt – jetzt geht es ohne Auswahl zu
+- Bustüren werden nach dem Laden eines Spielstands neu eingeschätzt (vorher schalteten sie teils falsch herum)
+- Unterlegkeile des Auftrags: nach dem Laden von „autosave_job“ lagen teils vier am Auflieger
+- Motor warmfahren: zusammen mit dem bleibenden Schaden nie über 100 %
+
+---
+
+### Fixed
+
+- **E starts and stops the engine on one key again** (issue #11, liu-yue-droid): BeyondCab also registered “Engine electrics” with the game. The game then treated electrics as bound and turned “Engine” (E) into a starter only – without a key of your own for electrics, E did nothing. If you have bound “Engine electrics” yourself, the remote key now stops the engine via the ignition when locking (the starter alone can’t stop it)
+- By day (without follow-me-home), locking still switched the ignition off – now only with “Ignition off too”
+- Unloading at the destination with your own trailer (1.4.11): the signal was dropped as “far away” right away and no worker came
+- The alarm clock now really rings right after the sleep dialog (the game pauses meanwhile – BeyondCab didn’t see it)
+- Sleeping after the driving time had already run out often didn’t count (no alarm, no departure check)
+- Wheel chocks only go back into the box when the same coupled trailer is moved – not when switching to another trailer
+- Truck › Reset also resets “Departure check after the break”
+- Consignment note after loading a save or switching profile: it was sometimes checked against the previous clock and went missing (“older than the pickup”); loading a newer save after an older one now brings the papers back too
+- Loader signal on map mods (unknown city) only while the game shows the loading prompt – before, BeyondCab pressed “Activate” at fuel stations and rest areas
+- “Hand over consignment note” only at a visible worker
+- Stability when quitting the game: BeyondCab waits for running drawing and sound calls before it unloads
+- Tachograph: a split rest not finished in time was fined again at every check – now once
+- Tachograph: 10-hour days counted the same in remaining time and the weekly sheet
+- Fuel receipt: the odometer typed at the terminal was still used at the next fuel stop
+- Towing invoice: a bill BeyondCab charged shortly before (e.g. breakdown service) prevented it or was included in it
+- PDF export no longer overwrites older PDFs (same name → “ (2)”)
+- Started uncoupling and drove off: landing gear goes back up and lines back on; a half-finished coupling sequence now also ends when loading a newer save
+- “Reset all” keeps per-PC values (menu position, aim point, Present workaround); menu and action key can no longer end up as “none”
+- Passenger seat/bunk and then an outside camera: the truck couldn’t be driven any more – the drive lock now only applies in the cab view
+- Controller works again in the sleep dialog and the Esc menu (bunk, passenger seat, bench)
+- Opening the menu while driving: steering wheel and pedals stayed frozen
+- “Uphill slower” never worked – the slope is now measured over a few steps
+- Loading a save while resting at a bench or in the coach: keys stayed blocked for up to 3 min or you kept walking at the old place
+- Quick-select wheel: after switching windows a choice was made – now it closes without one
+- Coach doors are estimated again after loading a save (before, they sometimes toggled the wrong way)
+- Job wheel chocks: after loading “autosave_job” there were sometimes four at the trailer
+- Engine warm-up: never above 100 % together with the permanent damage
+
 ## 1.4.11
 
 ### Neu
