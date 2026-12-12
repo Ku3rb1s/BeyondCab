@@ -16,7 +16,7 @@ Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken
 
 [English](README.md) · Deutsch · [Was ist neu?](CHANGELOG.md)
 
-<img src="bilder/einstellungen-de.png" alt="BeyondCab im Spiel: Einstellungsmenü" width="900">
+<img src="bilder/einstellungen-150-de.png" alt="BeyondCab im Spiel: Einstellungsmenü" width="900">
 
 </div>
 
@@ -58,7 +58,7 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 
 | | |
 |---|---|
-| ![Frachtbrief](bilder/frachtbrief-de.png) | ![Bill of Lading](bilder/bill-of-lading.png) |
+| ![Frachtbrief](bilder/frachtbrief-de.png) | ![Bill of Lading](bilder/bill-of-lading-150.png) |
 | CMR-Frachtbrief (ETS2), quittiert | Bill of Lading mit HAZMAT (ATS) |
 | ![Papiermappe](bilder/papiermappe-de.png) | ![Schnellwahl](bilder/schnellwahl-140-de.png) |
 | Papiermappe (P) mit Fächern | Schnellwahl-Rad (Tab halten) |
@@ -66,7 +66,7 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 | Tankbeleg, Kartenterminal und Zapfsäule | Dasselbe in ATS: Gallonen und Dollar |
 | ![Schriftliche Weisungen](bilder/weisungen-de.png) | ![ELD](bilder/eld.png) |
 | Schriftliche Weisungen nach ADR | ELD-Protokoll (ATS) |
-| ![Staukasten](bilder/staukasten-de.png) | ![Rechnung](bilder/rechnung-de.png) |
+| ![Staukasten](bilder/staukasten-150-de.png) | ![Rechnung](bilder/rechnung-de.png) |
 | Staukasten mit Werkzeugkoffer (Pannenkit) und Reservekanister | Rechnung vom Pannendienst in der Mappe |
 
 ## Voraussetzungen
@@ -297,7 +297,7 @@ Windows-Einstellungen → **Apps** → BeyondCab → Deinstallieren, oder das Se
 BeyondCab ist ein eigenes Projekt und kein Ableger oder Nachbau eines anderen Plugins, auch nicht von TM Real Walk. Es enthält **keinen Code, keine Modelle, keine Geräusche, keine Bilder und keine Texte** aus TM Real Walk oder einem anderen Walk-Plugin.
 
 - **Code:** von Grund auf neu geschrieben, seit dem 21.10.2026, rund 690 Änderungen im eigenen Quellcode-Repository. Fremder Code nur aus den offenen Projekten unter „Lizenzen und Danke“
-- **Modelle** (Unterlegkeil, Campingstuhl, Taschenlampe, Klemmbrett, Feuerlöscher, Verbandkasten, Arbeitsleuchte, Werkzeugkoffer): per eigenem Skript erzeugt. Fahrzeuge wie der Abschleppwagen sind Modelle aus deinem eigenen Spiel – mitgeliefert wird davon nichts
+- **Modelle** (Unterlegkeil, Campingstuhl, Taschenlampe, Klemmbrett, Feuerlöscher, Verbandkasten, Arbeitsleuchte, Werkzeugkoffer, Reservekanister): per eigenem Skript erzeugt. Fahrzeuge wie der Abschleppwagen sind Modelle aus deinem eigenen Spiel – mitgeliefert wird davon nichts
 - **Geräusche:** Kenney (CC0) und Pixabay, jede Datei mit Quelle belegt; dazu Geräusche, die direkt aus deinem Spiel gelesen werden
 
 Manche Abläufe ähneln sich – das liegt am Spiel: Aussteigen, Kuppeln, Tanken und Papiere laufen in ETS2 und ATS nun mal ähnlich ab. Die Umsetzung in BeyondCab ist trotzdem komplett eigene Arbeit. BeyondCab ist kostenlos.
