@@ -7,7 +7,7 @@
 **Raus aus der Kabine.**<br>
 Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken, Pannen beheben und Pause machen – zu Fuß und aus der Ich-Sicht in **Euro Truck Simulator 2** und **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.4.12-ff9500)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.5.0-ff9500)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 und ATS](https://img.shields.io/badge/Spiele-ETS2%20%7C%20ATS-34c759)
 ![Kostenlos](https://img.shields.io/badge/kostenlos-ohne%20Konto-ff9f0a)
@@ -67,7 +67,7 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 | ![Schriftliche Weisungen](bilder/weisungen-de.png) | ![ELD](bilder/eld.png) |
 | Schriftliche Weisungen nach ADR | ELD-Protokoll (ATS) |
 | ![Staukasten](bilder/staukasten-de.png) | ![Rechnung](bilder/rechnung-de.png) |
-| Staukasten mit Werkzeugkoffer (Pannenkit) | Rechnung vom Pannendienst in der Mappe |
+| Staukasten mit Werkzeugkoffer (Pannenkit) und Reservekanister | Rechnung vom Pannendienst in der Mappe |
 
 ## Voraussetzungen
 
@@ -85,6 +85,7 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 <summary><b>Laufen</b></summary>
 
 - Aussteigen mit der Aktionstaste, wenn die Feststellbremse gezogen ist. Die Tür geht auf, du stehst neben dem Truck – auch auf der Beifahrerseite
+- Ein- und Aussteigen zum Ansehen (abschaltbar): vom Sitz hoch zur Tür, draußen über die Stufen auf den Boden; beim Einsteigen auf die erste Stufe, hoch in die Kabine und hinsetzen – an Fahrer- und Beifahrertür, bei Links- und Rechtslenkern
 - Gehen, Rennen, Springen, Ducken. Bergauf langsamer, leichtes Kopfwippen, Körpergröße einstellbar
 - Der Boden kommt aus der Physik des Spiels: Gehwege, Rampen, Treppen, Laderampen. Leitplanken, Zäune und Fahrzeuge halten dich auf
 - Schritte klingen je nach Untergrund (Asphalt, Kies, Gras, Metall, Schnee, Holz), bei Regen und auf nassem Boden nass
@@ -98,6 +99,7 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 <summary><b>Im Truck</b></summary>
 
 - Auf den Beifahrersitz wechseln (zum anderen Sitz schauen) oder dich in einer Schlafkabine aufs Bett legen (im Stand mit Feststellbremse über die Schulter nach hinten zur Kabinenmitte schauen). Ob dein Truck ein Bett hat, erkennt das Plugin selbst
+- Ladebild (optional): Nach Spielstart und Spielstand bleibt das Bild schwarz, bis die Umgebung nachgeladen ist
 - Auf dem Bett: Taste halten zum Schlafen (über den Schlaf-Dialog des Spiels)
 - Auf Beifahrersitz und Bett fährt der Truck nicht los: Gas, Bremse, Lenken und Controller gehen dort nicht ans Spiel, die Maus zum Umsehen schon
 - Am Beifahrersitz und auf dem Bett klingt es wie in der Kabine, nicht wie draußen
@@ -125,7 +127,7 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 
 - Bei jedem Auftrag steht ein Lager-Mitarbeiter neben dem Auflieger und gibt dir die Papiere: in ETS2 der CMR-Frachtbrief im Durchschreibesatz, in ATS die Bill of Lading – mit Firmen, Städten, Ladung, Gewicht und Kennzeichen aus dem Auftrag
 - Du unterschreibst selbst mit der Maus und drückst deinen Stempel drauf. Die Firma kommt aus deinem Spielprofil (oder du trägst eine eigene ein), dazu dein Name als Fahrer
-- Am Ziel gibst du sie beim Mitarbeiter ab, nach dem Entladen bekommst du sie quittiert zurück. „Parken überspringen“ zählt wie die Übergabe
+- Am Ziel gibst du sie beim Mitarbeiter ab, nach dem Entladen bekommst du sie quittiert zurück. Eine Checkliste zeigt beim Beladen und am Ziel, was dran ist (Keile, Plombe, Frachtbrief); G blendet sie aus, G halten überspringt Be- bzw. Entladen zu Fuß. „Parken überspringen“ zählt wie die Übergabe
 - Verplombte Auflieger, eigener Auflieger mit Verladeschein, Palettentausch (ETS2), Wiegeschein bei Tank, Silo und Schüttgut
 - Eigener Auflieger zu Fuß: Liegen beim Absender beide Unterlegkeile, bekommt der Verlader das Zeichen und das Spiel lädt. Am Ziel wird nach der Frachtbrief-Übergabe entladen – ohne zurück in den Truck und Enter
 - Gefahrgut: in ETS2 nach ADR mit Schriftlichen Weisungen, in ATS nach 49 CFR mit HAZMAT-Kennzeichnung und ERG-Leitfaden
@@ -142,7 +144,7 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 <details>
 <summary><b>Führerschein, Kontrollen und Bußgeld</b></summary>
 
-- Dein Führerschein (ETS2) bzw. deine CDL (ATS) als Karte: Name, Geburtsdatum, Foto (Profilbild aus dem Spiel oder ein eigenes), Klassen, ADR-Bescheinigung und Code 95 – in ATS CDL-Klasse, Endorsements und DOT Medical Card. Einstellen in der Einführung oder unter Papiere › Führerschein
+- Dein Führerschein (ETS2) bzw. deine CDL (ATS) als Karte: Name, Geburtsdatum, Foto (Profilbild aus dem Spiel oder ein eigenes), Klassen, ADR-Bescheinigung und Code 95 – in ATS CDL-Klasse, Endorsements und DOT Medical Card. Einstellen in der Einführung oder unter Papiermappe › Führerschein
 - Beim Annehmen eines Auftrags zeigt eine Karte oben rechts, ob dein Führerschein reicht. Ohne gültige ADR-Bescheinigung bzw. Hazmat-Endorsement gibt der Verlader keine Gefahrgut-Papiere heraus
 - Polizei und DOT prüfen Klasse und Nachweise, an Wiegestationen in ATS CDL und Medical Card. Nachweise laufen ab – eine Woche vorher kommt eine Erinnerung, verlängert wird im Menü
 - Nach einer Kontrolle oder dem Blitzer kommt ein Bußgeldbescheid als Brief: in Deutschland nach OWiG, im Ausland mit Titel in der Landessprache, in ATS als Traffic Citation
@@ -183,6 +185,7 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 - Betrag vorwählen am Terminal (optional): Das Tanken hört kurz davor auf; Enter ohne Betrag tankt voll
 - Die Anzeige der Säule zählt Betrag und Menge mit, danach gibt es einen Beleg mit dem Preis des Landes bzw. Bundesstaats, Kennzeichen und Kilometerstand. Mit P aus der Mappe nehmen und mit der Lupe lesen
 - Beträge auf Belegen, Rechnungen, Bescheiden und an der Säule stehen in der Währung, die im Spiel eingestellt ist – auch aus Wirtschafts-Mods (z. B. Kenia-Schilling)
+- Reservekanister (50 l) aus dem Staukasten: zum Tankdeckel tragen und einfüllen, an der Tankstelle zum Säulenpreis wieder füllen
 - Klappt auch an Tankstellen von Karten-Mods (das Spiel meldet „an der Säule“)
 
 </details>
@@ -202,7 +205,7 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 <summary><b>Funkschlüssel, Ausrüstung und mehr</b></summary>
 
 - Funkschlüssel: ab- und aufschließen mit Blinkern und auf Wunsch kurzem Hupen, am Truck halten für die Fenster, weit weg halten zum Finden. Follow-me-home und automatisches Abschließen
-- Im Staukasten hinter der Kabine: Warnleuchten, Pylonen, Warndreieck, Unterlegkeile, Feuerlöscher, Erste-Hilfe-Kasten, Werkzeugkoffer, eine Akku-Arbeitsleuchte auf Dreibein und ein Campingstuhl. Rausnehmen, aufstellen, wieder einsammeln – sie werfen echte Schatten wie die Objekte des Spiels
+- Im Staukasten hinter der Kabine: Warnleuchten, Pylonen, Warndreieck, Unterlegkeile, Feuerlöscher, Erste-Hilfe-Kasten, Werkzeugkoffer, Reservekanister, eine Akku-Arbeitsleuchte auf Dreibein und ein Campingstuhl. Rausnehmen, aufstellen, wieder einsammeln – sie werfen echte Schatten wie die Objekte des Spiels
 - Der Staukasten zeigt alles in Gruppen: wählen mit dem Maus-Zeiger, dem Controller-Stick oder den Zifferntasten
 - Schnellwahl-Rad (Tab halten), Bänke an Rastplätzen zum Pause machen
 - Taschenlampe in der Hand oder am Kopf, mit mehreren Modi samt SOS
@@ -230,6 +233,7 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 | K | RB | Funkschlüssel: kurz ab-/aufschließen, am Truck halten: Fenster, weiter weg halten: Truck finden |
 | P | Y | Papiermappe; darin öffnen 1–4 (Controller: Steuerkreuz) ein Blatt |
 | Tab (halten) | Steuerkreuz hoch | Schnellwahl (dort auch den Pannendienst rufen) |
+| G | Steuerkreuz runter | Checkliste aus/ein; halten: Be- bzw. Entladen zu Fuß überspringen |
 | J | – | anschnallen |
 | rechte Maustaste | LT | Zoom; auf Papieren die Lupe (Maus verschiebt sie) |
 | Strg + F7 | – | Menü (mit Suchfeld) |

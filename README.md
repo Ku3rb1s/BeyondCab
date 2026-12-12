@@ -7,7 +7,7 @@
 **Step out of the cab.**<br>
 Get out, walk around your truck, couple by hand, sign your papers, refuel, fix breakdowns and take a break – on foot and in first person in **Euro Truck Simulator 2** and **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.4.12-ff9500)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.5.0-ff9500)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 and ATS](https://img.shields.io/badge/Games-ETS2%20%7C%20ATS-34c759)
 ![Free](https://img.shields.io/badge/free-no%20account-ff9f0a)
@@ -67,7 +67,7 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 | ![Instructions in writing](bilder/weisungen-en.png) | ![ELD](bilder/eld.png) |
 | ADR instructions in writing | ELD record (ATS) |
 | ![Storage box](bilder/staukasten-en.png) | ![Invoice](bilder/rechnung-en.png) |
-| Storage box with toolbox (repair kit) | Breakdown service invoice in the paper folder |
+| Storage box with toolbox (repair kit) and spare fuel can | Breakdown service invoice in the paper folder |
 
 ## Requirements
 
@@ -85,6 +85,7 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 <summary><b>Walking</b></summary>
 
 - Get out with the action key once the parking brake is on. The door opens and you're standing next to the truck – on the passenger side too
+- Getting in and out shown (can be turned off): up from the seat to the door, down the steps to the ground outside; getting in, onto the first step, up into the cab and sit down – at the driver and passenger door, left- and right-hand drive
 - Walk, run, jump, crouch. Slower uphill, slight head bob, adjustable body height
 - The ground comes from the game's physics: pavements, ramps, stairs, loading docks. Crash barriers, fences and vehicles stop you
 - Footsteps sound different on asphalt, gravel, grass, metal, snow and wood, and wet in the rain and on wet ground
@@ -98,6 +99,7 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 <summary><b>In the truck</b></summary>
 
 - Switch to the passenger seat (look at the other seat) or lie down on the bed in a sleeper cab (stopped with the parking brake on, look back over your shoulder towards the middle of the cab). The plugin finds out by itself whether your truck has a bed
+- Loading screen (optional): after starting the game or loading a save the screen stays black until the surroundings have loaded
 - On the bed: hold the key to sleep (using the game's sleep dialog)
 - On the passenger seat and the bed the truck doesn't drive off: throttle, brake, steering and controller don't reach the game there, the mouse for looking around does
 - On the passenger seat and on the bed it sounds like the cab, not like outside
@@ -125,7 +127,7 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 
 - On every job a warehouse worker stands next to the trailer and hands you the papers: in ETS2 the multi-part CMR consignment note, in ATS the Bill of Lading – with companies, cities, cargo, weight and plates from the job
 - You sign with the mouse and stamp it yourself. Your company comes from your game profile (or set your own), with your name as the driver
-- At the destination you hand them to the worker and get them back signed after unloading. “Skip parking” counts as the hand-over
+- At the destination you hand them to the worker and get them back signed after unloading. A checklist shows what is next at loading and at the destination (chocks, seal, consignment note); G hides it, holding G skips loading or unloading on foot. “Skip parking” counts as the hand-over
 - Sealed trailers, your own trailer with a loading sheet, pallet exchange (ETS2), weighing tickets for tank, silo and bulk loads
 - Your own trailer on foot: once both wheel chocks are placed at the sender, the loader gets the signal and the game loads. At the destination it unloads after you hand over the consignment note – no getting back in to press Enter
 - Dangerous goods: in ETS2 per ADR with instructions in writing, in ATS per 49 CFR with HAZMAT marking and the ERG guide
@@ -142,7 +144,7 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 <details>
 <summary><b>Driving licence, checks and fines</b></summary>
 
-- Your driving licence (ETS2) or CDL (ATS) as a card: name, date of birth, photo (your game profile picture or your own), classes, ADR certificate and code 95 – in ATS CDL class, endorsements and DOT medical card. Set it up in the introduction or under Papers › Licence
+- Your driving licence (ETS2) or CDL (ATS) as a card: name, date of birth, photo (your game profile picture or your own), classes, ADR certificate and code 95 – in ATS CDL class, endorsements and DOT medical card. Set it up in the introduction or under Paper folder › Licence
 - When you accept a job, a card at the top right shows whether your licence covers it. Without a valid ADR certificate or hazmat endorsement the shipper won't hand out dangerous goods papers
 - Police and DOT check class and certificates, ATS weigh stations check CDL and medical card. Certificates expire – you get a reminder a week before and renew them in the menu
 - After a check or a speed camera a notice of fine arrives as a letter: in Germany under the OWiG, abroad with the title in the local language, in ATS as a traffic citation
@@ -183,6 +185,7 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 - Preset an amount at the terminal (optional): refuelling stops right before it; Enter without an amount fills up
 - The pump display counts amount and volume, and you get a receipt with the local price, plates and odometer. Take it out of the paper folder with P and read it with the magnifier
 - Amounts on receipts, invoices, fines and the pump are in the currency you've set in the game – also from economy mods (e.g. Kenyan shilling)
+- Spare fuel can (50 l) from the storage box: carry it to the fuel cap and pour it in, refill it at the pump price at fuel stations
 - Works at fuel stations of map mods too (the game reports "at the pump")
 
 </details>
@@ -202,7 +205,7 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 <summary><b>Remote key, equipment and more</b></summary>
 
 - Remote key: lock and unlock with indicators and an optional short honk, hold at the truck for the windows, hold far away to find it. Follow-me-home and automatic locking
-- In the storage box behind the cab: warning lights, cones, warning triangle, chocks, fire extinguisher, first aid kit, toolbox, a battery work light on a tripod and a camping chair. Take them out, place them, pick them up again – they cast real shadows like the game's own objects
+- In the storage box behind the cab: warning lights, cones, warning triangle, chocks, fire extinguisher, first aid kit, toolbox, spare fuel can, a battery work light on a tripod and a camping chair. Take them out, place them, pick them up again – they cast real shadows like the game's own objects
 - The storage box shows everything in groups: pick with the mouse pointer, the controller stick or the number keys
 - Quick menu (hold Tab), benches at rest areas to take a break
 - Flashlight in your hand or on your head, with several modes including SOS
@@ -230,6 +233,7 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 | K | RB | remote key: tap to lock/unlock, hold at the truck: windows, hold further away: find the truck |
 | P | Y | paper folder; 1–4 (controller: D-pad) opens a sheet |
 | Tab (hold) | D-pad up | quick menu (also calls the breakdown service) |
+| G | D-pad down | checklist off/on; hold: skip loading or unloading on foot |
 | J | – | seatbelt |
 | right mouse button | LT | zoom; magnifier on papers (move it with the mouse) |
 | Ctrl + F7 | – | menu (with search box) |
