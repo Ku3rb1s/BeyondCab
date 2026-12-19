@@ -7,7 +7,7 @@
 **Raus aus der Kabine.**<br>
 Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken, Pannen beheben und Pause machen – zu Fuß und aus der Ich-Sicht in **Euro Truck Simulator 2** und **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.5.1-ff9500)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.5.1.1-ff9500)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 und ATS](https://img.shields.io/badge/Spiele-ETS2%20%7C%20ATS-34c759)
 ![Kostenlos](https://img.shields.io/badge/kostenlos-ohne%20Konto-ff9f0a)
@@ -117,7 +117,7 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 - Ankoppeln: unterfahren, Sattelkupplung prüfen, Leitungen anschließen, Stützen hochkurbeln, Keile entfernen. Danach Schlepptest
 - Hydraulische Stützen (zum Beispiel am Autotransporter) fährst du per Knopf statt zu kurbeln – mit eigenen Schritten und Geräuschen
 - Optional mehr Schritte: Sicherung am Kupplungshebel, Anhänger-Feststellbremse (roter Knopf), Beleuchtung prüfen
-- Eine Checkliste führt dich vom Unterfahren bis zum letzten Schritt und sagt Bescheid, wenn die Spieloption „Erweitertes Ankoppeln“ noch aus ist. Hängt einmal etwas fest, setzt „Kuppeln hängt fest?“ im Menü den Ablauf zurück
+- Eine Checkliste führt dich vom Unterfahren bis zum letzten Schritt und sagt Bescheid, wenn die Spieloption „Fortgeschrittenes Auflieger-Aufsatteln“ noch aus ist. Hängt einmal etwas fest, setzt „Kuppeln hängt fest?“ im Menü den Ablauf zurück
 - Nach dem Ankuppeln einmal um Truck und Auflieger gehen: Reifen, Licht, Ladung und Türen, beim Kühlauflieger das Kühlgerät
 
 </details>
@@ -218,7 +218,7 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 - Das Menü lässt sich an einer freien Stelle anfassen und verschieben (z. B. bei mehreren Monitoren), Doppelklick holt es zurück in die Mitte
 - Mehrere Monitore: Zielpunkt (Fadenkreuz, Hinweise und worauf du schaust) in die Mitte des vorderen Bildschirms schieben – Anzeige › Zielpunkt
 - Automatische Updates; Einstellungen exportieren und importieren, dazu automatische Sicherungen (die letzten 10) zum Wiederherstellen
-- Sprachen: Deutsch, Englisch, Russisch (Dank an boss-22-boss), Chinesisch vereinfacht und traditionell (Dank an LLBBC)
+- Sprachen: Deutsch, Englisch, Russisch (Dank an boss-22-boss), Chinesisch vereinfacht und traditionell (Dank an LLBBC), Spanisch (Dank an PottyST)
 
 </details>
 
@@ -271,7 +271,7 @@ Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
 
 **Das Menü erscheint nicht.** Prüfe im Spiel-Log, ob `[BeyondCab]` auftaucht. Wenn nicht, liegt die DLL nicht im richtigen Ordner oder die SDK-Meldung beim Start wurde abgelehnt.
 
-**Kuppeln zu Fuß startet nicht.** In den Spieloptionen unter Gameplay „Erweitertes Ankoppeln“ einschalten – die Checkliste erinnert daran. Dann rückwärts unter den Auflieger, bis er einrastet, Feststellbremse ziehen und aussteigen.
+**Kuppeln zu Fuß startet nicht.** In den Spieloptionen unter Gameplay „Fortgeschrittenes Auflieger-Aufsatteln“ einschalten – die Checkliste erinnert daran. Dann rückwärts unter den Auflieger, bis er einrastet, Feststellbremse ziehen und aussteigen.
 
 **Ich will keinen Papierkram.** Frachtpapiere, Tankkarte, Unterlegkeile bei Aufträgen und Fahrerkarte bzw. ELD lassen sich im Menü einzeln abschalten.
 
