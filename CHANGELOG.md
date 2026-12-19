@@ -1,5 +1,117 @@
 # Änderungen · Changelog
 
+## 1.5.1
+
+### Neu
+
+- **Nachtanken an derselben Säule** (Issue #14, JerryVay): Ist der vorgewählte Betrag erreicht, Deckel zu und wieder auf – dann am Terminal neu bezahlen (mit neuem Betrag) und weitertanken. Beide Zahlungen stehen auf einem Beleg
+- **Tempo beim Tanken** (Issue #14, JerryVay): unter Tanken und Pannen wählbar – wie im Spiel, zügig (etwa 10 l/s) oder echt (etwa 2 l/s)
+- **Neue Road-Trip-Autos (ATS)**: BeyondCab erkennt Autos jetzt an den Spieldateien statt an einer festen Liste – damit auch die aus „RAM & Dodge“. Das Pack konnte noch nicht im Spiel geprüft werden
+- **Selbst abschnallen** (Issue #14): auf Wunsch – Aussteigen und Platzwechsel gehen erst, wenn der Gurt offen ist
+- **Preis am Kartenterminal** (Issue #14): Beim Betrag zeigt das Terminal den Preis dieser Säule je Liter (ATS: je Gallone), in der Währung des Spiels
+
+### Behoben
+
+- **Gespeichertes geht nicht mehr verloren, wenn eine Datei gesperrt ist**: Hielt ein anderes Programm (OneDrive, Virenscanner, Sicherung) beim Laden eine Profil-Datei fest, galt sie als leer und wurde überschrieben – Papiere, Frachtbriefe, Lenkzeiten, Pannenkit oder aufgestellte Ausrüstung waren weg. Jetzt wartet BeyondCab, bis sie lesbar ist
+- **Truck rollt beim Aussteigen**: Fährt er während der Schwarzblende an oder geht die Feststellbremse auf, bleibt man sitzen. Rollt er weg, während man draußen ist, kommt ein Hinweis – bremsen muss man selbst
+- **Lenkrad und Pedale zu Fuß**: Mit ausgeschaltetem Controller lenkten sie weiter den leeren Truck
+- **Nach dem Laden eines Spielstands**: Unterlegkeile und Aufgestelltes richteten sich kurz nach der alten Position von Truck und Auflieger – Keile lagen am falschen Platz oder Ausrüstung kam in den Kasten zurück
+- **Böschung neben der Fahrertür**: Liegt der Boden dort höher als der Truck, steht man darauf statt darin
+- **Kartenterminal**: Der Betrag lässt sich auch mit der Maus eintippen
+- **Nachtanken**: Auch wenn man den Deckel sofort nach dem Betrag schließt, kann man neu bezahlen; der eingetippte Kilometerstand bleibt auf dem Beleg
+- **Fahrsperre**: Schreibt die Feststellbremse erst, wenn ihre Stelle im Spiel beim Anziehen und beim Lösen gestimmt hat
+- **Kurieraufträge nach dem Laden (ATS)**: Nahm man nach einem älteren Spielstand denselben Auftrag noch einmal an, galt die Sendung schon als abgeholt; nach der Übergabe geladen ließ er sich nicht mehr abliefern, und ein offener Lieferschein wanderte in den nächsten Auftrag. Wechselt man direkt nach der Übergabe aus dem Spiel, wird jetzt abgeliefert, sobald man zurück ist
+- **Frachtbrief nach dem Laden**: Bußgeld-Vermerk, Unterschrift und Land des Absenders bleiben, wie sie waren, und der Brief fehlt nicht mehr in der Mappe. Nach „Parken überspringen“ und einem älteren Spielstand galt er weiter als abgegeben
+- **Polizei**: Nach einem Neustart kosteten schon bezahlte Lenkzeit-Verstöße bei der nächsten Kontrolle noch einmal; ein Blitzer-Brief konnte beim Profilwechsel das falsche Profil treffen
+- **Fähre**: Bei der Ausreise aus Dover meldete sich manchmal die Kontrolle für die Einreise nach Großbritannien
+- **Belege**: Tankbeleg an der Grenze mit Steuersatz und Land aus dem Spiel statt 19 %; Terminal und Säule zeigen auf Karten-Mods dieselbe Nummer; unbekannte Absender-Städte bekommen kein falsches Land; Verladeschein in ATS in Pfund
+- **Kleinigkeiten**: Ein im Truck gehaltener Controller-Knopf löst keinen neu erscheinenden Hinweis mehr aus; nach fehlgeschlagener Update-Suche bietet das Menü nicht mehr dieselbe Version an; Auf- und gleich wieder Abschließen im Dunkeln verstellt das Licht nicht mehr
+- **Betrag an der Säule stimmt jetzt genau** (Issue #14, JerryVay): Das Spiel tankt in Portionen von bis zu 16 Litern, der vorgewählte Betrag wurde dadurch deutlich überschritten. Jetzt ist genau am Betrag Schluss, und abgebucht wird genau das Getankte
+- **Kuppeln: Die Liste führt jetzt durch den ganzen Ablauf** (Issue #16, neranjana95): Nach Frachtbrief und Plombe verschwand sie, und nirgends stand, wie es weitergeht. Jetzt kommt „Rückwärts unter den Auflieger, bis er einrastet“, danach jeder Handgriff – auch schon vor dem ersten. Ist die Spieloption „Erweitertes Ankoppeln“ aus, steht das als erster Punkt in der Liste. Am Ziel zeigt sie nach der Übergabe die Schritte zum Abkoppeln
+- **Land auf Bescheiden, Rechnungen und Unterschriften aus dem Spiel** (Issue #14, JerryVay): BeyondCab liest jetzt, in welchem Land der Truck laut Spiel steht – auch auf Karten-Mods. Bisher galt das Land der nächsten bekannten Stadt; auf einer Afrika-Karte waren das z. B. immer griechische Namen. Jetzt steht dort etwa „Verkehrspolizei Kenya“, und die Namen passen zum Land (bei Ländern aus Mods gemischt). An Grenzen zählt das Land, in dem man wirklich steht. Kann BeyondCab das Land nicht lesen, steht auf Karten-Mods kein falsches Land mehr, sondern allgemein „Verkehrspolizei“ – auch auf Tank-, Maut-, Pannendienst- und Abschlepp-Belegen. Auf Karten-Mods mit Linksverkehr (z. B. Kenia) stellen Pannenkit und Pannendienst jetzt auf die richtige Straßenseite
+- **Nachtanken**: Nach verbrauchtem Betrag zeigte der Hinweis „Tankdeckel schließen“ und die Tank-Liste war abgehakt, obwohl neu bezahlt werden sollte. Stieg man nach erreichtem Betrag gleich ein, blieb die alte Zahlung hängen – jetzt wie beim Schließen von Hand
+- **Road-Trip-Auto**: Meldungen sagen „Das Auto rollt noch“ statt „Der Auto …“; im Reisebus „dieses Busses“
+- **Road-Trip-Auto, Durchsicht**: keine Liege und keine ELD-Anmeldung mehr im Pkw; Tankdeckel-Punkt am hinteren Kotflügel statt hinter dem Auto; Beleg, Säule und Terminal sagen „Benzin“; auf die Sendung auf dem Beifahrersitz kann man sich nicht mehr setzen; nach dem Laden gilt kein alter, schon quittierter Lieferschein mehr
+- **Reisebus-Pannendienst**: Steht man draußen weiter weg, geht der Mechaniker zur Tür rechts statt zur Fahrerseite links
+- **Pannenkit und Pannendienst im Road-Trip-Auto und im Reisebus** (Issue #15, Ivvyone677): waren dort bisher gesperrt. Jetzt geht beides auch im Pkw (ATS Road Trip) und in den Reisebussen (Coach-DLC). Die Reparaturstellen richten sich nach dem Fahrzeug: beim Reisebus liegt der Motor hinten und die Stelle für die Kabine an der langen Front; der Platz für den Wagen des Pannendiensts rechnet mit den Überhängen von Pkw und Bus (Maße aus den Spielmodellen)
+- **Pannendienst im Reisebus**: Sitzt man am Fahrerplatz oder läuft im Bus, kommt der Mechaniker mit der Rechnung zur Einstiegstür rechts vorn – nicht mehr zu einer Fahrertür, die es beim Bus nicht gibt
+- **Im Auto**: Die Fahrgestell-Stelle liegt hinter dem Hinterrad (an der Achsmitte gewann sonst „Einsteigen“), „Karosserie“ statt „Kabine“, „Motorhaube öffnen“; der Mechaniker kniet näher am Rad
+- **Meldungen sagen „Auto“ bzw. „Bus“ statt „Truck“** – jetzt auch in den eigenen Einblendungen, nicht nur in der Meldungsbox des Spiels. Der Kanister erscheint im Bus und im Pickup nicht mehr in der Pannenkit-Liste
+
+---
+- **Wand neben der Tür**: Ist neben der Fahrertür kein Platz, steigt man auf der anderen Seite aus statt in die Wand
+- **Schranken und Tore**: Was sich für den Fußgänger geöffnet hat, geht hinter dem Zug wieder zu und beim nächsten Mal wieder auf – vorher blieb es offen
+- **Esc-Menü**: Fenstermotor und Schnellwahl bleiben nicht mehr hängen, und beim Kuppeln läuft die Zeit während der Pause nicht ab
+- **Pedale beim Aussteigen**: Wer mit getretenem Gaspedal ausstieg, ließ den Motor hochdrehen, bis er wieder einstieg
+- **Aussteigen bei starkem Ruckeln**: Kam die Entwicklerkamera erst spät, hing man darin fest. Wird während des Aussteigens ein Spielstand geladen, bleibt man sitzen
+- **Pannenkit**: Nach dem Laden eines weniger beschädigten Spielstands wurde es wie in der Werkstatt aufgefüllt und berechnet
+- **Alt+F4** schließt das Spiel auch beim Laufen und im Menü
+- **Tasten beim Beenden**: Vom Plugin gedrückte Tasten (z. B. Enter beim Tanken) bleiben nach dem Schließen des Spiels nicht mehr gedrückt
+- **Eigenes Führerscheinfoto** geht auch mit kyrillischen oder chinesischen Zeichen im Ordnernamen
+- **Belege und Stempel**: Umlaute und andere Sonderzeichen stehen in Großschrift richtig („KÖLN“)
+- **Updateprüfung**: Eine abgebrochene Abfrage meldete „Aktuell“
+- **Setup**: Das Fenster schlägt den Ordner vor, in dem BeyondCab schon installiert ist
+- **Marken am Auflieger an Steigungen**: Prüfpunkte, Plombe, Stützen und Lichter sitzen jetzt auch am Hang auf der richtigen Höhe – bei 8 % lagen sie am Heck rund 0,6 m daneben
+- **Truck versetzt, während man draußen ist** (z. B. mit F7 abgeschleppt): Man steht danach wieder neben dem Truck
+- **Lange Überfahrten**: Eine Fähre von über 24 Stunden gilt nicht mehr als geladener Spielstand
+- **Nach einem Fehler**: Schaltet sich BeyondCab zu Fuß ab, sitzt man wieder im Truck und bekommt eine Meldung
+- **Auftrag endet beim Unterschreiben**: Das Blatt geht weg und blockiert nicht weiter
+- **Kleineres**: Menütext zum Pannenkit (das Fahrgestell lässt sich mit Kabelbindern reparieren), Campingstuhl stand beim Anstoßen 9 cm versetzt, Anzeige nach „sdk reinit“, Verkehr hält nach einer Notabschaltung nicht mehr vor nichts, Fehler in Telemetrie-Meldungen beenden das Spiel nicht mehr
+
+### New
+
+- **Refuel again at the same pump** (issue #14, JerryVay): once the preset amount is reached, close the cap and open it again – then pay again at the terminal (with a new amount) and keep refuelling. Both payments end up on one receipt
+- **Refuelling speed** (issue #14, JerryVay): under Fuel and breakdowns choose like the game, steady (about 10 l/s) or realistic (about 2 l/s)
+- **New Road Trip cars (ATS)**: BeyondCab now recognises cars from the game files instead of a fixed list – including those from “RAM & Dodge”. The pack has not been tested in the game yet
+- **Unbuckle yourself** (issue #14): optional – getting out or changing seats only works once you have unbuckled
+- **Price on the card terminal** (issue #14): when you enter the amount, the terminal shows this pump’s price per litre (ATS: per gallon) in the game’s currency
+
+### Fixed
+
+- **Saved data no longer gets lost when a file is locked**: if another program (OneDrive, virus scanner, backup) held a profile file while loading, it counted as empty and was overwritten – papers, waybills, driving times, repair kit or placed equipment were gone. BeyondCab now waits until it can be read
+- **Truck rolling while getting out**: if it starts moving during the fade to black, or the parking brake is released, you stay seated. If it rolls away while you are outside, a hint appears – braking is up to you
+- **Wheel and pedals on foot**: with the controller option off, they kept steering the empty truck
+- **After loading a save**: wheel chocks and placed equipment briefly used the old position of truck and trailer – chocks ended up in the wrong place or equipment went back into the box
+- **Embankment next to the driver's door**: if the ground there is higher than the truck, you stand on it instead of in it
+- **Card terminal**: the amount can also be entered with the mouse
+- **Refuelling again**: you can pay again even if you close the cap right after the amount is reached; the mileage you typed stays on the receipt
+- **Drive lock**: only sets the parking brake once its place in the game has matched both when applied and when released
+- **Courier jobs after loading (ATS)**: accepting the same job again from an older save treated the parcel as already picked up; loading after the handover left the job impossible to deliver, and an open delivery note carried over into the next job. If you switch away from the game right after the handover, the job is now delivered once you are back
+- **Consignment note after loading**: the fine remark and the sender’s signature and country stay as they were, and the note no longer goes missing from the paper folder. After “skip parking” and an older save it still counted as handed over
+- **Police**: after a restart, driving-time offences you had already paid for were charged again at the next check; a speed camera letter could hit the wrong profile when switching profiles
+- **Ferry**: leaving Dover sometimes triggered the check for entering Great Britain
+- **Receipts**: fuel receipts near a border use the tax rate and country from the game instead of 19 %; terminal and pump show the same number on map mods; unknown sender cities no longer get a wrong country; loading sheet in ATS in pounds
+- **Small things**: a controller button held in the truck no longer triggers a prompt that has just appeared; after a failed update check the menu no longer offers the same version; unlocking and locking again in the dark no longer changes your light switch
+- **The preset amount at the pump is now exact** (issue #14, JerryVay): the game refuels in portions of up to 16 litres, so it went well past the amount you entered. Now it stops exactly at the amount, and you pay exactly for what you got
+- **Coupling: the list now guides you through the whole process** (issue #16, neranjana95): after the consignment note and the seal it disappeared, and nothing said what to do next. Now it shows “Reverse under the trailer until it locks in”, then every step – even before the first one. If the game option “Trailer advanced coupling” is off, that is the first item. At the destination it shows the uncoupling steps after you hand over the papers
+- **Country on notices, invoices and signatures from the game** (issue #14, JerryVay): BeyondCab now reads which country the truck is in according to the game – on map mods too. Before, it used the country of the nearest known city; on an Africa map that meant e.g. always Greek names. Now it says e.g. “Kenya Traffic Police”, and names fit the country (mixed for countries from mods). At borders the country you are really in counts. If BeyondCab can’t read the country, map mods no longer get a wrong one, just “Traffic Police” – also on fuel, toll, breakdown service and towing receipts. On map mods with left-hand traffic (e.g. Kenya), the repair kit and breakdown service now use the correct side of the road
+- **Refuelling again**: After the preset amount was used up, the hint said “Close the fuel cap” and the fuel checklist was ticked although a new payment was needed. Getting straight in after reaching the amount kept the old payment – now it works like closing the cap by hand
+- **Road Trip car**: messages now use correct German grammar for “Auto”; bus messages use the right genitive
+- **Road Trip car, review**: no bunk and no ELD login in a car any more; the fuel cap spot is on the rear fender instead of behind the car; receipt, pump and terminal say “gasoline”; you can no longer sit on the parcel on the passenger seat; after loading a save, an old, already signed delivery note is no longer reused
+- **Coach breakdown service**: when you stand outside further away, the mechanic now goes to the door on the right instead of the missing driver door on the left
+- **Repair kit and breakdown service in the Road Trip car and in coaches** (issue #15, Ivvyone677): they were blocked there so far. Now both work in the car (ATS Road Trip) and in the coaches (Coach DLC). The repair spots follow the vehicle: on a coach the engine is at the rear and the cab spot at the long front; the spot for the breakdown service vehicle takes the overhangs of car and coach into account (dimensions from the game models)
+- **Breakdown service in a coach**: if you sit at the wheel or walk inside the coach, the mechanic brings the invoice to the front entrance door on the right – no longer to a driver door that coaches don’t have
+- **In the car**: the chassis spot is behind the rear wheel (at mid-wheelbase “Get in” won), “Body” instead of “Cab”, “Opening the hood”; the mechanic kneels closer to the wheel
+- **Messages say “car” or “bus” instead of “truck”** – now also in BeyondCab’s own pop-ups, not only in the game’s message box. The fuel can no longer appears in the repair-kit list in a coach or pickup
+- **Wall next to the door**: if there is no room next to the driver's door, you get out on the other side instead of into the wall
+- **Barriers and gates**: what opened for the pedestrian closes again behind the truck and trailer and opens again next time – before, it stayed open
+- **Esc menu**: the window motor and the quick menu no longer get stuck, and the time for coupling doesn't run out during the pause
+- **Pedals while getting out**: getting out with the throttle pressed left the engine revving until you got back in
+- **Getting out during heavy stutter**: if the developer camera came late, you were stuck in it. If a save is loaded while getting out, you stay seated
+- **Repair kit**: after loading a less damaged save it was topped up and charged as if at a workshop
+- **Alt+F4** closes the game while walking and in the menu too
+- **Keys when quitting**: keys pressed by the plugin (e.g. Enter while refuelling) no longer stay pressed after the game closes
+- **Your own licence photo** also works with Cyrillic or Chinese characters in the folder name
+- **Receipts and stamps**: accented and other special letters are capitalised correctly ("KÖLN")
+- **Update check**: an interrupted request reported "Up to date"
+- **Setup**: the window suggests the folder BeyondCab is already installed in
+- **Markers on the trailer on slopes**: check points, seal, landing gear and lights are now at the right height on a slope too – at 8 % they were about 0.6 m off at the rear
+- **Truck moved while you are outside** (e.g. towed with F7): you are placed next to the truck again
+- **Long crossings**: a ferry of more than 24 hours no longer counts as a loaded save
+- **After an error**: if BeyondCab switches itself off while you are on foot, you are back in the truck and get a message
+- **Job ends while signing**: the sheet goes away and no longer blocks anything
+- **Smaller things**: repair kit menu text (the chassis can be fixed with cable ties), the camping chair's obstacle was 9 cm off, display after "sdk reinit", traffic no longer stops for nothing after an emergency shutdown, errors in telemetry messages no longer end the game
+
 ## 1.5.0
 
 ### Neu
