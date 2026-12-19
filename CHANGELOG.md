@@ -1,9 +1,12 @@
 # Änderungen · Changelog
 
-## 1.5.1
+## 1.5.1.1
+
+Ersetzt 1.5.1 und enthält alle Änderungen daraus.
 
 ### Neu
 
+- **Spanisch** (Issue #17, übersetzt von PottyST): Menü, Hinweise und Papiere gibt es jetzt auf Spanisch – Menü › Allgemein › Sprache › Español. „Auto“ wählt es auf einem spanischen Windows von selbst
 - **Nachtanken an derselben Säule** (Issue #14, JerryVay): Ist der vorgewählte Betrag erreicht, Deckel zu und wieder auf – dann am Terminal neu bezahlen (mit neuem Betrag) und weitertanken. Beide Zahlungen stehen auf einem Beleg
 - **Tempo beim Tanken** (Issue #14, JerryVay): unter Tanken und Pannen wählbar – wie im Spiel, zügig (etwa 10 l/s) oder echt (etwa 2 l/s)
 - **Neue Road-Trip-Autos (ATS)**: BeyondCab erkennt Autos jetzt an den Spieldateien statt an einer festen Liste – damit auch die aus „RAM & Dodge“. Das Pack konnte noch nicht im Spiel geprüft werden
@@ -12,6 +15,9 @@
 
 ### Behoben
 
+- **Name der Spieloption zum Ankoppeln**: Checkliste und Hinweis nannten sie „Erweitertes Ankoppeln“, im Spiel heißt sie „Fortgeschrittenes Auflieger-Aufsatteln“ (Optionen › Gameplay). Jetzt steht in allen Sprachen der Name aus dem Spiel
+- **Kurieraufträge (ATS)**: Auf Russisch und Chinesisch blieben „the parcel“, „the envelope“ und „the briefcase“ englisch
+- **Frachtbrief**: „Ort“, „Land“ und „Datum“ standen in allen Sprachen auf Deutsch
 - **Gespeichertes geht nicht mehr verloren, wenn eine Datei gesperrt ist**: Hielt ein anderes Programm (OneDrive, Virenscanner, Sicherung) beim Laden eine Profil-Datei fest, galt sie als leer und wurde überschrieben – Papiere, Frachtbriefe, Lenkzeiten, Pannenkit oder aufgestellte Ausrüstung waren weg. Jetzt wartet BeyondCab, bis sie lesbar ist
 - **Truck rollt beim Aussteigen**: Fährt er während der Schwarzblende an oder geht die Feststellbremse auf, bleibt man sitzen. Rollt er weg, während man draußen ist, kommt ein Hinweis – bremsen muss man selbst
 - **Lenkrad und Pedale zu Fuß**: Mit ausgeschaltetem Controller lenkten sie weiter den leeren Truck
@@ -27,7 +33,7 @@
 - **Belege**: Tankbeleg an der Grenze mit Steuersatz und Land aus dem Spiel statt 19 %; Terminal und Säule zeigen auf Karten-Mods dieselbe Nummer; unbekannte Absender-Städte bekommen kein falsches Land; Verladeschein in ATS in Pfund
 - **Kleinigkeiten**: Ein im Truck gehaltener Controller-Knopf löst keinen neu erscheinenden Hinweis mehr aus; nach fehlgeschlagener Update-Suche bietet das Menü nicht mehr dieselbe Version an; Auf- und gleich wieder Abschließen im Dunkeln verstellt das Licht nicht mehr
 - **Betrag an der Säule stimmt jetzt genau** (Issue #14, JerryVay): Das Spiel tankt in Portionen von bis zu 16 Litern, der vorgewählte Betrag wurde dadurch deutlich überschritten. Jetzt ist genau am Betrag Schluss, und abgebucht wird genau das Getankte
-- **Kuppeln: Die Liste führt jetzt durch den ganzen Ablauf** (Issue #16, neranjana95): Nach Frachtbrief und Plombe verschwand sie, und nirgends stand, wie es weitergeht. Jetzt kommt „Rückwärts unter den Auflieger, bis er einrastet“, danach jeder Handgriff – auch schon vor dem ersten. Ist die Spieloption „Erweitertes Ankoppeln“ aus, steht das als erster Punkt in der Liste. Am Ziel zeigt sie nach der Übergabe die Schritte zum Abkoppeln
+- **Kuppeln: Die Liste führt jetzt durch den ganzen Ablauf** (Issue #16, neranjana95): Nach Frachtbrief und Plombe verschwand sie, und nirgends stand, wie es weitergeht. Jetzt kommt „Rückwärts unter den Auflieger, bis er einrastet“, danach jeder Handgriff – auch schon vor dem ersten. Ist die Spieloption „Fortgeschrittenes Auflieger-Aufsatteln“ aus, steht das als erster Punkt in der Liste. Am Ziel zeigt sie nach der Übergabe die Schritte zum Abkoppeln
 - **Land auf Bescheiden, Rechnungen und Unterschriften aus dem Spiel** (Issue #14, JerryVay): BeyondCab liest jetzt, in welchem Land der Truck laut Spiel steht – auch auf Karten-Mods. Bisher galt das Land der nächsten bekannten Stadt; auf einer Afrika-Karte waren das z. B. immer griechische Namen. Jetzt steht dort etwa „Verkehrspolizei Kenya“, und die Namen passen zum Land (bei Ländern aus Mods gemischt). An Grenzen zählt das Land, in dem man wirklich steht. Kann BeyondCab das Land nicht lesen, steht auf Karten-Mods kein falsches Land mehr, sondern allgemein „Verkehrspolizei“ – auch auf Tank-, Maut-, Pannendienst- und Abschlepp-Belegen. Auf Karten-Mods mit Linksverkehr (z. B. Kenia) stellen Pannenkit und Pannendienst jetzt auf die richtige Straßenseite
 - **Nachtanken**: Nach verbrauchtem Betrag zeigte der Hinweis „Tankdeckel schließen“ und die Tank-Liste war abgehakt, obwohl neu bezahlt werden sollte. Stieg man nach erreichtem Betrag gleich ein, blieb die alte Zahlung hängen – jetzt wie beim Schließen von Hand
 - **Road-Trip-Auto**: Meldungen sagen „Das Auto rollt noch“ statt „Der Auto …“; im Reisebus „dieses Busses“
@@ -37,8 +43,6 @@
 - **Pannendienst im Reisebus**: Sitzt man am Fahrerplatz oder läuft im Bus, kommt der Mechaniker mit der Rechnung zur Einstiegstür rechts vorn – nicht mehr zu einer Fahrertür, die es beim Bus nicht gibt
 - **Im Auto**: Die Fahrgestell-Stelle liegt hinter dem Hinterrad (an der Achsmitte gewann sonst „Einsteigen“), „Karosserie“ statt „Kabine“, „Motorhaube öffnen“; der Mechaniker kniet näher am Rad
 - **Meldungen sagen „Auto“ bzw. „Bus“ statt „Truck“** – jetzt auch in den eigenen Einblendungen, nicht nur in der Meldungsbox des Spiels. Der Kanister erscheint im Bus und im Pickup nicht mehr in der Pannenkit-Liste
-
----
 - **Wand neben der Tür**: Ist neben der Fahrertür kein Platz, steigt man auf der anderen Seite aus statt in die Wand
 - **Schranken und Tore**: Was sich für den Fußgänger geöffnet hat, geht hinter dem Zug wieder zu und beim nächsten Mal wieder auf – vorher blieb es offen
 - **Esc-Menü**: Fenstermotor und Schnellwahl bleiben nicht mehr hängen, und beim Kuppeln läuft die Zeit während der Pause nicht ab
@@ -58,8 +62,13 @@
 - **Auftrag endet beim Unterschreiben**: Das Blatt geht weg und blockiert nicht weiter
 - **Kleineres**: Menütext zum Pannenkit (das Fahrgestell lässt sich mit Kabelbindern reparieren), Campingstuhl stand beim Anstoßen 9 cm versetzt, Anzeige nach „sdk reinit“, Verkehr hält nach einer Notabschaltung nicht mehr vor nichts, Fehler in Telemetrie-Meldungen beenden das Spiel nicht mehr
 
+---
+
+Replaces 1.5.1 and includes all of its changes.
+
 ### New
 
+- **Spanish** (issue #17, translated by PottyST): menu, hints and papers are now available in Spanish – menu › General › Language › Español. “Auto” picks it on a Spanish Windows
 - **Refuel again at the same pump** (issue #14, JerryVay): once the preset amount is reached, close the cap and open it again – then pay again at the terminal (with a new amount) and keep refuelling. Both payments end up on one receipt
 - **Refuelling speed** (issue #14, JerryVay): under Fuel and breakdowns choose like the game, steady (about 10 l/s) or realistic (about 2 l/s)
 - **New Road Trip cars (ATS)**: BeyondCab now recognises cars from the game files instead of a fixed list – including those from “RAM & Dodge”. The pack has not been tested in the game yet
@@ -68,6 +77,9 @@
 
 ### Fixed
 
+- **Name of the game option for coupling**: checklist and hint called it “Trailer advanced coupling”, in the game it is “Advanced trailer coupling” (Options › Gameplay). All languages now use the name from the game
+- **Courier jobs (ATS)**: “the parcel”, “the envelope” and “the briefcase” stayed English in Russian and Chinese
+- **Consignment note**: “Ort”, “Land” and “Datum” (place, country, date) were German in every language
 - **Saved data no longer gets lost when a file is locked**: if another program (OneDrive, virus scanner, backup) held a profile file while loading, it counted as empty and was overwritten – papers, waybills, driving times, repair kit or placed equipment were gone. BeyondCab now waits until it can be read
 - **Truck rolling while getting out**: if it starts moving during the fade to black, or the parking brake is released, you stay seated. If it rolls away while you are outside, a hint appears – braking is up to you
 - **Wheel and pedals on foot**: with the controller option off, they kept steering the empty truck
@@ -83,7 +95,7 @@
 - **Receipts**: fuel receipts near a border use the tax rate and country from the game instead of 19 %; terminal and pump show the same number on map mods; unknown sender cities no longer get a wrong country; loading sheet in ATS in pounds
 - **Small things**: a controller button held in the truck no longer triggers a prompt that has just appeared; after a failed update check the menu no longer offers the same version; unlocking and locking again in the dark no longer changes your light switch
 - **The preset amount at the pump is now exact** (issue #14, JerryVay): the game refuels in portions of up to 16 litres, so it went well past the amount you entered. Now it stops exactly at the amount, and you pay exactly for what you got
-- **Coupling: the list now guides you through the whole process** (issue #16, neranjana95): after the consignment note and the seal it disappeared, and nothing said what to do next. Now it shows “Reverse under the trailer until it locks in”, then every step – even before the first one. If the game option “Trailer advanced coupling” is off, that is the first item. At the destination it shows the uncoupling steps after you hand over the papers
+- **Coupling: the list now guides you through the whole process** (issue #16, neranjana95): after the consignment note and the seal it disappeared, and nothing said what to do next. Now it shows “Reverse under the trailer until it locks in”, then every step – even before the first one. If the game option “Advanced trailer coupling” is off, that is the first item. At the destination it shows the uncoupling steps after you hand over the papers
 - **Country on notices, invoices and signatures from the game** (issue #14, JerryVay): BeyondCab now reads which country the truck is in according to the game – on map mods too. Before, it used the country of the nearest known city; on an Africa map that meant e.g. always Greek names. Now it says e.g. “Kenya Traffic Police”, and names fit the country (mixed for countries from mods). At borders the country you are really in counts. If BeyondCab can’t read the country, map mods no longer get a wrong one, just “Traffic Police” – also on fuel, toll, breakdown service and towing receipts. On map mods with left-hand traffic (e.g. Kenya), the repair kit and breakdown service now use the correct side of the road
 - **Refuelling again**: After the preset amount was used up, the hint said “Close the fuel cap” and the fuel checklist was ticked although a new payment was needed. Getting straight in after reaching the amount kept the old payment – now it works like closing the cap by hand
 - **Road Trip car**: messages now use correct German grammar for “Auto”; bus messages use the right genitive

@@ -7,7 +7,7 @@
 **Step out of the cab.**<br>
 Get out, walk around your truck, couple by hand, sign your papers, refuel, fix breakdowns and take a break – on foot and in first person in **Euro Truck Simulator 2** and **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.5.1-ff9500)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.5.1.1-ff9500)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 and ATS](https://img.shields.io/badge/Games-ETS2%20%7C%20ATS-34c759)
 ![Free](https://img.shields.io/badge/free-no%20account-ff9f0a)
@@ -117,7 +117,7 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 - Coupling: back under, check the fifth wheel, connect the lines, crank the landing gear up, remove the chocks. Then a tug test
 - Hydraulic landing gear (car transporters, for example) works with a button instead of a crank – with its own steps and sounds
 - Optional extra steps: safety catch on the coupling handle, trailer parking brake (red button), light check
-- A checklist guides you from backing up to the trailer to the last step, and tells you if the game option “Trailer advanced coupling” is still off. If something ever gets stuck, “Coupling stuck?” in the menu resets the steps
+- A checklist guides you from backing up to the trailer to the last step, and tells you if the game option “Advanced trailer coupling” is still off. If something ever gets stuck, “Coupling stuck?” in the menu resets the steps
 - After coupling, walk around truck and trailer once: tyres, lights, load and doors, and the reefer unit on refrigerated trailers
 
 </details>
@@ -218,7 +218,7 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 - Grab the menu at an empty spot to move it (e.g. with several monitors), double-click to centre it again
 - Several monitors: move the aim point (crosshair, hints and what you look at) to the middle of your front screen – Display › Aim point
 - Automatic updates; export and import of settings, plus automatic backups (the last 10) you can restore
-- Languages: German, English, Russian (thanks to boss-22-boss), Chinese Simplified and Traditional (thanks to LLBBC)
+- Languages: German, English, Russian (thanks to boss-22-boss), Chinese Simplified and Traditional (thanks to LLBBC), Spanish (thanks to PottyST)
 
 </details>
 
@@ -271,7 +271,7 @@ Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
 
 **The menu doesn't appear.** Check the game log for `[BeyondCab]`. If it's not there, the DLL is in the wrong folder or the SDK message at start-up was declined.
 
-**Coupling on foot doesn't start.** Turn on “Trailer advanced coupling” in the game's gameplay options – the checklist reminds you. Then reverse under the trailer until it locks in, apply the parking brake and get out.
+**Coupling on foot doesn't start.** Turn on “Advanced trailer coupling” in the game's gameplay options – the checklist reminds you. Then reverse under the trailer until it locks in, apply the parking brake and get out.
 
 **I don't want paperwork.** Shipping papers, fuel card, chocks on jobs and driver card or ELD can each be turned off in the menu.
 
