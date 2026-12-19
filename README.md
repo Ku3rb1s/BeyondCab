@@ -7,7 +7,7 @@
 **Step out of the cab.**<br>
 Get out, walk around your truck, couple by hand, sign your papers, refuel, fix breakdowns and take a break – on foot and in first person in **Euro Truck Simulator 2** and **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.5.0-ff9500)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.5.1-ff9500)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 and ATS](https://img.shields.io/badge/Games-ETS2%20%7C%20ATS-34c759)
 ![Free](https://img.shields.io/badge/free-no%20account-ff9f0a)
@@ -30,13 +30,13 @@ English · [Deutsch](README.de.md) · [What's new?](CHANGELOG.md)
 
 🪪 **Driving licence and fines** – Your licence (ETS2) or CDL (ATS) with classes, ADR and code 95 or endorsements and medical card – with your game profile picture. Police, speed cameras and the shipper check it, notices of fine or traffic citations arrive in your paper folder. And buckle up: without a seatbelt the chime warns you.
 
-⛽ **Pay at the pump** – Open the fuel cap, card into the terminal, PIN, preset an amount if you like, watch amount and litres (gallons in ATS) count up, and get a receipt – in the currency you've set in the game, economy mods included.
+⛽ **Pay at the pump** – Open the fuel cap, card into the terminal, PIN, preset an amount if you like, watch amount and litres (gallons in ATS) count up, and get a receipt. Need more? Open the cap again and pay once more. Everything is in the currency you've set in the game, economy mods included.
 
 📦 **Road Trip (ATS)** – On courier jobs you pick up the parcel from the sender, put it on the passenger seat and hand it over to the recipient at the destination – with a delivery note.
 
 🚌 **Coaches (Coach DLC)** – Get out and in at the entrance door, doors at the press of a key, walk the aisle, down the steps – and in the Volvo double-decker up the stairs to the upper deck. A trip sheet records how punctual you were at every stop.
 
-🔧 **Breakdowns** – Patch up small damage yourself with the repair kit from the storage box, or call the breakdown service: a tow truck with beacons and hazard lights pulls up, the mechanic kneels at your wheel, fixes the truck and brings you the invoice.
+🔧 **Breakdowns** – Patch up small damage yourself with the repair kit from the storage box, or call the breakdown service: a tow truck with beacons and hazard lights pulls up, the mechanic kneels at your wheel, fixes the truck and brings you the invoice. Works in Road Trip cars (ATS) and coaches too.
 
 🔦 **And more** – Remote key with windows and truck finder, flashlight, warning lights, chocks and a work light from the storage box, benches for a break, sleeping in the cab, seatbelt, sounds you can tune one by one, controller support.
 
@@ -84,7 +84,7 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 <details>
 <summary><b>Walking</b></summary>
 
-- Get out with the action key once the parking brake is on. The door opens and you're standing next to the truck – on the passenger side too
+- Get out with the action key once the parking brake is on. The door opens and you're standing next to the truck – on the passenger side too. If a wall blocks the driver's door, you get out on the other side
 - Getting in and out shown (can be turned off): up from the seat to the door, down the steps to the ground outside; getting in, onto the first step, up into the cab and sit down – at the driver and passenger door, left- and right-hand drive
 - Walk, run, jump, crouch. Slower uphill, slight head bob, adjustable body height
 - The ground comes from the game's physics: pavements, ramps, stairs, loading docks. Crash barriers, fences and vehicles stop you
@@ -117,7 +117,7 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 - Coupling: back under, check the fifth wheel, connect the lines, crank the landing gear up, remove the chocks. Then a tug test
 - Hydraulic landing gear (car transporters, for example) works with a button instead of a crank – with its own steps and sounds
 - Optional extra steps: safety catch on the coupling handle, trailer parking brake (red button), light check
-- A checklist shows what comes next. If something ever gets stuck, “Coupling stuck?” in the menu resets the steps
+- A checklist guides you from backing up to the trailer to the last step, and tells you if the game option “Trailer advanced coupling” is still off. If something ever gets stuck, “Coupling stuck?” in the menu resets the steps
 - After coupling, walk around truck and trailer once: tyres, lights, load and doors, and the reefer unit on refrigerated trailers
 
 </details>
@@ -147,8 +147,8 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 - Your driving licence (ETS2) or CDL (ATS) as a card: name, date of birth, photo (your game profile picture or your own), classes, ADR certificate and code 95 – in ATS CDL class, endorsements and DOT medical card. Set it up in the introduction or under Paper folder › Licence
 - When you accept a job, a card at the top right shows whether your licence covers it. Without a valid ADR certificate or hazmat endorsement the shipper won't hand out dangerous goods papers
 - Police and DOT check class and certificates, ATS weigh stations check CDL and medical card. Certificates expire – you get a reminder a week before and renew them in the menu
-- After a check or a speed camera a notice of fine arrives as a letter: in Germany under the OWiG, abroad with the title in the local language, in ATS as a traffic citation
-- Seatbelt with J: without it, above 25 km/h the warning light and chime come on, like in a real car. The police charge for it
+- After a check or a speed camera a notice of fine arrives as a letter: in Germany under the OWiG, abroad with the title in the local language, in ATS as a traffic citation. The country comes from the game, so on map mods too it says e.g. “Kenya Traffic Police”
+- Seatbelt with J: without it, above 25 km/h the warning light and chime come on, like in a real car. The police charge for it. Optional: you have to unbuckle yourself before getting out or changing seats
 
 </details>
 
@@ -161,7 +161,7 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 - Refuelling in gallons and dollars, odometer in miles
 - ELD instead of a driver card, a break after 8 hours of driving (Hours of Service), DOT inspections with three warning triangles and a fire extinguisher
 - Own models for the warning light, warning triangle and flare
-- **Road Trip**: on courier jobs by car you pick up the envelope, briefcase or parcel from the sender and sign the delivery note, put it on the passenger seat and hand it over to the recipient at the destination. The job then completes by itself. The parcel only shows up in the car once you've put it there
+- **Road Trip**: on courier jobs by car you pick up the envelope, briefcase or parcel from the sender and sign the delivery note, put it on the passenger seat and hand it over to the recipient at the destination. The job then completes by itself. The parcel only shows up in the car once you've put it there. Cars are recognised from the game files, so new car packs should work without an update (“RAM & Dodge” not tested in the game yet)
 
 </details>
 
@@ -182,7 +182,9 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 <summary><b>Refuelling</b></summary>
 
 - Like the real thing: open the fuel cap, go to the pump, insert your fuel card, type your PIN (set in the menu), optionally the odometer, then refuel at the cap. With large tanks on both sides
-- Preset an amount at the terminal (optional): refuelling stops right before it; Enter without an amount fills up
+- Preset an amount at the terminal (optional): the terminal shows the price per litre (gallon), and refuelling stops exactly at your amount. Enter without an amount fills up
+- Not enough? Close the cap, open it again, pay again and keep refuelling at the same pump – both payments are on one receipt
+- Refuelling speed: like the game, steady (about 10 l/s) or realistic (about 2 l/s)
 - The pump display counts amount and volume, and you get a receipt with the local price, plates and odometer. Take it out of the paper folder with P and read it with the magnifier
 - Amounts on receipts, invoices, fines and the pump are in the currency you've set in the game – also from economy mods (e.g. Kenyan shilling)
 - Spare fuel can (50 l) from the storage box: carry it to the fuel cap and pour it in, refill it at the pump price at fuel stations
@@ -194,6 +196,7 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 <summary><b>Repair kit and breakdown service</b></summary>
 
 - Repair kit (optional): take the toolbox from the storage box and set it down at the spot – then patch up the cab with duct tape and cable ties, the engine with coolant and oil, the chassis with cable ties, or the trailer body with patches. Temporary only (at most half, up to 20 % damage); the rest is a workshop job
+- Both work in trucks, in Road Trip cars (ATS) and in coaches (Coach DLC) – the repair spots follow the vehicle, e.g. the engine at the rear of a coach
 - The kit belongs to the truck and is refilled when you refuel or visit a workshop
 - Breakdown service (optional, from the quick menu): set the parking brake and wait a moment – a tow truck (a flatbed in ETS2, a Ford F-350 wrecker in ATS) with beacons, hazard lights and headlights pulls up. The mechanic checks the truck, fixes half of the engine, gearbox, cab and chassis damage and brings you the invoice. If the truck isn't roadworthy, he recommends towing
 - The spot for the tow truck is checked (slopes, walls, traffic), and traffic stops
@@ -268,13 +271,15 @@ Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
 
 **The menu doesn't appear.** Check the game log for `[BeyondCab]`. If it's not there, the DLL is in the wrong folder or the SDK message at start-up was declined.
 
+**Coupling on foot doesn't start.** Turn on “Trailer advanced coupling” in the game's gameplay options – the checklist reminds you. Then reverse under the trailer until it locks in, apply the parking brake and get out.
+
 **I don't want paperwork.** Shipping papers, fuel card, chocks on jobs and driver card or ELD can each be turned off in the menu.
 
 **I still have “ETS2 Walk” (1.0.x).** Just run the new setup. It removes the old `ets2_walk.dll`, and your settings and papers move to the `BeyondCab` folder.
 
 **My truck is damaged – do I have to drive to a workshop?** Small damage you can patch up yourself with the repair kit, larger damage the breakdown service fixes on the spot. Both are temporary: part of the damage always stays for the workshop. Both can be turned off in the menu under **Repair kit**.
 
-**After locking, the engine won't start with E.** When you lock the truck with the remote key, BeyondCab switches the ignition off, like a real truck – unlocking doesn't switch it back on. If your game separates ignition and starter, switch the ignition on first (the game's engine electrics/ignition key under Options › Controls), then press E.
+**After locking, the engine won't start with E.** This only happens if "Ignition off too" is switched on under **Remote key** in the menu (off by default): unlocking doesn't switch the ignition back on. Switch the option off, or switch the ignition on first (the game's engine electrics/ignition key under Options › Controls) and then press E.
 
 **Is BeyondCab copied from TM Real Walk?** No. Code, models, sounds and texts are its own – details below under "Developed independently – nothing copied".
 
@@ -296,7 +301,7 @@ Windows Settings → **Apps** → BeyondCab → Uninstall, or run the setup agai
 
 BeyondCab is a project of its own, not an offshoot or a copy of another plugin – including TM Real Walk. It contains **no code, no models, no sounds, no images and no texts** from TM Real Walk or any other walk plugin.
 
-- **Code:** written from scratch, since 21 Oct 2026, around 690 changes in its own source repository. Third-party code only from the open projects listed under "Licenses and thanks"
+- **Code:** written from scratch, since 21 Oct 2026, around 770 changes in its own source repository. Third-party code only from the open projects listed under "Licenses and thanks"
 - **Models** (wheel chock, camping chair, flashlight, clipboard, fire extinguisher, first aid kit, work light, toolbox, spare fuel can): generated by its own script. Vehicles such as the tow truck are models from your own game – none of them are shipped
 - **Sounds:** Kenney (CC0) and Pixabay, every file with a documented source; plus sounds read directly from your game
 

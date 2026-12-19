@@ -7,7 +7,7 @@
 **Raus aus der Kabine.**<br>
 Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken, Pannen beheben und Pause machen – zu Fuß und aus der Ich-Sicht in **Euro Truck Simulator 2** und **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.5.0-ff9500)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.5.1-ff9500)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 und ATS](https://img.shields.io/badge/Spiele-ETS2%20%7C%20ATS-34c759)
 ![Kostenlos](https://img.shields.io/badge/kostenlos-ohne%20Konto-ff9f0a)
@@ -30,13 +30,13 @@ Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken
 
 🪪 **Führerschein und Bußgeld** – Dein Führerschein (ETS2) bzw. deine CDL (ATS) mit Klassen, ADR und Code 95 bzw. Endorsements und Medical Card – mit deinem Profilbild aus dem Spiel. Polizei, Blitzer und Verlader prüfen ihn, Bußgeldbescheide bzw. Strafzettel kommen in die Papiermappe. Und anschnallen: Ohne Gurt warnt der Gong.
 
-⛽ **Tanken mit Karte** – Tankdeckel auf, Karte ins Terminal, PIN, auf Wunsch einen Betrag vorwählen, an der Säule zählen Betrag und Liter (in ATS Gallonen) mit, danach gibt es einen Beleg – in der Währung, die im Spiel eingestellt ist, auch aus Wirtschafts-Mods.
+⛽ **Tanken mit Karte** – Tankdeckel auf, Karte ins Terminal, PIN, auf Wunsch einen Betrag vorwählen, an der Säule zählen Betrag und Liter (in ATS Gallonen) mit, danach gibt es einen Beleg. Reicht es nicht? Deckel wieder auf und noch einmal zahlen. Alles in der Währung, die im Spiel eingestellt ist, auch aus Wirtschafts-Mods.
 
 📦 **Road Trip (ATS)** – Bei Kurieraufträgen holst du die Sendung beim Absender ab, legst sie auf den Beifahrersitz und übergibst sie am Ziel dem Empfänger – mit Lieferschein.
 
 🚌 **Reisebusse (Coach-DLC)** – Aus- und Einsteigen an der Einstiegstür, Türen per Taste, durch den Gang laufen, über die Stufen hinaus – im Volvo-Doppeldecker auch die Treppe hoch aufs Oberdeck. Ein Fahrtenblatt hält fest, wie pünktlich du an jedem Halt warst.
 
-🔧 **Pannen** – Kleine Schäden mit dem Pannenkit aus dem Staukasten selbst notdürftig flicken, oder den Pannendienst rufen: Ein Abschleppwagen mit Rundumleuchten und Warnblinker fährt vor, der Mechaniker kniet am Rad, repariert den Truck und bringt dir die Rechnung.
+🔧 **Pannen** – Kleine Schäden mit dem Pannenkit aus dem Staukasten selbst notdürftig flicken, oder den Pannendienst rufen: Ein Abschleppwagen mit Rundumleuchten und Warnblinker fährt vor, der Mechaniker kniet am Rad, repariert den Truck und bringt dir die Rechnung. Klappt auch in Road-Trip-Autos (ATS) und Reisebussen.
 
 🔦 **Und noch mehr** – Funkschlüssel mit Fenstern und Truck-Finder, Taschenlampe, Warnleuchten, Unterlegkeile und Arbeitsleuchte aus dem Staukasten, Bänke zum Pause machen, Schlafen in der Kabine, Anschnallen, jeder Klang einzeln einstellbar, Controller-Unterstützung.
 
@@ -84,7 +84,7 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 <details>
 <summary><b>Laufen</b></summary>
 
-- Aussteigen mit der Aktionstaste, wenn die Feststellbremse gezogen ist. Die Tür geht auf, du stehst neben dem Truck – auch auf der Beifahrerseite
+- Aussteigen mit der Aktionstaste, wenn die Feststellbremse gezogen ist. Die Tür geht auf, du stehst neben dem Truck – auch auf der Beifahrerseite. Ist neben der Fahrertür eine Wand, steigst du auf der anderen Seite aus
 - Ein- und Aussteigen zum Ansehen (abschaltbar): vom Sitz hoch zur Tür, draußen über die Stufen auf den Boden; beim Einsteigen auf die erste Stufe, hoch in die Kabine und hinsetzen – an Fahrer- und Beifahrertür, bei Links- und Rechtslenkern
 - Gehen, Rennen, Springen, Ducken. Bergauf langsamer, leichtes Kopfwippen, Körpergröße einstellbar
 - Der Boden kommt aus der Physik des Spiels: Gehwege, Rampen, Treppen, Laderampen. Leitplanken, Zäune und Fahrzeuge halten dich auf
@@ -117,7 +117,7 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 - Ankoppeln: unterfahren, Sattelkupplung prüfen, Leitungen anschließen, Stützen hochkurbeln, Keile entfernen. Danach Schlepptest
 - Hydraulische Stützen (zum Beispiel am Autotransporter) fährst du per Knopf statt zu kurbeln – mit eigenen Schritten und Geräuschen
 - Optional mehr Schritte: Sicherung am Kupplungshebel, Anhänger-Feststellbremse (roter Knopf), Beleuchtung prüfen
-- Eine Checkliste zeigt, was als Nächstes dran ist. Hängt einmal etwas fest, setzt „Kuppeln hängt fest?“ im Menü den Ablauf zurück
+- Eine Checkliste führt dich vom Unterfahren bis zum letzten Schritt und sagt Bescheid, wenn die Spieloption „Erweitertes Ankoppeln“ noch aus ist. Hängt einmal etwas fest, setzt „Kuppeln hängt fest?“ im Menü den Ablauf zurück
 - Nach dem Ankuppeln einmal um Truck und Auflieger gehen: Reifen, Licht, Ladung und Türen, beim Kühlauflieger das Kühlgerät
 
 </details>
@@ -147,8 +147,8 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 - Dein Führerschein (ETS2) bzw. deine CDL (ATS) als Karte: Name, Geburtsdatum, Foto (Profilbild aus dem Spiel oder ein eigenes), Klassen, ADR-Bescheinigung und Code 95 – in ATS CDL-Klasse, Endorsements und DOT Medical Card. Einstellen in der Einführung oder unter Papiermappe › Führerschein
 - Beim Annehmen eines Auftrags zeigt eine Karte oben rechts, ob dein Führerschein reicht. Ohne gültige ADR-Bescheinigung bzw. Hazmat-Endorsement gibt der Verlader keine Gefahrgut-Papiere heraus
 - Polizei und DOT prüfen Klasse und Nachweise, an Wiegestationen in ATS CDL und Medical Card. Nachweise laufen ab – eine Woche vorher kommt eine Erinnerung, verlängert wird im Menü
-- Nach einer Kontrolle oder dem Blitzer kommt ein Bußgeldbescheid als Brief: in Deutschland nach OWiG, im Ausland mit Titel in der Landessprache, in ATS als Traffic Citation
-- Gurt mit J: Ohne Gurt kommen ab 25 km/h Warnleuchte und Gong wie im echten Auto. Die Polizei kassiert dafür
+- Nach einer Kontrolle oder dem Blitzer kommt ein Bußgeldbescheid als Brief: in Deutschland nach OWiG, im Ausland mit Titel in der Landessprache, in ATS als Traffic Citation. Das Land kommt aus dem Spiel, auch auf Karten-Mods steht dort also z. B. „Kenya Traffic Police“
+- Gurt mit J: Ohne Gurt kommen ab 25 km/h Warnleuchte und Gong wie im echten Auto. Die Polizei kassiert dafür. Optional: Vor dem Aussteigen und Platzwechsel musst du dich selbst abschnallen
 
 </details>
 
@@ -161,7 +161,7 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 - Tanken in Gallonen und Dollar, Kilometerstand in Meilen
 - ELD statt Fahrerkarte, Pause nach 8 Stunden Lenkzeit (Hours of Service), DOT-Kontrolle mit drei Warndreiecken und Feuerlöscher
 - Eigene Modelle für Warnleuchte, Warndreieck und Leuchtpunkt
-- **Road Trip**: Bei Kurieraufträgen mit dem Auto holst du Umschlag, Aktenkoffer oder Paket beim Absender ab und unterschreibst den Lieferschein, legst die Sendung auf den Beifahrersitz und übergibst sie am Ziel dem Empfänger. Danach ist der Auftrag automatisch abgeschlossen. Die Sendung erscheint erst im Auto, wenn du sie hingelegt hast
+- **Road Trip**: Bei Kurieraufträgen mit dem Auto holst du Umschlag, Aktenkoffer oder Paket beim Absender ab und unterschreibst den Lieferschein, legst die Sendung auf den Beifahrersitz und übergibst sie am Ziel dem Empfänger. Danach ist der Auftrag automatisch abgeschlossen. Die Sendung erscheint erst im Auto, wenn du sie hingelegt hast. Autos werden an den Spieldateien erkannt, neue Auto-Packs sollten also ohne Update gehen („RAM & Dodge“ noch nicht im Spiel geprüft)
 
 </details>
 
@@ -182,8 +182,10 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 <summary><b>Tanken</b></summary>
 
 - Ablauf wie in echt: Tankdeckel öffnen, zur Säule, Tankkarte rein, PIN eintippen (im Menü einstellbar), auf Wunsch Kilometerstand, dann am Deckel tanken. Bei großem Tank geht es auf beiden Seiten
-- Betrag vorwählen am Terminal (optional): Das Tanken hört kurz davor auf; Enter ohne Betrag tankt voll
+- Betrag vorwählen am Terminal (optional): Das Terminal zeigt den Preis je Liter (Gallone), und das Tanken hört genau beim Betrag auf. Enter ohne Betrag tankt voll
 - Die Anzeige der Säule zählt Betrag und Menge mit, danach gibt es einen Beleg mit dem Preis des Landes bzw. Bundesstaats, Kennzeichen und Kilometerstand. Mit P aus der Mappe nehmen und mit der Lupe lesen
+- Reicht es nicht? Deckel zu, wieder auf, neu bezahlen und an derselben Säule weitertanken – beide Zahlungen stehen auf einem Beleg
+- Tempo beim Tanken: wie im Spiel, zügig (etwa 10 l/s) oder echt (etwa 2 l/s)
 - Beträge auf Belegen, Rechnungen, Bescheiden und an der Säule stehen in der Währung, die im Spiel eingestellt ist – auch aus Wirtschafts-Mods (z. B. Kenia-Schilling)
 - Reservekanister (50 l) aus dem Staukasten: zum Tankdeckel tragen und einfüllen, an der Tankstelle zum Säulenpreis wieder füllen
 - Klappt auch an Tankstellen von Karten-Mods (das Spiel meldet „an der Säule“)
@@ -194,6 +196,7 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 <summary><b>Pannenkit und Pannendienst</b></summary>
 
 - Pannenkit (optional): Werkzeugkoffer aus dem Staukasten holen und an der Stelle abstellen – dann die Kabine mit Gewebeband und Kabelbindern, den Motor mit Kühlmittel und Öl, das Fahrgestell mit Kabelbindern oder beim Auflieger den Aufbau mit Flicken notdürftig reparieren. Nur provisorisch (höchstens die Hälfte, bis 20 % Schaden), den Rest macht die Werkstatt
+- Beides geht im Truck, in Road-Trip-Autos (ATS) und in Reisebussen (Coach-DLC) – die Stellen richten sich nach dem Fahrzeug, beim Bus liegt der Motor z. B. hinten
 - Das Kit gehört zum Truck und wird beim Tanken oder in der Werkstatt aufgefüllt
 - Pannendienst (optional, über die Schnellwahl): Feststellbremse anziehen, kurz warten – ein Abschleppwagen (ETS2 Pritschenwagen, ATS Ford F-350 mit Hubarm) mit Rundumleuchten, Warnblinker und Licht fährt vor. Der Mechaniker prüft den Truck, repariert Motor, Getriebe, Kabine und Fahrgestell zur Hälfte und bringt dir die Rechnung. Ist der Truck nicht fahrbereit, rät er zum Abschleppen
 - Der Platz für den Wagen wird geprüft (Steigung, Mauern, Verkehr), der Verkehr hält an
@@ -268,13 +271,15 @@ Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
 
 **Das Menü erscheint nicht.** Prüfe im Spiel-Log, ob `[BeyondCab]` auftaucht. Wenn nicht, liegt die DLL nicht im richtigen Ordner oder die SDK-Meldung beim Start wurde abgelehnt.
 
+**Kuppeln zu Fuß startet nicht.** In den Spieloptionen unter Gameplay „Erweitertes Ankoppeln“ einschalten – die Checkliste erinnert daran. Dann rückwärts unter den Auflieger, bis er einrastet, Feststellbremse ziehen und aussteigen.
+
 **Ich will keinen Papierkram.** Frachtpapiere, Tankkarte, Unterlegkeile bei Aufträgen und Fahrerkarte bzw. ELD lassen sich im Menü einzeln abschalten.
 
 **Ich habe noch „ETS2 Walk“ (1.0.x).** Einfach das neue Setup starten. Es entfernt die alte `ets2_walk.dll`, Einstellungen und Papiere ziehen in den Ordner `BeyondCab` um.
 
 **Mein Truck ist beschädigt – muss ich in die Werkstatt?** Kleine Schäden flickst du mit dem Pannenkit selbst, größere repariert der Pannendienst vor Ort. Beides ist nur provisorisch: Ein Teil des Schadens bleibt immer für die Werkstatt. Beides lässt sich im Menü unter **Pannenkit** abschalten.
 
-**Nach dem Abschließen springt der Motor mit E nicht an.** Beim Abschließen mit dem Funkschlüssel schaltet BeyondCab die Zündung aus, wie bei einem echten Truck – Aufschließen schaltet sie nicht wieder ein. Trennt dein Spiel Zündung und Starter, erst die Zündung einschalten (Spiel-Taste für Motorelektrik/Zündung unter Optionen › Steuerung), dann E.
+**Nach dem Abschließen springt der Motor mit E nicht an.** Das passiert nur, wenn im Menü beim **Funkschlüssel** „Auch die Zündung aus“ eingeschaltet ist (ab Werk aus): Aufschließen schaltet die Zündung nicht wieder ein. Schalte die Option aus, oder schalte erst die Zündung ein (Spiel-Taste für Motorelektrik/Zündung unter Optionen › Steuerung) und drücke dann E.
 
 **Ist BeyondCab von TM Real Walk kopiert?** Nein. Code, Modelle, Geräusche und Texte sind eigene – Details unten unter „Eigenständig entwickelt – nichts übernommen“.
 
@@ -296,7 +301,7 @@ Windows-Einstellungen → **Apps** → BeyondCab → Deinstallieren, oder das Se
 
 BeyondCab ist ein eigenes Projekt und kein Ableger oder Nachbau eines anderen Plugins, auch nicht von TM Real Walk. Es enthält **keinen Code, keine Modelle, keine Geräusche, keine Bilder und keine Texte** aus TM Real Walk oder einem anderen Walk-Plugin.
 
-- **Code:** von Grund auf neu geschrieben, seit dem 21.10.2026, rund 690 Änderungen im eigenen Quellcode-Repository. Fremder Code nur aus den offenen Projekten unter „Lizenzen und Danke“
+- **Code:** von Grund auf neu geschrieben, seit dem 21.10.2026, rund 770 Änderungen im eigenen Quellcode-Repository. Fremder Code nur aus den offenen Projekten unter „Lizenzen und Danke“
 - **Modelle** (Unterlegkeil, Campingstuhl, Taschenlampe, Klemmbrett, Feuerlöscher, Verbandkasten, Arbeitsleuchte, Werkzeugkoffer, Reservekanister): per eigenem Skript erzeugt. Fahrzeuge wie der Abschleppwagen sind Modelle aus deinem eigenen Spiel – mitgeliefert wird davon nichts
 - **Geräusche:** Kenney (CC0) und Pixabay, jede Datei mit Quelle belegt; dazu Geräusche, die direkt aus deinem Spiel gelesen werden
 
