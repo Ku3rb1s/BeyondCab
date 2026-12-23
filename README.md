@@ -7,7 +7,7 @@
 **Step out of the cab.**<br>
 Get out, walk around your truck, couple by hand, sign your papers, refuel, fix breakdowns and take a break – on foot and in first person in **Euro Truck Simulator 2** and **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.5.1.1-ff9500)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.6.0-ff9500)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 and ATS](https://img.shields.io/badge/Games-ETS2%20%7C%20ATS-34c759)
 ![Free](https://img.shields.io/badge/free-no%20account-ff9f0a)
@@ -16,7 +16,7 @@ Get out, walk around your truck, couple by hand, sign your papers, refuel, fix b
 
 English · [Deutsch](README.de.md) · [What's new?](CHANGELOG.md)
 
-<img src="bilder/einstellungen-150-en.png" alt="BeyondCab in the game: settings menu" width="900">
+<img src="bilder/einstellungen-160-en.png" alt="BeyondCab in the game: settings menu" width="900">
 
 </div>
 
@@ -38,6 +38,8 @@ English · [Deutsch](README.de.md) · [What's new?](CHANGELOG.md)
 
 🔧 **Breakdowns** – Patch up small damage yourself with the repair kit from the storage box, or call the breakdown service: a tow truck with beacons and hazard lights pulls up, the mechanic kneels at your wheel, fixes the truck and brings you the invoice. Works in Road Trip cars (ATS) and coaches too.
 
+🏢 **Services on foot** – Park, walk over and press the action key: the recruitment agency opens the driver search, companies show their jobs, the truck dealer opens the showroom. It's the game's own screen, you just don't have to drive up to the marker.
+
 🔦 **And more** – Remote key with windows and truck finder, flashlight, warning lights, chocks and a work light from the storage box, benches for a break, sleeping in the cab, seatbelt, sounds you can tune one by one, controller support.
 
 ## Ready in 4 steps
@@ -58,16 +60,18 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 
 | | |
 |---|---|
-| ![Consignment note](bilder/frachtbrief-en.png) | ![Bill of Lading](bilder/bill-of-lading-150.png) |
+| ![Consignment note](bilder/frachtbrief-160-en.png) | ![Bill of Lading](bilder/bill-of-lading-160.png) |
 | CMR consignment note (ETS2), signed | Bill of Lading with HAZMAT (ATS) |
-| ![Paper folder](bilder/papiermappe-en.png) | ![Quick menu](bilder/schnellwahl-140-en.png) |
+| ![Paper folder](bilder/papiermappe-160-en.png) | ![Quick menu](bilder/schnellwahl-160-en.png) |
 | Paper folder (P) with sections | Quick menu (hold Tab) |
-| ![Refuelling](bilder/tanken-en.png) | ![Refuelling in the US](bilder/tanken-us.png) |
+| ![Refuelling](bilder/tanken-160-en.png) | ![Refuelling in the US](bilder/tanken-us-160-en.png) |
 | Fuel receipt, card terminal and pump | The same in ATS: gallons and dollars |
-| ![Instructions in writing](bilder/weisungen-en.png) | ![ELD](bilder/eld.png) |
+| ![Instructions in writing](bilder/weisungen-160-en.png) | ![ELD](bilder/eld-160-en.png) |
 | ADR instructions in writing | ELD record (ATS) |
-| ![Storage box](bilder/staukasten-150-en.png) | ![Invoice](bilder/rechnung-en.png) |
+| ![Storage box](bilder/staukasten-160-en.png) | ![Invoice](bilder/rechnung-160-en.png) |
 | Storage box with toolbox (repair kit) and spare fuel can | Breakdown service invoice in the paper folder |
+| ![Trip statement](bilder/fahrtabrechnung-160-en.png) | ![Driving licence](bilder/fuehrerschein-160-en.png) |
+| Trip statement: what the job really earned | Driving licence (ETS2), sample data |
 
 ## Requirements
 
@@ -75,7 +79,7 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 - Euro Truck Simulator 2 and/or American Truck Simulator **1.62** on Steam, single player – 1.61 is still supported
 - **Developer camera on** (see step 2 above)
 - On laptops F7 may need the **Fn** key (Ctrl + Fn + F7) – the menu key can be changed in the menu or in `beyondcab.ini` (`menu_key_ctrl`)
-- After a game update some features may stop working until a new version comes out. The plugin checks at start-up whether everything still fits and only switches off the affected part. After a game update it tells you once how things stand; the check report (`BeyondCab\pruefbericht.txt`, menu › Game version › Open) lists every spot it checked – handy for bug reports
+- After a game update some features may stop working until a new version comes out. The plugin checks at start-up whether everything still fits and only switches off the affected part. After a game update it tells you once how things stand; the check report (`BeyondCab\beyondcab_report.txt`, menu › Game version › Open) lists every spot it checked – handy for bug reports
 
 ---
 
@@ -91,6 +95,8 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 - Footsteps sound different on asphalt, gravel, grass, metal, snow and wood, and wet in the rain and on wet ground
 - AI traffic brakes for you and honks if you stand on the road too long
 - Gates and barriers at company yards open when you stand in front of them (ETS2)
+- Services on foot (can be turned off): recruitment agency, job list at companies and truck dealer. The place has to be discovered, the agency and the dealer have opening hours, and a company needs to have jobs right now
+- Running and crouching: hold the key or press it once, set separately for keyboard and controller. Under a low ceiling you stay crouched
 - Optional arrows at the top of the screen show where your truck, trailer and the warehouse worker are
 
 </details>
@@ -106,7 +112,7 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 - Alarm clock (optional): after sleeping – with the game's key in the truck, on the bed or at a bench – an alarm rings. Two tones, own volume
 - Warm up the engine (optional): revving it cold (oil below 50 °C) slowly wears the engine. While you sleep it cools down, so after a night’s rest you start cold
 - Departure check after a break and when loading a save (optional), not only after coupling
-- Driving time (optional): in ETS2 you insert your driver card into the tachograph at the start of your shift, in ATS you log in to the ELD. Driving and rest time show at the top right, and the device prints the daily printout or ELD record – with the weekly total. The paper folder holds the weekly summary: a 24-hour strip per day with driving, work, breaks and rest, the totals and anything too long or too short. Everything is saved per profile
+- Driving time (optional): in ETS2 you insert your driver card into the tachograph at the start of your shift, in ATS you log in to the ELD. Driving and rest time show at the top right, and the device prints the daily printout or ELD record – with the weekly total. The paper folder holds the weekly summary: a 24-hour strip per day with driving, work, breaks and rest, the totals and anything too long or too short. Everything is saved per profile. In ETS2 border crossings are recorded too, automatically or by entering the country at the first stop
 
 </details>
 
@@ -129,12 +135,14 @@ BeyondCab itself changes nothing in the game: no mods in the game files, and the
 - You sign with the mouse and stamp it yourself. Your company comes from your game profile (or set your own), with your name as the driver
 - At the destination you hand them to the worker and get them back signed after unloading. A checklist shows what is next at loading and at the destination (chocks, seal, consignment note); G hides it, holding G skips loading or unloading on foot. “Skip parking” counts as the hand-over
 - Sealed trailers, your own trailer with a loading sheet, pallet exchange (ETS2), weighing tickets for tank, silo and bulk loads
-- Your own trailer on foot: once both wheel chocks are placed at the sender, the loader gets the signal and the game loads. At the destination it unloads after you hand over the consignment note – no getting back in to press Enter
+- Your own trailer on foot: park in the marked loading area. Once both wheel chocks are placed at the sender, the loader gets the signal and the game loads. At the destination it unloads after you hand over the consignment note – no getting back in to press Enter
 - Dangerous goods: in ETS2 per ADR with instructions in writing, in ATS per 49 CFR with HAZMAT marking and the ERG guide
 - Police or DOT inspections: when the police stop you, they check your papers, driver card or ELD and, for dangerous goods, your equipment. Anything missing costs a fine
 - At the destination the receiver notes delays and damage on the consignment note – from a small remark to a damage report
 - Refrigerated trailers: print the temperature record at the reefer unit
 - Toll booths, ferries and the Channel train hand you a toll receipt or ticket with the price the game charged
+- Trip statement per job: pay, tolls, ferry or train, fines, your own invoices and the diesel you used, plus the result of the week. Every amount is checked against your account; if something doesn't add up, no total is shown
+- Reefer unit (optional): now and then it fails on a job, for example the motor stops or the evaporator ices up. The alarm light comes on, and you fix it at the unit
 - Invoices: the breakdown service and towing through the game's assistance (F7) send an invoice with place, items and the local VAT
 - Ferry port check (ETS2, optional): before the ferry to Britain, and from Greece and Albania to Italy, you check the trailer for stowaways. BeyondCab reminds you when your route uses the port or you stand there. Skip it and you risk a penalty on arrival
 - Everything is in the paper folder (P), sorted into sections – also while the truck is standing. On the consignment note, notices, invoices, licence, weighing ticket and printouts the right mouse button works as a magnifier. Your latest papers are kept in the menu under Papers and can be saved as PDF
@@ -208,17 +216,22 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 <summary><b>Remote key, equipment and more</b></summary>
 
 - Remote key: lock and unlock with indicators and an optional short honk, hold at the truck for the windows, hold far away to find it. Follow-me-home and automatic locking
+- What you take from the storage box is visible in your hand. Choose the left or right hand, or turn it off (menu › World)
+- Light test from the quick menu: low beam and hazard lights stay on while you walk around truck and trailer
 - In the storage box behind the cab: warning lights, cones, warning triangle, chocks, fire extinguisher, first aid kit, toolbox, spare fuel can, a battery work light on a tripod and a camping chair. Take them out, place them, pick them up again – they cast real shadows like the game's own objects
 - The storage box shows everything in groups: pick with the mouse pointer, the controller stick or the number keys
 - Quick menu (hold Tab), benches at rest areas to take a break
 - Flashlight in your hand or on your head, with several modes including SOS
 - Every sound has its own volume (footsteps, door, fuel cap, remote key, storage box, breakdown service …), 0 % turns it off
 - Controller with Xbox or PlayStation symbols, all buttons can be remapped
+- Play styles: Relaxed, Realistic or Hardcore, plus up to 8 of your own. They only change procedures and duties, never your keys or personal data
+- Menu size 60 to 100 %, for everything BeyondCab shows except the action key hint and the papers
+- With a controller you can also use the menu, pay at the terminal and sign papers
 - An introduction on first start and "First steps": the first time you get out, couple, refuel or handle papers, a card on the right shows the keys you need – each once, right when you need it
 - Grab the menu at an empty spot to move it (e.g. with several monitors), double-click to centre it again
 - Several monitors: move the aim point (crosshair, hints and what you look at) to the middle of your front screen – Display › Aim point
 - Automatic updates; export and import of settings, plus automatic backups (the last 10) you can restore
-- Languages: German, English, Russian (thanks to boss-22-boss), Chinese Simplified and Traditional (thanks to LLBBC), Spanish (thanks to PottyST)
+- Languages: German, English, Russian (thanks to boss-22-boss), Chinese Simplified and Traditional (thanks to LLBBC), Spanish (thanks to PottyST), Polish, Turkish and French (first version – native speakers welcome, see below)
 
 </details>
 
@@ -229,9 +242,9 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 |---|---|---|
 | E | X | Action: get out, get in, refuel, couple, papers … (hold where shown) |
 | W A S D | left stick | walk |
-| Shift | RT | run |
+| Shift | RT | run (hold, can be set to toggle in the menu) |
 | Space | A | jump |
-| Ctrl | B | crouch |
+| Ctrl | B | crouch (hold, can be set to toggle in the menu) |
 | T | LB | flashlight (hold: change mode) |
 | K | RB | remote key: tap to lock/unlock, hold at the truck: windows, hold further away: find the truck |
 | P | Y | paper folder; 1–4 (controller: D-pad) opens a sheet |
@@ -249,7 +262,7 @@ All keys and buttons can be changed in the menu under **Keyboard** and **Control
 <details>
 <summary><b>Settings and data</b></summary>
 
-Sounds and lists (benches, fuel stations, parking) are built into the DLL. `Documents\<game>\BeyondCab\` only holds your settings (`beyondcab.ini`), what you've placed, your papers and the plugin's own models (`models\`, created by the plugin).
+Sounds and lists (benches, fuel stations, parking) are built into the DLL. `Documents\<game>\BeyondCab\` only holds your settings (`beyondcab.ini`), what you've placed, your papers and the plugin's own models (`models\`, created by the plugin). Papers you save as PDF go to `Documents\BeyondCab\Papers`.
 
 Your own sounds: a file with the same name in `BeyondCab\sounds\` replaces the built-in sound (for example `truck_lock.wav`).
 
@@ -257,11 +270,34 @@ BeyondCab writes its own log to `BeyondCab\beyondcab.log`; the game log (`Docume
 
 </details>
 
+
+<details>
+<summary><b>Tested with (ReShade, OptiScaler, Smooth Motion, HDR)</b></summary>
+
+BeyondCab hooks in at the Windows DLLs, behind tools that sit between the game and DirectX or the input. `beyondcab.log` lists every foreign DLL it finds (lines starting with `Layer:`) and where its hooks are.
+
+| Tool | What BeyondCab does | Checked |
+|---|---|---|
+| ReShade (dxgi.dll / d3d11.dll) | Present and Present1 in the Windows dxgi.dll, each image drawn once | test setup with a foreign dxgi.dll and wrapped swap chain; in-game test open |
+| OptiScaler | as ReShade; with frame generation via DirectX 12 the overlay is skipped on that swap chain | in-game test open |
+| NVIDIA Smooth Motion / RTX HDR (NvPresent64.dll) | Present is found in a separate process, so the NVIDIA layer is not called during start-up | in-game test open |
+| dinput8.dll wrappers | mouse, keyboard and controller blocked at the wrapper and behind it in Windows, only once | test setup with a foreign dinput8.dll; in-game test open |
+| HDR (game setting, 1.57+) | menu, papers, hints and flashlight converted to HDR10 or scRGB (Display › HDR) | conversion and shaders checked in tests; in-game test open |
+
+</details>
+
+<details>
+<summary><b>Help translate</b></summary>
+
+Polish, Turkish and French are a first version without a native speaker. If you speak one of them – or want BeyondCab in another language – open an [issue](../../issues) with the title “Translation: <language>”. You get the list of all texts as a file (English and your language side by side, about 2,200 lines) plus a short glossary of the game's terms, so the words match what you see in the game. You can also just send corrections for single texts with a screenshot. Translators are thanked by name in the menu and here.
+
+</details>
+
 <details>
 <summary><b>FAQ</b></summary>
 
 **Windows warns when starting the setup (“Windows protected your PC”).**
-The file isn't digitally signed. Click “More info” and “Run anyway”. To be sure, compare the checksum with `SHA256SUMS.txt` from the release:
+The setup has no Windows certificate. Click “More info” and “Run anyway”. To be sure, compare the checksum with `SHA256SUMS.txt` from the release:
 
 ```powershell
 Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
@@ -283,7 +319,9 @@ Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
 
 **Is BeyondCab copied from TM Real Walk?** No. Code, models, sounds and texts are its own – details below under "Developed independently – nothing copied".
 
-**Does it work with TruckersMP?** No, single player only.
+**Does it work with TruckersMP?** No, BeyondCab is for single player only. You don't have to uninstall it, though: when BeyondCab finds the TruckersMP client in the game, it stays completely off and changes nothing. If the client only appears later, BeyondCab puts you back in the cab and switches itself off. A short notice says so, and there is a line in `beyondcab.log`. This can't be turned off. Whether TruckersMP allows other plugins is up to their rules.
+
+**Does it work with ReShade, OptiScaler or NVIDIA Smooth Motion?** It should – BeyondCab hooks in behind them in Windows itself (see "Tested with" above). If the menu or papers look too bright or too dark with HDR, set HDR10 or scRGB under **Display › HDR**. If something goes wrong, send `beyondcab.log`: the lines starting with `Layer:` show which tools are loaded.
 
 **Does it work alongside [CabPlay](https://github.com/Ku3rb1s/CabPlay)?** Yes, both plugins run together – CabPlay is by the same developer.
 
@@ -301,8 +339,8 @@ Windows Settings → **Apps** → BeyondCab → Uninstall, or run the setup agai
 
 BeyondCab is a project of its own, not an offshoot or a copy of another plugin – including TM Real Walk. It contains **no code, no models, no sounds, no images and no texts** from TM Real Walk or any other walk plugin.
 
-- **Code:** written from scratch, since 21 Oct 2026, around 770 changes in its own source repository. Third-party code only from the open projects listed under "Licenses and thanks"
-- **Models** (wheel chock, camping chair, flashlight, clipboard, fire extinguisher, first aid kit, work light, toolbox, spare fuel can): generated by its own script. Vehicles such as the tow truck are models from your own game – none of them are shipped
+- **Code:** written from scratch, since 21 Oct 2026, more than 850 changes in its own source repository. Third-party code only from the open projects listed under "Licenses and thanks"
+- **Models** (wheel chock, camping chair, flashlight, clipboard, fire extinguisher, first aid kit, work light, toolbox, spare fuel can, warning light, cone, warning triangle): generated by its own script. Vehicles such as the tow truck are models from your own game – none of them are shipped
 - **Sounds:** Kenney (CC0) and Pixabay, every file with a documented source; plus sounds read directly from your game
 
 Some things work similarly – that's down to the game: getting out, coupling, refuelling and paperwork simply follow similar steps in ETS2 and ATS. How BeyondCab does it is still entirely its own work. BeyondCab is free.
