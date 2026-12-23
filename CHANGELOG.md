@@ -1,5 +1,235 @@
 # Änderungen · Changelog
 
+## 1.6.0
+
+Eine große Durchsicht: 85 Fehler und Unstimmigkeiten behoben, dazu zwei weitere Fehlersuchen. Enthält auch alles aus 1.5.1.2 und 1.5.2, die nicht einzeln erschienen sind.
+
+### Neu
+
+- **Dienste zu Fuß**: parken, hinlaufen, Aktionstaste. An der Arbeitsagentur öffnet sich die Fahrersuche, bei Firmen die Aufträge, beim Lkw-Händler sein Angebot. Geöffnet wird der Bildschirm des Spiels, mit seinen Bedingungen (entdeckt, Öffnungszeiten). Abschaltbar im Menü
+- **Polnisch, Türkisch und Französisch** im Menü, in Hinweisen und auf den Papieren (Allgemein › Sprache; „Automatisch“ wählt sie nach der Windows-Sprache). Fachbegriffe wie im Spiel (Auflieger, Feststellbremse, Fortgeschrittenes Auflieger-Aufsatteln …). Erste Fassung ohne Muttersprachler – Korrekturen bitte als Issue
+- **Neue Oberfläche**: Alles, was BeyondCab ins Bild zeichnet, ist überarbeitet: Menü, Hinweise, Checkliste, Schnellwahl, Staukasten, Papiermappe und Ladebild. Schrift wie im Spiel, größer und ruhiger, Orange als einzige Akzentfarbe
+- **Kartenterminal und Zapfsäule** sehen aus wie echte Geräte, mit richtiger Punktanzeige
+- **Führerschein, CDL, Bußgeldbescheid, Strafzettel und Rechnungen neu gestaltet**. Auf Briefen und Rechnungen unterschreiben wechselnde Personen mit Namen, die zum Land passen
+- **Figur auf dem Führerschein**: männlich oder weiblich und fünf Hautfarben (Papiermappe › Führerschein › Daten)
+- **Ausrüstung in der Hand**: Was du aus dem Staukasten trägst, siehst du jetzt unten im Bild, am Griff gehalten und beim Gehen leicht pendelnd – vom Unterlegkeil bis zum zusammengeklappten Campingstuhl. Linke oder rechte Hand wählst du unter Welt, die Taschenlampe nimmt die andere. Dort auch abschaltbar
+- **Größe des Menüs** einstellbar, 60 bis 100 % (Anzeige › Menü). Sie gilt für alles, was BeyondCab anzeigt: Menü, Schnellwahl, Checkliste, Meldungen, Wegweiser, Fahrtenschreiber, Papiermappe und Staukasten. Der Hinweis zur Aktionstaste und die Papiere behalten eigene Regler
+- **Papiermappe mit der Maus**: zeigen, klicken, Rechtsklick geht zurück
+- **Menü mit Pfeiltasten und Controller**: Steuerkreuz bewegt, A wählt, B schließt, LB/RB blättert die Seiten
+- **„Geändert“** steht im Menü bei jeder Einstellung, die vom Standard abweicht
+- **Sprache als Liste** mit Namen und Übersetzern, auch gleich im ersten Schritt der Einführung
+- **Alle Ausrüstungs-Modelle neu gebaut**: Feuerlöscher, Unterlegkeile, Werkzeugkoffer, Kanister, Campingstuhl, Verbandkasten, Klemmbrett, Taschenlampe, Arbeitsleuchte, Warnleuchte, Pylone und Warndreieck. Mit echtem Metall-, Lack- und Stoffglanz, sauberen Schriften und leichten Gebrauchsspuren
+- **Mehr Ausrüstung aufstellen**: Im Staukasten liegen jetzt 8 Pylonen und 6 Warnleuchten (bisher je 4), und alles darf gleichzeitig draußen stehen. Bisher war nach 8 Gegenständen Schluss
+- **Bezahlen und Unterschreiben mit dem Controller**: Am Kartenterminal und auf Papieren bewegt der rechte Stick einen Zeiger, A klickt bzw. schreibt. Bisher ging beides nur mit Tastatur und Maus
+- **Betrag am Kartenterminal mit der Aktionstaste bestätigen** – wie schon bei PIN und Kilometerstand. Ohne Betrag gibt es kein Limit
+- **Tasten abwählen**: Beim Ändern macht Entf eine Taste frei (Taschenlampe, Funkschlüssel, Papiere, Checkliste, Schnellwahl, Gurt)
+- **Tastatur-Seite nennt Überschneidungen mit dem Spiel** – für Aktion, Papiere, Gurt und Funkschlüssel, mit verständlichen Namen wie „Hupe“ statt interner Bezeichnungen
+- **Hinweis, warum Aussteigen gerade nicht geht**: „erst anhalten“ beim Ausrollen mit Blick zur Tür und „erst die Feststellbremse ziehen“, wenn das eingestellt ist
+- **F7 geht zu Fuß ans Spiel** (Hilfe-Dienst), wie es das Menü schon versprach
+- **In TruckersMP bleibt BeyondCab aus**: Es erkennt den Client und verändert dann nichts am Spiel. Ein kurzer Hinweis sagt das
+- **Updates sind signiert**: BeyondCab installiert ein Update aus dem Spiel nur noch, wenn es nachweislich vom Entwickler stammt und neuer ist. Sonst bleibt alles, wie es ist, und im Menü steht der Grund
+- **Rennen und Ducken umschalten**: Unter Tastatur und Controller lässt sich je einstellen, ob man die Taste hält (wie bisher) oder einmal drückt. Rennen endet beim Stehenbleiben; beides endet beim Einsteigen, Hinsetzen, im Menü, bei Papieren und in der Pause
+- **Unter niedriger Decke bleibt man geduckt**, bis man darunter hervor ist – etwa unter dem Auflieger. Bisher stand man beim Loslassen durch ihn hindurch auf
+- **Spielweise: Entspannt, Realistisch oder Hardcore**: ganz oben auf der Seite Laufen und in der Einführung. Vor dem Übernehmen zeigt BeyondCab, was sich ändert, und legt eine Sicherung an. Betroffen sind nur Abläufe und Pflichten (27 Schalter), nie Persönliches, Tasten, Controller, Lautstärken oder Anzeige. Realistisch entspricht der bisherigen Werkseinstellung; wer schon spielt, behält seine Einstellungen und sieht „Eigene“
+- **Eigene Spielweisen**: den jetzigen Stand unter einem Namen speichern, später wählen oder löschen (bis zu 8)
+- **Grenzübertritt am Fahrtenschreiber** (ETS2, mit Fahrerkarte): automatisch wie beim Smart Tacho 2 oder von Hand wie bei älteren Geräten – dann beim ersten Halt im neuen Land das Land am Gerät eingeben. Fähre und Zug zählen ab der Ankunft, Werkstatt, Abschleppen und Laden eines Spielstands nicht. Übertritte stehen auf Tagesausdruck und Wochenübersicht; fehlt eine Eingabe, obwohl ein Halt möglich war, kostet das bei einer Kontrolle einmal ein Bußgeld
+- **Fahrtabrechnung je Auftrag** in der Papiermappe: Lohn, Maut, Fähre/Zug, Bußgelder und die eigenen Rechnungen (Polizei, Pannendienst, Abschleppen, Kit), dazu Diesel anteilig (verbrauchte Liter × Durchschnittspreis im Tank), Ergebnis der Fahrt und der Woche. Jeder Betrag wird am Kontostand gegengeprüft; passt etwas nicht, steht keine Summe da. Werkstatt des Spiels, Fahrerlöhne, Kredite und Garagen sind nicht sicher zuzuordnen und fehlen bewusst. Abschaltbar unter Auftrag › Abrechnung
+- **Lichttest in der Schnellwahl**: Abblendlicht und Warnblinker bleiben an, während du um Lkw und Auflieger läufst. Der Test endet, wenn du ihn beendest, einsteigst, weiter als 40 m weggehst oder nach 90 Sekunden (Funkschlüssel › Lichttest endet nach, 30 bis 300 s). Danach sind Licht, Warnblinker und Zündung genau wie vorher
+- **Bremsluft in der Abfahrtskontrolle**: neuer Punkt mit dem Druck aus dem Spiel (ETS2 in bar, ATS in psi). Zu wenig: Motor laufen lassen und erneut prüfen. Nur mit der Spieloption „Druckluftbremsen-Simulation“
+- **Polizei prüft den Fahrzeugzustand** (Auftrag › Polizei und Bescheide, ab Werk aus, in „Hardcore“ an): Bußgeld bei stark abgefahrenen Reifen, dieselbe Grenze wie in der Abfahrtskontrolle. Derselbe Mangel kostet frühestens nach 24 Spielstunden und nicht im selben Auftrag noch einmal; fremde Auflieger zählen nicht
+- **Seltene Störungen am Kühlgerät** (Menü › Auftrag: Aus, Selten, Normal; ab Werk „Selten“, etwa jeder zwölfte Kühlauftrag ab 200 km): Motor steht, Verdampfer vereist, Tür nicht ganz zu, falscher Sollwert. Unterwegs geht die Alarmleuchte an, am Gerät ansehen und beheben: neu starten, abtauen, Sollwert wie auf dem Frachtbrief, oder die Tür am Heck verriegeln. Danach kühlt es langsam wieder herunter
+- **Zu lange zu warm**: Ist die Ladung insgesamt eine Stunde über der Grenze, steht es auf dem Temperaturprotokoll und der Empfänger vermerkt es auf dem Frachtbrief. Lohn und Ladungsschaden bleiben unberührt
+
+### Verbessert
+
+- **HDR**: Das Spiel gibt seit 1.57 auf HDR-Bildschirmen ein HDR-Bild aus. Menü, Papiere, Hinweise und der Lichtkegel der Handlampe werden jetzt dafür umgerechnet (HDR10 und scRGB), statt zu hell oder ausgewaschen zu wirken. Unter Anzeige › HDR: Automatisch, Aus oder fest HDR10/scRGB, dazu die Helligkeit von Weiß (wie Windows oder 80–500 nits). Geht die Umrechnung nicht, sagt BeyondCab das einmal im Spiel
+- **Andere Werkzeuge im Spiel (ReShade, OptiScaler, NVIDIA Smooth Motion, Overlays)**: BeyondCab hakt sich jetzt hinter solchen Schichten in Windows selbst ein, auch für Present1 und, bei einer fremden dinput8.dll, für Maus, Tastatur und Controller. Ein Bild wird dabei nur einmal bearbeitet. Swapchains ohne DirectX 11 (OptiScalers Bildgenerierung über DirectX 12) lässt BeyondCab aus. Im Log steht, welche fremden DLLs geladen sind und wie BeyondCab damit umgeht
+- **Einheitliche Wörter**: überall „Lkw“ und „Auflieger“ wie im Spiel. Der Hinweis zur Kuppel-Taste nennt jetzt den Namen aus den Spieloptionen („Auflieger an-/abkuppeln“)
+- **Eigener Auflieger: Die Liste erklärt das Beladen jetzt genauer** (neranjana95): Bisher stand dort „Beladung abwarten“, auch wenn man noch gar nicht im Ladefeld stand. Jetzt ist „Im markierten Ladefeld parken“ der erste Schritt, danach beide Unterlegkeile. Beginnt das Be- oder Entladen nicht, steht in der Liste, was zu tun ist
+- **Suche im Menü** findet jetzt auch Sprache, eingeklappte Lampen-Werte und Zeilen, deren Schalter noch aus ist – und achtet auch auf Russisch und Spanisch nicht auf Groß- und Kleinschreibung
+- **Einführung** lässt sich verschieben, liegt dort, wo das Menü liegt (wichtig bei zwei Monitoren), und rollt auf niedrigen Bildschirmen
+- **Importieren** lässt Führerschein, Name, Sprache und PIN unberührt und sagt, ob die Einstellungen aus der Zwischenablage oder vom Desktop kamen
+- **Gefahrgut aus DLCs** wird erkannt, auch wenn BeyondCab die Ladung noch nicht kennt (Ladungen aus Mods nicht)
+- **Meldungen** zum Einsteigen und zu Kurieraufträgen gibt es jetzt in allen Sprachen, mit dem Namen der Taste bzw. des Knopfs im gewählten Stil
+- **Papiere mit der Maus schließen**: Unter jedem Blatt sind „Zurück zur Mappe“ und „Wegstecken“ jetzt Knöpfe zum Anklicken (zu Fuß)
+- **Übersetzungen gegengelesen**: rund 100 Texte in sieben Sprachen verbessert, einheitliche Anrede und Fachwörter
+- **Kühlgerät mit einer Quelle**: Anzeige, Ausdruck und Abfahrtskontrolle zeigen dieselben Werte, auch nach dem Laden. Das Aggregat verbraucht rund 1,8 Liter je Stunde. Erst ansehen, dann drucken
+- **Abfahrtskontrolle mit echten Werten**: „Licht und Blinker vorne“ schaltet das Licht wirklich ein und wird nur abgehakt, wenn es leuchtet. Bei den Reifen steht jetzt, dass der Wert für alle Räder gilt. Jeder Mangel nennt, was hilft: Pannenkit, Pannendienst oder Werkstatt
+- **Abfahrtskontrolle merkt sich, was geprüft ist**, auch über das Speichern und Laden. Neu beginnt sie nach dem Ankuppeln, mit einem anderen Auflieger und nach dem Schlafen (wenn „Abfahrtskontrolle nach der Pause“ an ist)
+- **Weiter tanken ohne wegzufahren**: Wer losgelassen hat, bevor der Tank voll oder der Betrag erreicht war, kann an derselben Säule weitertanken, auch mit wieder geöffnetem Deckel. Die Zahlung gilt weiter, alles steht auf einem Beleg. Bisher stand am Tankdeckel nur noch „Tankdeckel schließen“. Am Kartenterminal heißt es ohne Betrag jetzt „ohne Limit“ statt „volltanken“. Auch kleine Mengen unter 2 Litern zählen jetzt: Sie kommen auf den Beleg, und die Tank-Checkliste wird fertig
+- **Rund 500 MB weniger Arbeitsspeicher**: Die chinesischen Schriften von Windows lagen in jeder Sprache zwölfmal im Speicher
+- **Dateien und Ordner heißen jetzt einheitlich englisch**: Gespeicherte Papiere liegen unter `Dokumente\BeyondCab\Papers` (bisher „Papiere“, Vorhandenes zieht beim ersten Start mit um), der Prüfbericht heißt `beyondcab_report.txt`, exportierte Einstellungen „BeyondCab Settings.ini“ (die alte Datei lässt sich weiter importieren)
+- **Der Ordner BeyondCab räumt sich beim Spielstart auf**: alte Modelle, alte Berichte und die Spiel-Abbilder (je Spiel bis zu 120 MB) verschwinden. Papiere, Aufgestelltes, Fahrerkarte, Abrechnung, Einstellungen und ihre Sicherungen bleiben
+- Controller-Seite: Bei PlayStation-Symbolen steht nicht mehr „Standard: Xbox“ darunter, und das Zurücksetzen der Seite lässt sie stehen
+- Weniger Ruckeln beim ersten Aussteigen
+- Menüsuche findet jetzt auch die Angaben zu Führerschein bzw. CDL (Geburtsdatum, Klassen, Code 95 …)
+- „Alle Einstellungen zurücksetzen“ lässt die Knopf-Symbole stehen; „Lkw“ am Wegweiser, „Nr.“ auf dem Wiegeschein und die Foto-Auswahl sind übersetzt
+
+### Behoben
+
+- **Absturz beim Aussteigen**: Sehr selten schloss sich das Spiel, sobald man ausstieg. Die Suche nach dem Boden griff dabei auf eine falsche Speicherstelle zu
+- **Be- und Entladen mit eigenem Auflieger**: Ab dem zweiten Auftrag fehlte die Liste an der Rampe. War man länger als 15 Minuten zu Fuß unterwegs, verschwand sie, und Laden bzw. Entladen begann nicht mehr. Ohne Frachtpapiere riet sie zum Abkoppeln. Ein Zeichen ohne Wirkung galt für immer als erledigt
+- **Papiere, Lenkzeiten und Pannenkit nach einem älteren Spielstand**: Wer kurz einen alten Stand lud und dann wieder den neuen, verlor alles Spätere. Jetzt bleibt eine Kopie und kommt mit dem neueren Stand zurück
+- **Speichern**: Schlägt es fehl (Datei gesperrt, Platte voll), kommt eine Meldung, das Log nennt den Grund, und BeyondCab versucht es weiter. Beschädigte Einstellungen werden aus der letzten Sicherung geholt statt still auf Standard gesetzt
+- **Einsteigen**: Wirkt die Taste der Innenkamera nicht, kommt man jetzt trotzdem in den Truck. Geänderte Spieltasten gelten nach der Pause sofort. Ein gehaltenes Strg oder Alt lässt das Bild nicht mehr schwarz
+- **„Zurück zum Truck“** wirkte auf vielen Buchstaben nicht
+- **Menü über Terminal, Papieren und Unterschrift**: Tasten und Klicks wirkten dahinter mit
+- **Aktionstaste und -knopf** lösten beim Aussteigen manchmal zusätzlich etwas im Spiel aus, z. B. den Motor oder den Warnblinker
+- **Lenkrad, Pedale und Schalthebel zu Fuß**: Auch später eingesteckte Geräte steuern den leeren Truck nicht mehr. Ein eingelegter Gang bleibt beim Aussteigen eingelegt, Losgelassenes bleibt nicht hängen
+- **Lenkzeiten**: War der Fahrtenschreiber zwischendurch aus, galt die ganze Zeit als eine Schicht. Dieselbe überzogene Woche kostet nur noch einmal statt bei jeder Kontrolle
+- **Bescheid**: Hat das Spiel einen Teil schon abgebucht, steht nur noch der Rest als offen da
+- **Blitzer-Brief** geht beim Beenden nicht mehr verloren
+- **Pannendienst**: Der Mechaniker lief durch das vordere Stück des Aufliegers
+- **Am Hang**: Boden und Decke im Reisebus, der Platz neben dem Bus und die Arbeitspunkte am Truck stimmen jetzt auch bei Steigung
+- **Aussteigen in eine Wand** war ohne Schwarzblende manchmal möglich. Abgebrochenes Aussteigen lässt Gurt und Türen nicht mehr offen
+- **Laden zu Fuß**: Im neuen Stand saß man unangeschnallt
+- **Checkliste**: Ihre Taste war nach einem Neustart manchmal weg. Sie bleibt jetzt sichtbar, wenn nur „Hinweise im Bild“ aus ist
+- **Versteckte Kürzel** (Strg+Alt+G, K, B, Q) verstellten Einstellungen; sie gelten nur noch mit der Forschungs-Option
+- **Schranken und Tore** fielen nach einem einzelnen Lesefehler bis zum Neustart aus
+- **Kleinigkeiten**: „Zahlung abgebrochen“ nach der Freigabe; Pkw stand auf dem Mautbeleg als Lkw; „Seite zurücksetzen“ konnte die falsche Seite treffen; AltGr ließ sich nicht wählen; Lautstärke-Regler ohne Wirkung; kurzer Ruckler beim Truckwechsel; Update meldete einen Fehler, wenn dasselbe Setup schon wartete
+- **„Zum Ankoppeln erst ein Stück vorziehen …“** erscheint nicht mehr, wenn gar kein Auflieger da ist
+- **Staukasten neben dem Fahrgestell**: Mit dem Werkzeugkoffer in der Hand ließ er sich kaum treffen. Jetzt zählt, worauf du genauer schaust, und der Kasten zeigt seinen Punkt, solange du etwas trägst
+- **Der angeschaute Punkt gilt**: Liegen mehrere Punkte dicht beieinander (Heck, Rahmen, Fahrertür, Tankstelle, Rampe), zählt überall der, auf den du genauer schaust. Eine laufende Aktion bricht dabei nicht mehr ab
+- **Ein Tastendruck wirkt nur einmal**: Wer ein Blatt mit der Aktionstaste wegsteckte, stand mit auf oder bediente, was dahinter lag. Am Controller sprang A hinter dem Staukasten, und B schloss ein Fenster und duckte zugleich
+- **Staukasten mit Esc oder B schließen**, wie jedes andere Fenster. Am Controller nennen Staukasten und Papiere jetzt dessen Tasten
+- **Ankoppeln**: Die Liste sprang nach dem letzten Handgriff kurz an den Anfang. Nach einem Abkoppeln oder Laden konnte eine alte Meldung verhindern, dass der nächste Auflieger ankuppelt. „Abfahrbereit“ steht erst da, wenn auch die Unterlegkeile weg sind
+- **Punkte der Abfahrtskontrolle** wandern mit, wenn du dazwischen ein Stück rangierst
+- **Mauszeiger**: Er sah in Staukasten, Mappe und auf Papieren aus wie zwei. Im Staukasten beginnt er jetzt in der Mitte statt auf der Warnleuchte, und dahinter scheint keine Marke mehr durch
+- **Ring um die Taste am Tankdeckel** steht nicht mehr auf dem Tank- oder Kanisterstand, bevor etwas fließt
+- **Handlampe dicht am Lkw**: Licht und Lampe verschwinden nicht mehr im Blech
+- **Funkschlüssel**: Wer kurz hintereinander ab- und aufschloss oder einen Spielstand lud, hatte danach das Licht aus. War die Zündung aus und das Abblendlicht eingeschaltet, kam nur das Standlicht zurück. Und mit Esc mitten im Blinken blieb der Warnblinker an. Jetzt ist danach alles wie vorher
+- **Kühlgerät in der Abfahrtskontrolle**: Stand der Auflieger beim ersten Mal ungünstig, z. B. dicht an einer Wand, fehlte der Punkt für den ganzen Auftrag. Jetzt wird nach ein paar Metern erneut gemessen
+- **Kontrollstelle**: Nach einer Pause dort kontrollierte der Beamte beim Einsteigen gleich noch einmal, oft mit offenem Gurt. Jetzt erst wieder, wenn du die Stelle verlassen hast. Für den Gurt zählt, ob du beim Anhalten angeschnallt warst
+- **Derselbe Auftrag noch einmal** (gleiche Ladung, Firmen und Lohn): Nach „Parken überspringen“ galt er sofort als abgegeben. Jetzt beginnt er mit neuen Papieren und eigenem Wiegeschein, am Auflieger liegen wieder Unterlegkeile, und vor dem Abkoppeln werden die Papiere wieder verlangt. Der Frachtbrief des ersten bleibt in der Papiermappe
+- Warum ein PDF nicht gespeichert werden konnte, stand in jeder Sprache auf Deutsch da
+- Bußgeld wegen Gefahrgut, obwohl der Auflieger noch gar nicht am Lkw war
+- Der Verbrauch aus dem Kanister wurde nicht gespeichert, wenn man beim Einfüllen Esc drückte
+- Esc schloss ein Blatt und öffnete manchmal zugleich das Spielmenü
+- Nach dem Laden war manchmal der Gurt offen oder ein Frachtbrief aus dem verworfenen Spielstand noch da
+- Fahrtenschreiber mitten in der Fahrt eingeschaltet: Die Fahrerkarte bleibt stecken
+- Nach dem Laden eines Spielstands verschwand die Checkliste für einen Augenblick
+- Die Liste „Vor der Abfahrt – Unterlegkeile entfernen“ kam nach dem Ankuppeln zu Fuß nie; mit Abfahrtskontrolle steht der Punkt jetzt dort
+- Ein kurzer Druck auf den ersten Abkoppel-Punkt schloss die Abfahrtskontrolle, und beim Losfahren hieß es „Abkoppeln abgebrochen“
+- Ging der Kuppel-Ablauf nach „Leitungen anschließen“ verloren (Spielstand geladen, zurückgerollt), war nur noch Abkoppeln möglich. Jetzt geht es bei „Stützen hochkurbeln“ weiter
+- Beifahrersitz oder Liege gemerkt und mit Außenkamera losgefahren – „Zurück auf den Fahrersitz“ kam alle paar Sekunden wieder
+- Gleich nach dem Speichern geflickt und neu geladen, blieb das Material aus dem Pannenkit verbraucht
+- Nach einem fehlgeschlagenen Update sucht „Aktualisieren“ neu bei GitHub, statt dieselbe Datei wieder zu versuchen
+
+---
+
+A big review: 85 bugs and inconsistencies fixed, plus two more rounds of bug hunting. Also includes everything from 1.5.1.2 and 1.5.2, which weren't released separately.
+
+### New
+
+- **Services on foot**: park, walk over, press the action key. The recruitment agency opens the driver search, companies open their jobs, the truck dealer opens the showroom. It is the game's own screen with the game's own conditions (discovered, opening hours). Can be turned off in the menu
+- **Polish, Turkish and French** in the menu, hints and papers (General › Language; “Automatic” picks them from the Windows language). Terms as in the game (trailer, parking brake, Advanced trailer coupling …). First version without a native speaker – corrections welcome as an issue
+- **New interface**: everything BeyondCab draws has been redesigned: menu, hints, checklist, quick wheel, storage box, paper folder and loading screen. Same typeface as the game, larger and calmer, orange as the only accent colour
+- **Card terminal and fuel pump** look like real devices, with a proper dot-matrix display
+- **Driving licence, CDL, notice of fine, citation and invoices redesigned**. Letters and invoices are signed by different people with names that fit the country
+- **Figure on the licence**: male or female and five skin tones (Paper folder › Driving licence › Details)
+- **Equipment in hand**: what you carry from the storage box is now visible at the bottom of the screen, held by its handle and swinging slightly as you walk, from the wheel chock to the folded camping chair. Choose the left or right hand under World; the flashlight takes the other one. Can be turned off there too
+- **Menu size** adjustable, 60 to 100 % (Display › Menu). It applies to everything BeyondCab shows: menu, quick menu, checklist, messages, pointers, tachograph, document folder and storage box. The action key hint and the papers keep their own sliders
+- **Paper folder with the mouse**: point, click, right-click goes back
+- **Menu with arrow keys and controller**: the D-pad moves, A selects, B closes, LB/RB switches pages
+- **“Changed”** marks every setting in the menu that differs from its default
+- **Language as a list** with names and translators, also in the first step of the introduction
+- **All equipment models rebuilt**: fire extinguisher, wheel chocks, tool box, fuel can, camping chair, first aid kit, clipboard, flashlight, work light, warning light, traffic cone and warning triangle. With proper metal, paint and fabric shine, clean lettering and light signs of use
+- **Set up more equipment**: the storage box now holds 8 traffic cones and 6 warning lights (4 each before), and everything can stand outside at the same time. Until now you could only set up 8 items
+- **Pay and sign with the controller**: at the card terminal and on papers the right stick moves a pointer, A clicks or writes. Until now both needed keyboard and mouse
+- **Confirm the amount at the card terminal with the action key**, as with PIN and odometer. With no amount there is no limit
+- **Unassign keys**: while changing a key, Del clears it (flashlight, remote key, papers, checklist, quick menu, belt)
+- **The keyboard page names overlaps with the game** – for action, papers, belt and remote key, in plain words such as “horn” instead of internal names
+- **A hint why you can't get out yet**: “stop first” while rolling to a halt and looking at the door, and “set the parking brake first” if that option is on
+- **F7 reaches the game on foot** (assistance service), as the menu already promised
+- **BeyondCab stays off in TruckersMP**: it detects the client and then changes nothing in the game. A short notice says so
+- **Updates are signed**: BeyondCab only installs an update from the game if it provably comes from the developer and is newer. Otherwise nothing changes, and the menu shows the reason
+- **Toggle for running and crouching**: On the Keyboard and Controller pages you can choose for each whether you hold the key (as before) or press it once. Running ends when you stop; both end when you get in, sit down, open the menu or papers, or pause
+- **Under a low ceiling you stay crouched** until you are out from under it, for example under the trailer. Before, letting go made you stand up through it
+- **Play style: Relaxed, Realistic or Hardcore**: at the top of the Walking page and in the introduction. Before applying, BeyondCab shows what changes and makes a backup. Only procedures and duties are affected (27 switches), never personal data, keys, controller, volumes or display. Realistic matches the previous defaults; existing players keep their settings and see "Own"
+- **Own play styles**: save the current state under a name, choose or delete it later (up to 8)
+- **Border crossing on the tachograph** (ETS2, with driver card): automatic like the Smart Tacho 2 or by hand like older devices – then enter the country at the device at your first stop in the new country. Ferry and train count from arrival; workshop, towing and loading a save do not. Crossings appear on the daily printout and weekly summary; a missing entry, although a stop was possible, costs a fine once at an inspection
+- **Trip statement per job** in the paper folder: pay, tolls, ferry/train, fines and BeyondCab's own invoices (police, breakdown service, towing, kit), plus diesel pro rata (litres used × average price in the tank), the result of the trip and of the week. Every amount is checked against the account; if something does not match, no total is shown. The game's workshop, driver wages, loans and garages cannot be assigned reliably and are left out on purpose. Can be switched off under Job › Statement
+- **Light test in the quick menu**: low beam and hazard lights stay on while you walk around the truck and trailer. The test ends when you end it, get in, walk more than 40 m away or after 90 seconds (Remote key › Light test ends after, 30 to 300 s). Afterwards lights, hazard lights and ignition are exactly as before
+- **Air pressure in the departure check**: new item with the pressure from the game (bar in ETS2, psi in ATS). Too low: let the engine run and check again. Only with the game option “Air brakes simulation”
+- **Police checks the vehicle's condition** (Job › Police and fines, off by default, on in “Hardcore”): fine for badly worn tyres, same limit as in the departure check. The same defect costs again after 24 game hours at the earliest and not within the same job; company trailers don't count
+- **Rare faults on the refrigeration unit** (Job page in the menu: Off, Rare, Normal; default “Rare”, about every twelfth refrigerated job from 200 km): engine stopped, evaporator iced up, door not fully closed, wrong setpoint. The alarm light comes on while driving; look at the unit and fix it: restart, defrost, setpoint as on the consignment note, or latch the door at the rear. After that it slowly cools down again
+- **Too warm for too long**: if the cargo is above the limit for an hour in total, it shows on the temperature record and the consignee notes it on the consignment note. Pay and cargo damage stay untouched
+
+### Improved
+
+- **HDR**: since 1.57 the game outputs an HDR image on HDR displays. The menu, papers, hints and the flashlight beam are now converted for it (HDR10 and scRGB) instead of looking too bright or washed out. Under Display › HDR: Automatic, Off or fixed HDR10/scRGB, plus the brightness of white (like Windows or 80–500 nits). If the conversion isn't possible, BeyondCab says so once in the game
+- **Other tools in the game (ReShade, OptiScaler, NVIDIA Smooth Motion, overlays)**: BeyondCab now hooks in behind such layers in Windows itself, also for Present1 and, with a foreign dinput8.dll, for mouse, keyboard and controller. Each image is handled only once. Swap chains without DirectX 11 (OptiScaler's frame generation via DirectX 12) are skipped. The log lists which foreign DLLs are loaded and how BeyondCab handles them
+- **The coupling key hint** now uses the name from the game options (“Trailer Attach/Detach”)
+- **Your own trailer: the checklist explains loading better** (neranjana95): it used to say “Wait for loading” even when you weren't in the loading area yet. Now “Park in the marked loading area” is the first step, then both wheel chocks. If loading or unloading doesn't start, the list tells you what to do
+- **Menu search** now also finds the language, collapsed flashlight values and rows whose switch is still off – and ignores upper and lower case in Russian and Spanish too
+- **The introduction** can be moved, opens where the menu is (important with two monitors) and scrolls on low screens
+- **Import** leaves your licence, name, language and PIN alone and says whether the settings came from the clipboard or the desktop
+- **Dangerous goods from DLCs** are recognised even if BeyondCab doesn't know the cargo yet (not cargo from mods)
+- **Messages** about getting in and courier jobs are now translated, and name the key or button in the chosen style
+- **Close papers with the mouse**: below every sheet, “Back to the folder” and “Put away” are now buttons you can click (on foot)
+- **Translations proofread**: about 100 texts improved in seven languages, consistent form of address and terms
+- **Refrigeration unit with one source**: display, printout and departure check show the same values, also after loading. The unit burns about 1.8 litres per hour. Look at it first, then print
+- **Departure check with real values**: “Front lights and indicators” really switches the lights on and is only ticked off when they shine. For the tyres it now says that the value covers all wheels. Every defect names what helps: repair kit, breakdown service or workshop
+- **The departure check remembers what you checked**, also across saving and loading. It starts over after coupling, with another trailer and after sleeping (if “Departure check after the break” is on)
+- **Keep refuelling without driving away**: if you let go before the tank was full or the amount was reached, you can continue at the same pump, even after closing and reopening the cap. The payment stays valid and everything is on one receipt. Until now the fuel cap only said “Close the fuel cap”. At the card terminal, no amount now reads “no limit” instead of “fill up”. Small amounts below 2 litres now count too: they go on the receipt and the refuelling checklist completes
+- **About 500 MB less memory**: the Chinese fonts of Windows were kept in memory twelve times, whatever the language
+- **Files and folders now have English names throughout**: saved papers go to `Documents\BeyondCab\Papers` (was “Papiere”; what you have moves along on the first start), the check report is called `beyondcab_report.txt`, exported settings “BeyondCab Settings.ini” (the old file can still be imported)
+- **The BeyondCab folder tidies itself when the game starts**: old models, old reports and the game images (up to 120 MB per game) go away. Papers, placed equipment, driver card, statement, settings and their backups stay
+- Controller page: with PlayStation symbols it no longer says “Default: Xbox” underneath, and resetting the page keeps them
+- Less stutter when getting out for the first time
+- The menu search now also finds the licence and CDL details (date of birth, classes, Code 95 …)
+- “Reset all settings” keeps the button symbols; “Truck” at the pointer, “No.” on the weighing ticket and the photo dialog are translated
+
+### Fixed
+
+- **Crash when getting out**: very rarely the game closed as soon as you got out. The search for the ground used a wrong memory location
+- **Loading and unloading your own trailer**: from the second job on, the list at the dock was missing. After more than 15 minutes on foot it disappeared and loading or unloading didn't start any more. With freight papers off it told you to uncouple. A signal without effect counted as done forever
+- **Papers, driving times and breakdown kit after an older save**: briefly loading an old save and then the new one again lost everything later. Now a copy is kept and returns with the newer save
+- **Saving**: if it fails (file locked, disk full), you get a message, the log names the reason, and BeyondCab keeps trying. Damaged settings are restored from the last backup instead of silently going back to defaults
+- **Getting in**: if the interior camera key has no effect, you still get into the truck. Changed game keys apply right after the pause. Holding Ctrl or Alt no longer keeps the screen black
+- **“Back to truck”** didn't work on many letters
+- **Menu over the terminal, papers and signature**: keys and clicks also acted behind it
+- **Action key and button** sometimes triggered something in the game while getting out, e.g. the engine or the hazard lights
+- **Wheel, pedals and shifter on foot**: devices plugged in later no longer control the empty truck either. A selected gear stays selected when you get out, and released buttons don't get stuck
+- **Driving times**: if the tachograph was off in between, the whole time counted as one shift. The same exceeded week is now fined once instead of at every check
+- **Fine notice**: if the game has already debited part of it, only the rest is shown as open
+- **Speed camera letter** is no longer lost when you quit
+- **Breakdown service**: the mechanic walked through the front part of the trailer
+- **On slopes**: floor and ceiling in the coach, the spot next to the bus and the work points on the truck are now right on a gradient too
+- **Getting out into a wall** was sometimes possible with fading off. Cancelled exits no longer leave belt and doors open
+- **Loading a save on foot**: you were sitting unbuckled in the new save
+- **Checklist**: its key was sometimes gone after a restart. It now stays visible when only “On-screen hints” is off
+- **Hidden shortcuts** (Ctrl+Alt+G, K, B, Q) changed settings; they now only work with the research option
+- **Barriers and gates** stopped working until restart after a single read error
+- **Small things**: “Payment cancelled” after approval; cars shown as trucks on the toll receipt; “Reset page” could hit the wrong page; AltGr couldn't be chosen; volume sliders without effect; a short stutter when changing trucks; the update reported an error when the same setup was already waiting
+- **“To couple up, first pull forward …”** no longer appears when there is no trailer at all
+- **Storage box next to the chassis**: with the tool case in your hand it was hard to hit. What you look at more closely now wins, and the box shows its dot while you carry something
+- **The point you look at counts**: where several points are close together (rear, frame, driver's door, fuel station, ramp), the one you look at more closely now wins everywhere. An action in progress is no longer interrupted
+- **One key press does one thing**: putting a sheet away with the action key also made you stand up or used whatever was behind it. On the controller, A jumped behind the storage box, and B closed a window and crouched at the same time
+- **Close the storage box with Esc or B**, like every other window. On the controller, the storage box and the papers now name its buttons
+- **Coupling**: after the last step the list briefly jumped back to the start. After uncoupling or loading, an old message could keep the next trailer from coupling. “Ready to go” only appears once the wheel chocks are gone too
+- **Points of the departure check** move along when you manoeuvre a little in between
+- **Mouse pointer**: in the storage box, the folder and on papers it looked like two. In the storage box it now starts in the middle instead of on the warning light, and no marker shines through from behind
+- **Ring around the key at the fuel cap** no longer shows the tank or can level before anything flows
+- **Handheld flashlight close to the truck**: light and lamp no longer disappear inside the bodywork
+- **Remote key**: locking and unlocking in quick succession, or loading a save, left the lights off. With the ignition off and the low beam switched on, only the parking lights came back. And pressing Esc while the lights were flashing left the hazard lights on. Now everything is as before afterwards
+- **Refrigeration unit in the departure check**: if the trailer stood in a bad spot the first time, e.g. close to a wall, the item was missing for the whole job. Now it is measured again after a few metres
+- **Weigh station**: after a break there, the officer checked you again as soon as you got in, often with the seat belt open. Now only after you have left the place. For the seat belt it counts whether you wore it when stopping
+- **The same job again** (same cargo, companies and pay): after “Skip parking” it counted as handed over right away. Now it starts with new papers and its own weighing ticket, wheel chocks are at the trailer again, and the papers are required before uncoupling again. The consignment note of the first one stays in the paper folder
+- The reason why a PDF could not be saved was shown in German in every language
+- Fine for dangerous goods although the trailer was not on the truck yet
+- Fuel poured from the can was not saved if you pressed Esc while pouring
+- Esc closed a sheet and sometimes opened the game's menu as well
+- After loading, the seatbelt was sometimes open or a consignment note from the discarded save was still there
+- Switching the tachograph on during a drive: the driver card stays inserted
+- The checklist disappeared for a moment after loading a save
+- The list “Before departure – remove wheel chocks” never appeared after coupling on foot; with the departure check on, it is now part of that check
+- A short press on the first uncoupling point closed the departure check, and driving off said “uncoupling aborted”
+- If the coupling sequence got lost after “connect lines” (save loaded, rolled back), only uncoupling was possible. It now continues at “crank the landing gear up”
+- Passenger seat or bunk remembered and driving off with an outside camera – “Back to the driver's seat” came back every few seconds
+- Patched right after saving and then reloaded, the material from the repair kit stayed used up
+- After a failed update, “Update” now looks at GitHub again instead of trying the same file
+
 ## 1.5.1.1
 
 Ersetzt 1.5.1 und enthält alle Änderungen daraus.
