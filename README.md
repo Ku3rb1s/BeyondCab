@@ -95,6 +95,20 @@ Remote key, flashlight, warning lights and chocks from the storage box, sleeping
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**✅ Checklists that guide you**<br>
+Coupling, loading, refuelling, handing over: a list in the corner shows what is done and what comes next.
+
+</td>
+<td width="50%" valign="top">
+
+**🧰 Equipment as real 3D models**<br>
+Chocks, toolbox, fuel can, camping chair and more. Made for BeyondCab; you carry them and set them down in the world.
+
+</td>
+</tr>
 </table>
 
 ## Ready in 4 steps
@@ -128,9 +142,9 @@ Truck and trailer each have their own papers, with power, weights, tyres and mor
 <p align="center"><img src="bilder/en/registration.webp" alt="German registration for a truck" width="900"><br><sub>German registration for a truck</sub></p>
 
 <p align="center">
-<img src="bilder/en/registration-pl.webp" alt="Polish registration" width="49%">
+<img src="bilder/en/registration-uk-fr.webp" alt="British and French registration" width="49%">
 <img src="bilder/en/registration-us.webp" alt="Vehicle registration in ATS" width="49%">
-<br><sub>Polish registration &nbsp;·&nbsp; Vehicle registration in ATS</sub>
+<br><sub>British and French registration &nbsp;·&nbsp; Vehicle registration in ATS</sub>
 </p>
 
 ## Licence and fines
@@ -151,7 +165,19 @@ Truck and trailer each have their own papers, with power, weights, tyres and mor
 
 <p align="center"><img src="bilder/en/invoice-adr.webp" alt="Breakdown service invoice and ADR instructions in writing" width="640"><br><sub>Breakdown service invoice and ADR instructions in writing</sub></p>
 
-## Equipment and menu
+## Checklists
+
+No need to remember the order. As soon as there is something to do, the matching list appears at the top left and ticks itself off while you work. **G** hides it.
+
+<p align="center"><img src="bilder/en/checklists.webp" alt="Checklists for coupling, loading, refuelling and handing over" width="900"><br><sub>Coupling, at the dock, refuelling and at the destination</sub></p>
+
+## Equipment in 3D
+
+Everything you take out of the storage box is a model of its own, made for this plugin. You carry it in your hand, put it down where you need it and pick it up again: chocks at the trailer, a warning light behind the truck, the camping chair for your break.
+
+<p align="center"><img src="bilder/en/equipment.webp" alt="Twelve 3D models: wheel chock, toolbox, spare fuel can, camping chair, first aid kit, clipboard, flashlight, work light, warning light, traffic cone, warning triangle and fire extinguisher" width="900"><br><sub>The models from the plugin, here with the US labels from ATS. In ETS2 the labels are German.</sub></p>
+
+## Storage box and menu
 
 <p align="center">
 <img src="bilder/en/storage.webp" alt="Storage box with toolbox and spare fuel can" width="49%">

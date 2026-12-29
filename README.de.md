@@ -95,6 +95,20 @@ Funkschlüssel, Taschenlampe, Warnleuchten und Keile aus dem Staukasten, Schlafe
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**✅ Checklisten, die dich führen**<br>
+Kuppeln, Beladen, Tanken, Abgeben: Eine Liste in der Ecke zeigt, was erledigt ist und was als Nächstes kommt.
+
+</td>
+<td width="50%" valign="top">
+
+**🧰 Ausrüstung als echte 3D-Modelle**<br>
+Unterlegkeile, Werkzeugkoffer, Kanister, Campingstuhl und mehr. Für BeyondCab gebaut; du trägst sie und stellst sie in der Welt ab.
+
+</td>
+</tr>
 </table>
 
 ## In 4 Schritten startklar
@@ -128,9 +142,9 @@ Truck und Auflieger haben jeweils ihren eigenen Schein, mit Leistung, Gewichten,
 <p align="center"><img src="bilder/de/registration.webp" alt="Deutscher Fahrzeugschein für den Truck" width="900"><br><sub>Deutscher Fahrzeugschein für den Truck</sub></p>
 
 <p align="center">
-<img src="bilder/de/registration-pl.webp" alt="Polnischer Fahrzeugschein" width="49%">
+<img src="bilder/de/registration-uk-fr.webp" alt="Britischer und französischer Fahrzeugschein" width="49%">
 <img src="bilder/de/registration-us.webp" alt="Vehicle Registration in ATS" width="49%">
-<br><sub>Polnischer Fahrzeugschein &nbsp;·&nbsp; Vehicle Registration in ATS</sub>
+<br><sub>Britischer und französischer Fahrzeugschein &nbsp;·&nbsp; Vehicle Registration in ATS</sub>
 </p>
 
 ## Führerschein und Bußgeld
@@ -151,7 +165,19 @@ Truck und Auflieger haben jeweils ihren eigenen Schein, mit Leistung, Gewichten,
 
 <p align="center"><img src="bilder/de/invoice-adr.webp" alt="Rechnung vom Pannendienst und schriftliche Weisungen nach ADR" width="640"><br><sub>Rechnung vom Pannendienst und schriftliche Weisungen nach ADR</sub></p>
 
-## Ausrüstung und Menü
+## Checklisten
+
+Die Reihenfolge musst du dir nicht merken. Sobald etwas zu tun ist, erscheint oben links die passende Liste und hakt sich beim Arbeiten von selbst ab. **G** blendet sie aus.
+
+<p align="center"><img src="bilder/de/checklists.webp" alt="Checklisten fürs Kuppeln, Beladen, Tanken und Abgeben" width="900"><br><sub>Kuppeln, an der Rampe, Tanken und am Ziel</sub></p>
+
+## Ausrüstung in 3D
+
+Alles, was du aus dem Staukasten holst, ist ein eigenes Modell, gebaut für dieses Plugin. Du trägst es in der Hand, stellst es dort ab, wo du es brauchst, und nimmst es wieder mit: Keile am Auflieger, eine Warnleuchte hinter dem Lkw, den Campingstuhl für die Pause.
+
+<p align="center"><img src="bilder/de/equipment.webp" alt="Zwölf 3D-Modelle: Unterlegkeil, Werkzeugkoffer, Reservekanister, Campingstuhl, Verbandkasten, Klemmbrett, Taschenlampe, Arbeitsleuchte, Warnleuchte, Leitkegel, Warndreieck und Feuerlöscher" width="900"><br><sub>Die Modelle aus dem Plugin, hier wie in ETS2. In ATS tragen sie US-Aufkleber.</sub></p>
+
+## Staukasten und Menü
 
 <p align="center">
 <img src="bilder/de/storage.webp" alt="Staukasten mit Werkzeugkoffer und Reservekanister" width="49%">
