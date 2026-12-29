@@ -14,33 +14,88 @@ Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken
 
 ### [⬇&nbsp; BeyondCab herunterladen](../../releases/latest)
 
-[English](README.md) · Deutsch · [Was ist neu?](CHANGELOG.md)
+[English](README.md) · Deutsch
 
-<img src="bilder/einstellungen-160-de.png" alt="BeyondCab im Spiel: Einstellungsmenü" width="900">
+[Bilder](#tanken-mit-karte) · [Installieren](#in-4-schritten-startklar) · [Sprachen](#sprachen) · [Alle Einzelheiten](#alles-im-detail) · [Häufige Fragen](#häufige-fragen) · [Änderungen](CHANGELOG.md)
+
+<img src="bilder/title.webp" alt="BeyondCab – raus aus der Kabine" width="900">
 
 </div>
 
 ## Was dich erwartet
 
-🚶 **Zu Fuß unterwegs** – Aussteigen, wenn die Feststellbremse gezogen ist, gehen, rennen, springen, ducken. Der Boden kommt aus der Physik des Spiels, Schritte klingen je nach Untergrund, der Verkehr bremst vor dir, Tore gehen auf, wenn du davorstehst.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-🔗 **Auflieger von Hand kuppeln** – Leitungen lösen, Keile anlegen, Stützen kurbeln (oder hydraulisch fahren), Königszapfen ziehen – und alles wieder zurück. Mit Checkliste, Schlepptest und Abfahrtskontrolle rund um den Zug.
+**🚶 Zu Fuß unterwegs**<br>
+Aussteigen, gehen, rennen, springen, ducken. Der Boden kommt aus der Physik des Spiels, Schritte klingen je nach Untergrund, und der Verkehr bremst vor dir.
 
-📄 **Papiere wie in echt** – In ETS2 der CMR-Frachtbrief vom Lager-Mitarbeiter, in ATS die Bill of Lading. Selbst unterschreiben und stempeln, am Ziel quittiert zurück. Dazu Plombe, Wiegeschein, Gefahrgut-Papiere, Mautbelege, Fähr- und Bahntickets, Fahrerkarte bzw. ELD und Polizei- bzw. DOT-Kontrollen.
+</td>
+<td width="50%" valign="top">
 
-🪪 **Führerschein und Bußgeld** – Dein Führerschein (ETS2) bzw. deine CDL (ATS) mit Klassen, ADR und Code 95 bzw. Endorsements und Medical Card – mit deinem Profilbild aus dem Spiel. Polizei, Blitzer und Verlader prüfen ihn, Bußgeldbescheide bzw. Strafzettel kommen in die Papiermappe. Und anschnallen: Ohne Gurt warnt der Gong.
+**🔗 Von Hand kuppeln**<br>
+Leitungen, Keile, Stützen, Königszapfen – und alles wieder zurück. Mit Checkliste, Schlepptest und Abfahrtskontrolle rund um den Zug.
 
-⛽ **Tanken mit Karte** – Tankdeckel auf, Karte ins Terminal, PIN, auf Wunsch einen Betrag vorwählen, an der Säule zählen Betrag und Liter (in ATS Gallonen) mit, danach gibt es einen Beleg. Reicht es nicht? Deckel wieder auf und noch einmal zahlen. Alles in der Währung, die im Spiel eingestellt ist, auch aus Wirtschafts-Mods.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-📦 **Road Trip (ATS)** – Bei Kurieraufträgen holst du die Sendung beim Absender ab, legst sie auf den Beifahrersitz und übergibst sie am Ziel dem Empfänger – mit Lieferschein.
+**📄 Papiere wie in echt**<br>
+CMR-Frachtbrief in ETS2, Bill of Lading in ATS. Selbst unterschreiben und stempeln, am Ziel gibt es ihn quittiert zurück.
 
-🚌 **Reisebusse (Coach-DLC)** – Aus- und Einsteigen an der Einstiegstür, Türen per Taste, durch den Gang laufen, über die Stufen hinaus – im Volvo-Doppeldecker auch die Treppe hoch aufs Oberdeck. Ein Fahrtenblatt hält fest, wie pünktlich du an jedem Halt warst.
+</td>
+<td width="50%" valign="top">
 
-🔧 **Pannen** – Kleine Schäden mit dem Pannenkit aus dem Staukasten selbst notdürftig flicken, oder den Pannendienst rufen: Ein Abschleppwagen mit Rundumleuchten und Warnblinker fährt vor, der Mechaniker kniet am Rad, repariert den Truck und bringt dir die Rechnung. Klappt auch in Road-Trip-Autos (ATS) und Reisebussen.
+**🪪 Führerschein und Fahrzeugschein**<br>
+Führerschein oder CDL, dazu der Fahrzeugschein für Truck und Auflieger, gestaltet nach dem Land des Kennzeichens. Bußgeldbescheide kommen in die Papiermappe.
 
-🏢 **Dienste zu Fuß** – Parken, hinlaufen, Aktionstaste drücken: Die Arbeitsagentur öffnet die Fahrersuche, Firmen zeigen ihre Aufträge, der Lkw-Händler sein Angebot. Es ist der Bildschirm des Spiels, du musst nur nicht mehr bis zur Markierung fahren.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-🔦 **Und noch mehr** – Funkschlüssel mit Fenstern und Truck-Finder, Taschenlampe, Warnleuchten, Unterlegkeile und Arbeitsleuchte aus dem Staukasten, Bänke zum Pause machen, Schlafen in der Kabine, Anschnallen, jeder Klang einzeln einstellbar, Controller-Unterstützung.
+**⛽ Tanken mit Karte**<br>
+Karte ins Terminal, PIN, auf Wunsch ein Betrag – dann zählt die Säule mit, und du bekommst deinen Beleg.
+
+</td>
+<td width="50%" valign="top">
+
+**🔧 Pannen**<br>
+Kleine Schäden flickst du mit dem Pannenkit, oder du rufst den Pannendienst: Ein Abschleppwagen fährt vor, der Mechaniker repariert deinen Truck.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🚌 Reisebusse (Coach-DLC)**<br>
+An der Einstiegstür aussteigen, durch den Gang laufen, hoch aufs Oberdeck – mit Fahrtenblatt für jeden Halt.
+
+</td>
+<td width="50%" valign="top">
+
+**📦 Road Trip (ATS)**<br>
+Die Sendung beim Absender abholen, auf den Beifahrersitz legen und am Ziel dem Empfänger übergeben.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🏢 Dienste zu Fuß**<br>
+Zur Arbeitsagentur, zu einer Firma oder zum Lkw-Händler laufen und die Aktionstaste drücken.
+
+</td>
+<td width="50%" valign="top">
+
+**🔦 Und noch mehr**<br>
+Funkschlüssel, Taschenlampe, Warnleuchten und Keile aus dem Staukasten, Schlafen in der Kabine, Gurt, Controller – in zwölf Sprachen.
+
+</td>
+</tr>
+</table>
 
 ## In 4 Schritten startklar
 
@@ -56,22 +111,63 @@ Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken
 
 BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und auch das Setup fasst die `config.cfg` nicht an – die zwei Zeilen oben setzt du selbst.
 
-## Bilder
+## Tanken mit Karte
 
-| | |
-|---|---|
-| ![Frachtbrief](bilder/frachtbrief-160-de.png) | ![Bill of Lading](bilder/bill-of-lading-160.png) |
-| CMR-Frachtbrief (ETS2), quittiert | Bill of Lading mit HAZMAT (ATS) |
-| ![Papiermappe](bilder/papiermappe-160-de.png) | ![Schnellwahl](bilder/schnellwahl-160-de.png) |
-| Papiermappe (P) mit Fächern | Schnellwahl-Rad (Tab halten) |
-| ![Tanken](bilder/tanken-160-de.png) | ![Tanken in den USA](bilder/tanken-us-160-de.png) |
-| Tankbeleg, Kartenterminal und Zapfsäule | Dasselbe in ATS: Gallonen und Dollar |
-| ![Schriftliche Weisungen](bilder/weisungen-160-de.png) | ![ELD](bilder/eld-160-de.png) |
-| Schriftliche Weisungen nach ADR | ELD-Protokoll (ATS) |
-| ![Staukasten](bilder/staukasten-160-de.png) | ![Rechnung](bilder/rechnung-160-de.png) |
-| Staukasten mit Werkzeugkoffer (Pannenkit) und Reservekanister | Rechnung vom Pannendienst in der Mappe |
-| ![Fahrtabrechnung](bilder/fahrtabrechnung-160-de.png) | ![Führerschein](bilder/fuehrerschein-160-de.png) |
-| Fahrtabrechnung: was vom Auftrag übrig bleibt | Führerschein (ETS2) mit Musterdaten |
+<p align="center"><img src="bilder/de/refuel.gif" alt="Karte rein, PIN, Betrag vorwählen, tanken, Beleg mitnehmen" width="800"><br><sub>Karte rein, PIN, Betrag vorwählen, tanken, Beleg mitnehmen</sub></p>
+
+<p align="center">
+<img src="bilder/de/refuel-us.webp" alt="Dasselbe in ATS, mit Gallonen und Dollar" width="49%">
+<img src="bilder/de/statement.webp" alt="Fahrtabrechnung: was vom Auftrag übrig bleibt" width="49%">
+<br><sub>Dasselbe in ATS, mit Gallonen und Dollar &nbsp;·&nbsp; Fahrtabrechnung: was vom Auftrag übrig bleibt</sub>
+</p>
+
+## Fahrzeugschein
+
+Truck und Auflieger haben jeweils ihren eigenen Schein, mit Leistung, Gewichten, Reifen und mehr aus deinem Spielstand und den Spieldateien. Das Blatt richtet sich nach dem Land des Kennzeichens.
+
+<p align="center"><img src="bilder/de/registration.webp" alt="Deutscher Fahrzeugschein für den Truck" width="900"><br><sub>Deutscher Fahrzeugschein für den Truck</sub></p>
+
+<p align="center">
+<img src="bilder/de/registration-pl.webp" alt="Polnischer Fahrzeugschein" width="49%">
+<img src="bilder/de/registration-us.webp" alt="Vehicle Registration in ATS" width="49%">
+<br><sub>Polnischer Fahrzeugschein &nbsp;·&nbsp; Vehicle Registration in ATS</sub>
+</p>
+
+## Führerschein und Bußgeld
+
+<p align="center">
+<img src="bilder/de/licence.webp" alt="Führerschein (ETS2) und CDL (ATS)" width="49%">
+<img src="bilder/de/fines.webp" alt="Bußgeldbescheid und Strafzettel aus den USA" width="49%">
+<br><sub>Führerschein (ETS2) und CDL (ATS) &nbsp;·&nbsp; Bußgeldbescheid und Strafzettel aus den USA</sub>
+</p>
+
+## Frachtpapiere
+
+<p align="center">
+<img src="bilder/de/freight.webp" alt="CMR-Frachtbrief (ETS2) und Bill of Lading (ATS)" width="49%">
+<img src="bilder/de/folder.webp" alt="Alles in einer Papiermappe (P)" width="49%">
+<br><sub>CMR-Frachtbrief (ETS2) und Bill of Lading (ATS) &nbsp;·&nbsp; Alles in einer Papiermappe (P)</sub>
+</p>
+
+<p align="center"><img src="bilder/de/invoice-adr.webp" alt="Rechnung vom Pannendienst und schriftliche Weisungen nach ADR" width="640"><br><sub>Rechnung vom Pannendienst und schriftliche Weisungen nach ADR</sub></p>
+
+## Ausrüstung und Menü
+
+<p align="center">
+<img src="bilder/de/storage.webp" alt="Staukasten mit Werkzeugkoffer und Reservekanister" width="49%">
+<img src="bilder/de/wheel.webp" alt="Schnellwahl-Rad (Tab halten)" width="49%">
+<br><sub>Staukasten mit Werkzeugkoffer und Reservekanister &nbsp;·&nbsp; Schnellwahl-Rad (Tab halten)</sub>
+</p>
+
+<p align="center"><img src="bilder/de/menu.webp" alt="Einstellungen (Strg + F7)" width="640"><br><sub>Einstellungen (Strg + F7)</sub></p>
+
+<p align="center"><sub>Alle Namen, Kennzeichen und Nummern auf den Bildern sind erfunden.</sub></p>
+
+## Sprachen
+
+<p align="center"><b>English · Deutsch · Français · Español · Português do Brasil · Polski<br>Čeština · Magyar · Türkçe · Русский · 简体中文 · 繁體中文</b></p>
+
+Klingt etwas komisch? Schreib gern ein [Issue](../../issues) – jede Korrektur hilft.
 
 ## Voraussetzungen
 
@@ -80,6 +176,55 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 - **Entwicklerkamera an** (siehe Schritt 2 oben)
 - Auf Laptops braucht F7 eventuell die **Fn**-Taste (Strg + Fn + F7) – die Menütaste lässt sich im Menü oder in der `beyondcab.ini` (`menu_key_ctrl`) ändern
 - Nach einem Spiel-Update kann es sein, dass einzelne Funktionen ausfallen, bis eine neue Version erscheint. Das Plugin prüft beim Start, ob die Stellen im Spiel noch passen, und schaltet sonst nur den betroffenen Teil ab. Nach einem Spiel-Update sagt es einmal, wie es aussieht; der Prüfbericht (`BeyondCab\beyondcab_report.txt`, Menü › Spielversion › Öffnen) listet jede geprüfte Stelle – hilfreich für Fehlermeldungen
+
+## Häufige Fragen
+
+**Mein Virenscanner oder VirusTotal meldet das Setup. Ist es sicher?**
+Einzelne Scanner melden es, zum Beispiel Microsoft mit `Program:Win32/Wacapew.C!ml`. Stammt deine Datei von der [Release-Seite](../../releases/latest), ist das ein Fehlalarm. Die üblichen Gründe:
+
+- Das Setup ist nicht signiert und gilt deshalb als Programm eines unbekannten Herausgebers
+- BeyondCab ist eine DLL, die das Spiel aus seinem Ordner `plugins` lädt und die sich in Funktionen des laufenden Spiels einhängt, zum Beispiel um das Menü zu zeichnen. Für einen Scanner kann das nach Schadsoftware aussehen
+- Das Setup trägt alle Dateien gepackt in sich. Das `!ml` am Ende des Namens steht für eine Vermutung durch maschinelles Lernen, nicht für einen bekannten Virus
+
+Lade bitte nur von der Release-Seite und vergleiche die Prüfsumme wie unten beschrieben. Wer das Setup nicht starten möchte, nimmt die ZIP-Datei aus demselben Release und kopiert die Dateien selbst. Passt die Prüfsumme nicht, dann öffne die Datei nicht.
+
+**Windows warnt beim Start des Setups („Der Computer wurde durch Windows geschützt“).**
+Das Setup hat kein Windows-Zertifikat. Auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken. Wer sichergehen will, vergleicht die Prüfsumme mit der `SHA256SUMS.txt` im Release:
+
+```powershell
+Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
+```
+
+<details>
+<summary><b>Weitere Fragen</b></summary>
+
+**Ich kann nicht aussteigen.** Erst anhalten und die Feststellbremse ziehen. Das lässt sich im Menü unter **Truck** abschalten.
+
+**Das Menü erscheint nicht.** Prüfe im Spiel-Log, ob `[BeyondCab]` auftaucht. Wenn nicht, liegt die DLL nicht im richtigen Ordner oder die SDK-Meldung beim Start wurde abgelehnt.
+
+**Kuppeln zu Fuß startet nicht.** In den Spieloptionen unter Gameplay „Fortgeschrittenes Auflieger-Aufsatteln“ einschalten – die Checkliste erinnert daran. Dann rückwärts unter den Auflieger, bis er einrastet, Feststellbremse ziehen und aussteigen.
+
+**Ich will keinen Papierkram.** Frachtpapiere, Tankkarte, Unterlegkeile bei Aufträgen und Fahrerkarte bzw. ELD lassen sich im Menü einzeln abschalten.
+
+**Ich habe noch „ETS2 Walk“ (1.0.x).** Einfach das neue Setup starten. Es entfernt die alte `ets2_walk.dll`, Einstellungen und Papiere ziehen in den Ordner `BeyondCab` um.
+
+**Mein Truck ist beschädigt – muss ich in die Werkstatt?** Kleine Schäden flickst du mit dem Pannenkit selbst, größere repariert der Pannendienst vor Ort. Beides ist nur provisorisch: Ein Teil des Schadens bleibt immer für die Werkstatt. Beides lässt sich im Menü unter **Pannenkit** abschalten.
+
+**Nach dem Abschließen springt der Motor mit E nicht an.** Das passiert nur, wenn im Menü beim **Funkschlüssel** „Auch die Zündung aus“ eingeschaltet ist (ab Werk aus): Aufschließen schaltet die Zündung nicht wieder ein. Schalte die Option aus, oder schalte erst die Zündung ein (Spiel-Taste für Motorelektrik/Zündung unter Optionen › Steuerung) und drücke dann E.
+
+**Ist BeyondCab von TM Real Walk kopiert?** Nein. Code, Modelle, Geräusche und Texte sind eigene – Details unten unter „Eigenständig entwickelt – nichts übernommen“.
+
+**Funktioniert es mit TruckersMP?** Nein, BeyondCab ist nur für den Einzelspieler. Deinstallieren musst du es aber nicht: Findet BeyondCab den TruckersMP-Client im Spiel, bleibt es ganz aus und verändert nichts. Taucht der Client erst später auf, setzt BeyondCab dich zurück in die Kabine und schaltet sich ab. Ein kurzer Hinweis sagt das, dazu steht eine Zeile in `beyondcab.log`. Abschalten lässt sich das nicht. Ob TruckersMP fremde Plugins erlaubt, regeln deren Vorschriften.
+
+**Funktioniert es mit HaulMP?** Nein, nimm `beyondcab.dll` bitte aus dem Ordner `plugins` des Spiels, bevor du dort spielst. BeyondCab ist für den Einzelspieler gemacht und erkennt bisher nur TruckersMP von selbst.
+
+**Gibt es eine Mac-Version?** Nein. BeyondCab braucht die Windows-Version des Spiels.
+
+**Geht es mit ReShade, OptiScaler oder NVIDIA Smooth Motion?** Sollte es – BeyondCab hakt sich dahinter in Windows selbst ein (siehe „Getestet mit“ oben). Wirken Menü oder Papiere mit HDR zu hell oder zu dunkel, unter **Anzeige › HDR** HDR10 oder scRGB wählen. Klappt etwas nicht, bitte `beyondcab.log` schicken: die Zeilen mit `Layer:` zeigen, welche Werkzeuge geladen sind.
+
+**Verträgt es sich mit [CabPlay](https://github.com/Ku3rb1s/CabPlay)?** Ja, beide Plugins laufen zusammen – CabPlay ist vom selben Entwickler.
+
+</details>
 
 ---
 
@@ -157,6 +302,9 @@ BeyondCab selbst verändert am Spiel nichts: keine Mods in den Spieldateien, und
 - Polizei und DOT prüfen Klasse und Nachweise, an Wiegestationen in ATS CDL und Medical Card. Nachweise laufen ab – eine Woche vorher kommt eine Erinnerung, verlängert wird im Menü
 - Nach einer Kontrolle oder dem Blitzer kommt ein Bußgeldbescheid als Brief: in Deutschland nach OWiG, im Ausland mit Titel in der Landessprache, in ATS als Traffic Citation. Das Land kommt aus dem Spiel, auch auf Karten-Mods steht dort also z. B. „Kenya Traffic Police“
 - Gurt mit J: Ohne Gurt kommen ab 25 km/h Warnleuchte und Gong wie im echten Auto. Die Polizei kassiert dafür. Optional: Vor dem Aussteigen und Platzwechsel musst du dich selbst abschnallen
+- Fahrzeugschein für Truck und Auflieger: Motorleistung, Hubraum, Leermasse, Abgasnorm, Reifen und Farbe, beim Auflieger auch Maße und zulässige Gesamtmasse – gelesen aus deinem letzten Spielstand und den Spieldateien. In Europa richtet sich das Blatt nach dem Land des Kennzeichens, in ATS ist es eine Karte. Die Fahrgestellnummer beginnt mit dem echten Code des Herstellers, der Rest ist erfunden; was BeyondCab nicht weiß, bleibt leer. Umdrehen per Klick
+- Bei einem Auflieger vom Auftrag steht die Firma als Halter darin, bei der du ihn abgeholt hast
+- Datum auf den Papieren: Spieldatum oder das Datum deines PCs
 
 </details>
 
@@ -290,40 +438,6 @@ BeyondCab hakt sich an den DLLs von Windows ein – hinter Werkzeugen, die zwisc
 <summary><b>Beim Übersetzen helfen</b></summary>
 
 Polnisch, Türkisch, Französisch, brasilianisches Portugiesisch, Tschechisch und Ungarisch sind eine erste Fassung ohne Muttersprachler. Wer eine davon spricht – oder BeyondCab in einer weiteren Sprache möchte –, öffnet ein [Issue](../../issues) mit dem Titel „Translation: <Sprache>“. Dann gibt es die Liste aller Texte als Datei (Englisch und die eigene Sprache nebeneinander, rund 2200 Zeilen) und ein kurzes Glossar mit den Begriffen des Spiels, damit die Wörter zu dem passen, was man im Spiel sieht. Einzelne Korrekturen gehen auch einfach mit Bildschirmfoto. Übersetzer werden im Menü und hier namentlich bedankt.
-
-</details>
-
-<details>
-<summary><b>Häufige Fragen</b></summary>
-
-**Windows warnt beim Start des Setups („Der Computer wurde durch Windows geschützt“).**
-Das Setup hat kein Windows-Zertifikat. Auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken. Wer sichergehen will, vergleicht die Prüfsumme mit der `SHA256SUMS.txt` im Release:
-
-```powershell
-Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
-```
-
-**Ich kann nicht aussteigen.** Erst anhalten und die Feststellbremse ziehen. Das lässt sich im Menü unter **Truck** abschalten.
-
-**Das Menü erscheint nicht.** Prüfe im Spiel-Log, ob `[BeyondCab]` auftaucht. Wenn nicht, liegt die DLL nicht im richtigen Ordner oder die SDK-Meldung beim Start wurde abgelehnt.
-
-**Kuppeln zu Fuß startet nicht.** In den Spieloptionen unter Gameplay „Fortgeschrittenes Auflieger-Aufsatteln“ einschalten – die Checkliste erinnert daran. Dann rückwärts unter den Auflieger, bis er einrastet, Feststellbremse ziehen und aussteigen.
-
-**Ich will keinen Papierkram.** Frachtpapiere, Tankkarte, Unterlegkeile bei Aufträgen und Fahrerkarte bzw. ELD lassen sich im Menü einzeln abschalten.
-
-**Ich habe noch „ETS2 Walk“ (1.0.x).** Einfach das neue Setup starten. Es entfernt die alte `ets2_walk.dll`, Einstellungen und Papiere ziehen in den Ordner `BeyondCab` um.
-
-**Mein Truck ist beschädigt – muss ich in die Werkstatt?** Kleine Schäden flickst du mit dem Pannenkit selbst, größere repariert der Pannendienst vor Ort. Beides ist nur provisorisch: Ein Teil des Schadens bleibt immer für die Werkstatt. Beides lässt sich im Menü unter **Pannenkit** abschalten.
-
-**Nach dem Abschließen springt der Motor mit E nicht an.** Das passiert nur, wenn im Menü beim **Funkschlüssel** „Auch die Zündung aus“ eingeschaltet ist (ab Werk aus): Aufschließen schaltet die Zündung nicht wieder ein. Schalte die Option aus, oder schalte erst die Zündung ein (Spiel-Taste für Motorelektrik/Zündung unter Optionen › Steuerung) und drücke dann E.
-
-**Ist BeyondCab von TM Real Walk kopiert?** Nein. Code, Modelle, Geräusche und Texte sind eigene – Details unten unter „Eigenständig entwickelt – nichts übernommen“.
-
-**Funktioniert es mit TruckersMP?** Nein, BeyondCab ist nur für den Einzelspieler. Deinstallieren musst du es aber nicht: Findet BeyondCab den TruckersMP-Client im Spiel, bleibt es ganz aus und verändert nichts. Taucht der Client erst später auf, setzt BeyondCab dich zurück in die Kabine und schaltet sich ab. Ein kurzer Hinweis sagt das, dazu steht eine Zeile in `beyondcab.log`. Abschalten lässt sich das nicht. Ob TruckersMP fremde Plugins erlaubt, regeln deren Vorschriften.
-
-**Geht es mit ReShade, OptiScaler oder NVIDIA Smooth Motion?** Sollte es – BeyondCab hakt sich dahinter in Windows selbst ein (siehe „Getestet mit“ oben). Wirken Menü oder Papiere mit HDR zu hell oder zu dunkel, unter **Anzeige › HDR** HDR10 oder scRGB wählen. Klappt etwas nicht, bitte `beyondcab.log` schicken: die Zeilen mit `Layer:` zeigen, welche Werkzeuge geladen sind.
-
-**Verträgt es sich mit [CabPlay](https://github.com/Ku3rb1s/CabPlay)?** Ja, beide Plugins laufen zusammen – CabPlay ist vom selben Entwickler.
 
 </details>
 
