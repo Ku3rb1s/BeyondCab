@@ -7,7 +7,7 @@
 **Step out of the cab.**<br>
 Get out, walk around your truck, couple by hand, sign your papers, refuel, fix breakdowns and take a break – on foot and in first person in **Euro Truck Simulator 2** and **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.6.1-ff9500)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.6.2-ff9500)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 and ATS](https://img.shields.io/badge/Games-ETS2%20%7C%20ATS-34c759)
 ![Free](https://img.shields.io/badge/free-no%20account-ff9f0a)
@@ -91,7 +91,7 @@ Walk up to the recruitment agency, a company or the truck dealer and press the a
 <td width="50%" valign="top">
 
 **🔦 And more**<br>
-Remote key, flashlight, warning lights and chocks from the storage box, sleeping in the cab, seatbelt, controller – in twelve languages.
+Remote key, flashlight, warning lights and chocks from the storage box, sleeping in the cab, seatbelt, controller – in fourteen languages.
 
 </td>
 </tr>
@@ -191,7 +191,7 @@ Everything you take out of the storage box is a model of its own, made for this 
 
 ## Languages
 
-<p align="center"><b>English · Deutsch · Français · Español · Português do Brasil · Polski<br>Čeština · Magyar · Türkçe · Русский · 简体中文 · 繁體中文</b></p>
+<p align="center"><b>English · Deutsch · Français · Español · Português do Brasil · Polski<br>Čeština · Magyar · Italiano · Nederlands · Türkçe · Русский · 简体中文 · 繁體中文</b></p>
 
 Something sounds wrong? Please open an [issue](../../issues) – every correction helps.
 
@@ -242,7 +242,7 @@ Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
 
 **Does it work with TruckersMP?** No, BeyondCab is for single player only. You don't have to uninstall it, though: when BeyondCab finds the TruckersMP client in the game, it stays completely off and changes nothing. If the client only appears later, BeyondCab puts you back in the cab and switches itself off. A short notice says so, and there is a line in `beyondcab.log`. This can't be turned off. Whether TruckersMP allows other plugins is up to their rules.
 
-**Does it work with HaulMP?** No, please take `beyondcab.dll` out of the game's `plugins` folder before you play there. BeyondCab is made for single player and only recognises TruckersMP by itself so far.
+**Does it work with HaulMP?** No. From version 1.6.2, BeyondCab recognises HaulMP and switches itself off there, just like with TruckersMP. With an older version, please update first or take `beyondcab.dll` out of the game's `plugins` folder before you play there.
 
 **Is there a Mac version?** No. BeyondCab needs the Windows version of the game.
 
@@ -405,7 +405,7 @@ BeyondCab notices by itself which game is running – there's nothing to choose.
 - Grab the menu at an empty spot to move it (e.g. with several monitors), double-click to centre it again
 - Several monitors: move the aim point (crosshair, hints and what you look at) to the middle of your front screen – Display › Aim point
 - Automatic updates; export and import of settings, plus automatic backups (the last 10) you can restore
-- Languages: German, English, Russian (thanks to boss-22-boss), Chinese Simplified and Traditional (thanks to LLBBC), Spanish (thanks to PottyST), Polish, Turkish, French, Brazilian Portuguese, Czech and Hungarian (first version – native speakers welcome, see below)
+- Languages: German, English, Russian (thanks to boss-22-boss), Chinese Simplified and Traditional (thanks to LLBBC), Spanish (thanks to PottyST), Polish, Turkish, French, Brazilian Portuguese, Czech, Hungarian, Italian and Dutch (first version – native speakers welcome, see below)
 
 </details>
 
@@ -463,7 +463,7 @@ BeyondCab hooks in at the Windows DLLs, behind tools that sit between the game a
 <details>
 <summary><b>Help translate</b></summary>
 
-Polish, Turkish, French, Brazilian Portuguese, Czech and Hungarian are a first version without a native speaker. If you speak one of them – or want BeyondCab in another language – open an [issue](../../issues) with the title “Translation: <language>”. You get the list of all texts as a file (English and your language side by side, about 2,200 lines) plus a short glossary of the game's terms, so the words match what you see in the game. You can also just send corrections for single texts with a screenshot. Translators are thanked by name in the menu and here.
+Polish, Turkish, French, Brazilian Portuguese, Czech, Hungarian, Italian and Dutch are a first version without a native speaker. If you speak one of them – or want BeyondCab in another language – open an [issue](../../issues) with the title “Translation: <language>”. You get the list of all texts as a file (English and your language side by side, about 2,700 lines) plus a short glossary of the game's terms, so the words match what you see in the game. You can also just send corrections for single texts with a screenshot. Translators are thanked by name in the menu and here.
 
 </details>
 

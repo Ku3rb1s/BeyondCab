@@ -1,5 +1,113 @@
 # Änderungen · Changelog
 
+## 1.6.2
+
+### Neu
+
+- **Italienisch und Niederländisch** (Allgemein › Sprache). Erste Fassung, noch von keinem Muttersprachler geprüft
+- **Fahrzeugschein**: mehr Angaben, und jeder Auflieger mit eigenem Kennzeichen hat jetzt seinen eigenen Schein
+- **Meilen, Fuß und °F**: In ATS lassen sich die Werte im Menü umstellen (Anzeige › Menü)
+- **Reisebus**: Schließt man mit offenen Türen ab, gehen sie zu, und danach verriegelt der Bus, wie beim echten Funkschlüssel
+- **Bustüren ohne Zündung**: Der Strom geht dafür kurz an, vorher blieben die Türen zu, und BeyondCab hielt sie für offen
+- **Fensterkamera** vom Beifahrersitz oder aus der Liege: bleibt an der Tür und lässt sich drehen
+- **HaulMP**: BeyondCab schaltet sich dort ab, wie schon bei TruckersMP
+- **Dateiangaben**: Plugin und Setup nennen in ihren Eigenschaften jetzt Name, Version und Herausgeber
+- **Mehr Namen**: Beamte, Verlader und Werkstätten haben je Land deutlich mehr Namen, Firmen und Straßen
+
+### Behoben
+
+- **Frachtbrief**: Ein Busauftrag überschrieb den schon unterschriebenen Frachtbrief des Lkw-Auftrags. Nach dem Laden eines Spielstands konnte ein schon abgeholter Frachtbrief wieder auftauchen
+- **Road Trip**: Der Lieferschein wird bei einem Abbruch abgeschlossen, und die Unterschrift übersteht einen Neustart
+- **Laden beim Einsteigen**: Wurde währenddessen ein Spielstand geladen, blieb das Einsteigen hängen oder das Bild lange schwarz
+- **Pause**: Esc und die Anhänger-Taste gehen danach wieder wie gewohnt. Strg + F7 schließt das Menü auch in der Pause
+- **Bett**: Wer sich zum Fenster hinauslehnte und nach hinten sah, konnte das Bett anklicken
+- **Schlafmenü**: Auf Bank und Campingstuhl zitterte manchmal das Bild, wenn man die Maus bewegte
+- **An- und Abkoppeln**: Tieflader ohne Stützen blieben beim Kurbeln hängen. Endet der Auftrag mitten im Abkoppeln, verschwindet die Liste. Nach dem Ankuppeln aus dem Fahrerhaus kommt jetzt auch die Abfahrtskontrolle. Ohne die Spieloption „Fortgeschrittenes Auflieger-Aufsatteln“ war die Anhänger-Taste im Lkw gesperrt, obwohl es nur damit geht
+- **Tasten mit Alt, Strg oder Umschalt**: War „Auflieger an-/abkuppeln“ im Spiel z. B. auf Alt + T belegt, drückte BeyondCab nur das T. Zu Fuß ließ sich dann weder an- noch abkuppeln. Dasselbe galt für die Aktionstaste beim Tanken
+- **Kuppeln zu Fuß und im Lkw gemischt**: Wer draußen anfing und im Lkw mit der Spieltaste fertig kuppelte, behielt die Liste. Nahm das Spiel das Ankuppeln nicht an, ließ sich danach nicht nochmal kurbeln. Die Lichtprüfung beim Ankuppeln merkt jetzt auch dunkle Blinker
+- **Pannendienst**: War der Lkw nicht mehr fahrbereit und man ließ gleich abschleppen, fehlte die Rechnung. Nach einem Werkstattbesuch lässt sich ein neuer Schaden wieder mit dem Pannenkit flicken
+- **Mehrere Anhänger**: Schäden am hinteren Anhänger zählen bei Abfahrtskontrolle und Polizei mit
+- **Tanken**: Der eingetippte Kilometerstand fehlte manchmal auf dem Beleg. Das Kartenterminal schließt sich, wenn man die Tankkarte im Menü abschaltet. Schaltete man sie erst an der nächsten Tankstelle ein, standen die Liter vom vorigen Halt mit auf dem Beleg
+- **Fahrtabrechnung**: Diesel aus dem Reservekanister zählte doppelt. Übernahm das Spiel zwei Beträge kurz nacheinander, fehlte die Summe. War sie eine Weile ausgeschaltet, steht der Hinweis auf fehlende Kosten jetzt auch nach einem Neustart da
+- **Frachtbrief und Rechnungen**: Lange Ortsnamen liefen ineinander. Ein unterschriebener Frachtbrief behält nach dem Laden Firma, Fahrer und Kennzeichen, und ein fremder Auflieger ändert ihn nicht mehr. In ATS sind Pannen- und Abschlepprechnungen durchgehend englisch
+- **Fahrerkarte und ELD**: Stecken bzw. anmelden geht jetzt auch im Menü (Lkw › Lenk- und Ruhezeit), nicht nur mit dem Blick nach oben. Fehlt die Anmeldung, steht beim Öffnen der Übersicht, wo es geht
+- **Fahrtenschreiber**: Wer die Pausenregel unterwegs einschaltete, bekam eine falsche Lenkzeit
+- **Funkschlüssel**: Lud man einen Spielstand, während die Fenster fuhren, ging kurz darauf die Zündung aus
+- **Lkw-Wechsel an der Tankstelle**: Wer in einer Garage mit Zapfsäule den Lkw wechselte, konnte einen Tankbeleg bekommen, ohne getankt zu haben
+- **Unterlegkeile**: Bei zwei Aufträgen kurz nacheinander konnten die Keile des neuen verschwinden. Eigene Keile am abgelieferten Auflieger kommen auch nach einem Neustart zurück, am eigenen Auflieger bleiben sie liegen
+- **Tasten**: Stand im Pfad zu den Dokumenten ein Umlaut oder ein kyrillisches Zeichen, bemerkte BeyondCab im Spiel geänderte Tasten erst nach einem Neustart. Beim Reisebus galt das für die Türtaste immer
+- **Einstellungen und Papiere**: Hielt ein anderes Programm die Dateien gerade gesperrt, konnte ein Import Einstellungen überschreiben oder ein Beleg doppelt auftauchen
+- **Belege und Führerschein**: Netto und MwSt ergeben auf dem Tankbeleg immer die Summe. Der Führerschein ist nie älter als die Klasse, die darauf steht
+- **Übersetzungen**: Verstöße auf Bescheiden und die Gefahrgut-Hinweise standen in mehreren Sprachen noch auf Englisch
+- **Setup**: Startet man das Spiel während eines Updates sofort wieder, wartet das Setup weiter, statt abzubrechen
+- **Busfahrt**: Nach dem Laden eines späteren Spielstands galt sie als abgeschlossen
+- **Papiere**: Führerschein und Medical Card zeigen dasselbe Ablaufdatum, das auch die Kontrolle prüft. Der Fahrername ist auf allen Blättern gleich. Auf dem Bill of Lading stehen Straße, Postleitzahl und Vorwahl passend zum Bundesstaat, Benzin heißt dort „Gasoline“. Fahrten in Länder außerhalb der EU laufen auf dem Frachtbrief als „Bilateral“
+- **Laufen**: Mit Zoom ließ sich nur ruckartig zielen, wenn man die Maus langsam bewegte. Beim Loslaufen ruckte der Kopf, und an einem Hindernis hörte man Schritte auf der Stelle
+- **Reisebus**: Der abgeschlossene Bus öffnete sich trotzdem, wenn man die Taste an der Tür hielt. Beim Ducken in der Tür wurde das Bild schwarz. Der Punkt für das Licht vorne lag bei der Abfahrtskontrolle im Bus
+- **Schlafen**: Nach „Nein“ im Schlafmenü kam manchmal trotzdem „Ausgeruht“, und direkt nach dem Schlafen stand kurz „Ruhe überzogen“ da
+- **Anschnallen**: Nach einem Wechsel des Lkw oder des Profils blieb der Gurt offen oder zu
+- **Papiere ausschalten**: War gerade ein Blatt offen, stand man fest, ohne etwas zu sehen. Am leeren eigenen Auflieger ließ sich dann eine Plombe prüfen
+- **Gefahrgut**: Die Karte beim Verlader nannte auch Code 95 oder Medical Card als Grund, keine Papiere zu geben, obwohl man sie bekam
+- **Unterlegkeile**: Wer das Spiel mitten im Auftrag neu startete und den Auflieger dann abstellte, hatte vier Keile daran statt zwei
+- **Zusatztaste beim Koppeln**: Bei Strg + T duckte man sich beim Kuppeln mit
+- **Menü**: Beim Neubelegen des Menü-Kürzels ging das Menü zu. Ein ausgetauschtes Führerschein-Foto erscheint jetzt ohne Neustart
+- **ATS**: Öltemperatur in °F, Reichweite des Funkschlüssels in Fuß, die Meldung des Mechanikers war halb englisch
+- **Setup**: „Entfernen“ mit dem heruntergeladenen Setup ließ das Deinstallationsprogramm liegen
+
+---
+
+### New
+
+- **Italian and Dutch** (General › Language). First version, not checked by a native speaker yet
+- **Vehicle registration**: more details, and every trailer with its own number plate now has its own registration
+- **Miles, feet and °F**: in ATS you can switch the values in the menu (Display › Menu)
+- **Coach**: if you lock it with the doors open, they close first and then the coach locks, like with a real remote key
+- **Coach doors with the ignition off**: the power now comes on briefly, before, the doors stayed closed while BeyondCab thought they were open
+- **Window camera** from the passenger seat or the bunk: stays at the door and can be turned
+- **HaulMP**: BeyondCab switches itself off there, as it already does with TruckersMP
+- **File details**: the plugin and the setup now show name, version and publisher in their properties
+- **More names**: officers, loaders and workshops now have many more names, companies and streets per country
+
+### Fixed
+
+- **Consignment note**: a bus job overwrote the already signed consignment note of the truck job. After loading a save, a note that had already been collected could show up again
+- **Road Trip**: the delivery note is closed when you cancel the job, and the signature survives a restart
+- **Loading while getting in**: if a save was loaded at that moment, getting in got stuck or the screen stayed black for a long time
+- **Pause**: Esc and the trailer key work as usual again afterwards. Ctrl + F7 closes the menu while paused too
+- **Bed**: when you leaned out of the window and looked back, you could click the bed
+- **Sleep menu**: on benches and the camping chair the view sometimes shook when you moved the mouse
+- **Coupling and uncoupling**: lowloaders without landing gear got stuck at the crank step. If the job ends while you are uncoupling, the checklist goes away. The departure check now also comes up after coupling from the cab. With the game option “Advanced trailer coupling” off, the trailer key was blocked in the cab, although it is the only way to couple then
+- **Keys with Alt, Ctrl or Shift**: if “Attach/detach trailer” was bound to something like Alt + T, BeyondCab only pressed T, so coupling and uncoupling on foot did not work. The same went for the activate key when refuelling
+- **Coupling partly on foot, partly from the cab**: if you started outside and finished with the game's key in the cab, the checklist stayed. If the game did not accept the coupling, you could not crank again. The light check while coupling now also notices dark indicators
+- **Breakdown service**: if the truck was not roadworthy and you had it towed right away, there was no invoice. After a visit to the workshop, new damage can be patched with the repair kit again
+- **Multiple trailers**: damage to the rear trailer now counts in the departure check and for the police
+- **Refuelling**: the odometer reading you typed in was sometimes missing on the receipt. The card terminal closes when you turn the fuel card off in the menu. If you turned it on only at the next station, the receipt included the litres from the previous stop
+- **Trip statement**: diesel from the fuel can was counted twice. If the game covered two costs shortly after each other, the total was missing. If the statement was off for a while, the note about missing costs now also appears after a restart
+- **Consignment note and invoices**: long place names ran into each other. After loading, a signed note keeps its company, driver and number plate, and another trailer no longer changes it. In ATS, breakdown and towing invoices are now entirely in English
+- **Driver card and ELD**: you can now also insert the card or log in from the menu (Truck › Driving and rest time), not only by looking up. If you open the record without being logged in, it tells you where to do it
+- **Tachograph**: switching on the break rule during a trip gave a wrong driving time
+- **Remote key**: loading a save while the windows were moving turned the ignition off shortly afterwards
+- **Switching trucks at a pump**: changing trucks in a garage with a fuel pump could give you a fuel receipt although you had not refuelled
+- **Wheel chocks**: with two jobs shortly after each other, the chocks of the new one could disappear. Your own chocks at a delivered trailer also come back after a restart; at your own trailer they stay where they are
+- **Keys**: if the path to your documents contained an accented or Cyrillic character, BeyondCab only noticed keys changed in the game after a restart. On coaches this was always the case for the door key
+- **Settings and papers**: if another program had the files locked, an import could overwrite settings or a receipt could show up twice
+- **Receipts and licence**: net and VAT on the fuel receipt always add up to the total. The licence is never older than the class printed on it
+- **Translations**: offences on notices of fine and the dangerous goods instructions were still in English in several languages
+- **Setup**: if you start the game again right away during an update, the setup keeps waiting instead of giving up
+- **Coach trip**: after loading a later save it was shown as finished
+- **Papers**: driving licence and medical card show the same expiry date the police check. The driver has the same name on every sheet. The bill of lading has a street, ZIP and area code that fit the state, and petrol is called “Gasoline” there. Trips to countries outside the EU are marked “Bilateral” on the consignment note
+- **Walking**: with zoom, aiming was jerky when you moved the mouse slowly. The view jolted when you started walking, and you heard footsteps while stuck against an obstacle
+- **Coach**: the locked coach still opened if you held the key at the door. Crouching in the doorway turned the screen black. The front light point of the departure check was inside the coach
+- **Sleeping**: after “No” in the sleep menu you sometimes got “Rested” anyway, and right after sleeping it briefly said you were over your limit
+- **Seat belt**: it stayed open or closed after changing the truck or the profile
+- **Turning papers off**: if a sheet was open at that moment, you were stuck without seeing anything. You could also check a seal on your own empty trailer
+- **Dangerous goods**: the card at the shipper also gave code 95 or the medical card as a reason for not handing over the papers, although you did get them
+- **Wheel chocks**: if you restarted the game in the middle of a job and then parked the trailer, it had four chocks instead of two
+- **Extra key when coupling**: with Ctrl + T you also crouched while coupling
+- **Menu**: assigning a new menu shortcut closed the menu. A replaced licence photo now shows up without a restart
+- **ATS**: oil temperature in °F, remote key range in feet, and the mechanic's message was half in English in other languages
+- **Setup**: “Remove” in the downloaded setup left the uninstaller behind
+
 ## 1.6.1
 
 ### Neu

@@ -7,7 +7,7 @@
 **Raus aus der Kabine.**<br>
 Aussteigen, um den Truck gehen, von Hand kuppeln, Papiere unterschreiben, tanken, Pannen beheben und Pause machen – zu Fuß und aus der Ich-Sicht in **Euro Truck Simulator 2** und **American Truck Simulator**.
 
-[![Version](https://img.shields.io/badge/Version-v1.6.1-ff9500)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.6.2-ff9500)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f6feb)
 ![ETS2 und ATS](https://img.shields.io/badge/Spiele-ETS2%20%7C%20ATS-34c759)
 ![Kostenlos](https://img.shields.io/badge/kostenlos-ohne%20Konto-ff9f0a)
@@ -91,7 +91,7 @@ Zur Arbeitsagentur, zu einer Firma oder zum Lkw-Händler laufen und die Aktionst
 <td width="50%" valign="top">
 
 **🔦 Und noch mehr**<br>
-Funkschlüssel, Taschenlampe, Warnleuchten und Keile aus dem Staukasten, Schlafen in der Kabine, Gurt, Controller – in zwölf Sprachen.
+Funkschlüssel, Taschenlampe, Warnleuchten und Keile aus dem Staukasten, Schlafen in der Kabine, Gurt, Controller – in vierzehn Sprachen.
 
 </td>
 </tr>
@@ -191,7 +191,7 @@ Alles, was du aus dem Staukasten holst, ist ein eigenes Modell, gebaut für dies
 
 ## Sprachen
 
-<p align="center"><b>English · Deutsch · Français · Español · Português do Brasil · Polski<br>Čeština · Magyar · Türkçe · Русский · 简体中文 · 繁體中文</b></p>
+<p align="center"><b>English · Deutsch · Français · Español · Português do Brasil · Polski<br>Čeština · Magyar · Italiano · Nederlands · Türkçe · Русский · 简体中文 · 繁體中文</b></p>
 
 Klingt etwas komisch? Schreib gern ein [Issue](../../issues) – jede Korrektur hilft.
 
@@ -242,7 +242,7 @@ Get-FileHash .\BeyondCab-Setup-*.exe -Algorithm SHA256
 
 **Funktioniert es mit TruckersMP?** Nein, BeyondCab ist nur für den Einzelspieler. Deinstallieren musst du es aber nicht: Findet BeyondCab den TruckersMP-Client im Spiel, bleibt es ganz aus und verändert nichts. Taucht der Client erst später auf, setzt BeyondCab dich zurück in die Kabine und schaltet sich ab. Ein kurzer Hinweis sagt das, dazu steht eine Zeile in `beyondcab.log`. Abschalten lässt sich das nicht. Ob TruckersMP fremde Plugins erlaubt, regeln deren Vorschriften.
 
-**Funktioniert es mit HaulMP?** Nein, nimm `beyondcab.dll` bitte aus dem Ordner `plugins` des Spiels, bevor du dort spielst. BeyondCab ist für den Einzelspieler gemacht und erkennt bisher nur TruckersMP von selbst.
+**Funktioniert es mit HaulMP?** Nein. Ab Version 1.6.2 erkennt BeyondCab HaulMP und schaltet sich dort wie bei TruckersMP selbst ab. Mit einer älteren Version bitte erst aktualisieren oder `beyondcab.dll` aus dem Ordner `plugins` des Spiels nehmen, bevor du dort spielst.
 
 **Gibt es eine Mac-Version?** Nein. BeyondCab braucht die Windows-Version des Spiels.
 
@@ -405,7 +405,7 @@ BeyondCab erkennt von selbst, welches Spiel läuft – es gibt nichts auszuwähl
 - Das Menü lässt sich an einer freien Stelle anfassen und verschieben (z. B. bei mehreren Monitoren), Doppelklick holt es zurück in die Mitte
 - Mehrere Monitore: Zielpunkt (Fadenkreuz, Hinweise und worauf du schaust) in die Mitte des vorderen Bildschirms schieben – Anzeige › Zielpunkt
 - Automatische Updates; Einstellungen exportieren und importieren, dazu automatische Sicherungen (die letzten 10) zum Wiederherstellen
-- Sprachen: Deutsch, Englisch, Russisch (Dank an boss-22-boss), Chinesisch vereinfacht und traditionell (Dank an LLBBC), Spanisch (Dank an PottyST), Polnisch, Türkisch, Französisch, brasilianisches Portugiesisch, Tschechisch und Ungarisch (erste Fassung – Muttersprachler willkommen, siehe unten)
+- Sprachen: Deutsch, Englisch, Russisch (Dank an boss-22-boss), Chinesisch vereinfacht und traditionell (Dank an LLBBC), Spanisch (Dank an PottyST), Polnisch, Türkisch, Französisch, brasilianisches Portugiesisch, Tschechisch, Ungarisch, Italienisch und Niederländisch (erste Fassung – Muttersprachler willkommen, siehe unten)
 
 </details>
 
@@ -463,7 +463,7 @@ BeyondCab hakt sich an den DLLs von Windows ein – hinter Werkzeugen, die zwisc
 <details>
 <summary><b>Beim Übersetzen helfen</b></summary>
 
-Polnisch, Türkisch, Französisch, brasilianisches Portugiesisch, Tschechisch und Ungarisch sind eine erste Fassung ohne Muttersprachler. Wer eine davon spricht – oder BeyondCab in einer weiteren Sprache möchte –, öffnet ein [Issue](../../issues) mit dem Titel „Translation: <Sprache>“. Dann gibt es die Liste aller Texte als Datei (Englisch und die eigene Sprache nebeneinander, rund 2200 Zeilen) und ein kurzes Glossar mit den Begriffen des Spiels, damit die Wörter zu dem passen, was man im Spiel sieht. Einzelne Korrekturen gehen auch einfach mit Bildschirmfoto. Übersetzer werden im Menü und hier namentlich bedankt.
+Polnisch, Türkisch, Französisch, brasilianisches Portugiesisch, Tschechisch, Ungarisch, Italienisch und Niederländisch sind eine erste Fassung ohne Muttersprachler. Wer eine davon spricht – oder BeyondCab in einer weiteren Sprache möchte –, öffnet ein [Issue](../../issues) mit dem Titel „Translation: <Sprache>“. Dann gibt es die Liste aller Texte als Datei (Englisch und die eigene Sprache nebeneinander, rund 2200 Zeilen) und ein kurzes Glossar mit den Begriffen des Spiels, damit die Wörter zu dem passen, was man im Spiel sieht. Einzelne Korrekturen gehen auch einfach mit Bildschirmfoto. Übersetzer werden im Menü und hier namentlich bedankt.
 
 </details>
 
